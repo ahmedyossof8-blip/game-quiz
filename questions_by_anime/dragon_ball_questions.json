@@ -1,0 +1,960 @@
+{
+  "anime": "Dragon Ball",
+  "key": "dragon_ball",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "ما هو الاسم الساياني الحقيقي والولادي لـ غوكو؟",
+      "questionText_en": "What is Goku's birth Saiyan name?",
+      "options_ar": [
+        "كاكاروت",
+        "فيجيتا",
+        "راديتز",
+        "باردوك"
+      ],
+      "options_en": [
+        "Kakarot",
+        "Vegeta",
+        "Raditz",
+        "Bardock"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "ما هو اسم الكوكب الأصلي للسايان الذي دمره فريزا؟",
+      "questionText_en": "What is the name of the Saiyan homeworld destroyed by Frieza?",
+      "options_ar": [
+        "كوكب فيجيتا",
+        "كوكب ناميك",
+        "كوكب سادالا",
+        "كوكب ياردات"
+      ],
+      "options_en": [
+        "Planet Vegeta",
+        "Planet Namek",
+        "Planet Sadala",
+        "Planet Yardrat"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "من هو مخترع ضربة الـ 'كاميهاميها' الأسطورية التي تعلمها غوكو منه؟",
+      "questionText_en": "Who is the creator of the iconic Kamehameha technique?",
+      "options_ar": [
+        "المعلم روشي",
+        "الملك كاي",
+        "كاميه",
+        "بيكور"
+      ],
+      "options_en": [
+        "Master Roshi",
+        "King Kai",
+        "Kami",
+        "Piccolo"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "من هو الابن الأكبر لغوكو والذي يمتلك طاقة كامنة مرعبة تظهر عند غضبه؟",
+      "questionText_en": "Who is Goku's eldest son who possesses immense hidden power?",
+      "options_ar": [
+        "جوهان",
+        "غوتين",
+        "ترانكس",
+        "بان"
+      ],
+      "options_en": [
+        "Gohan",
+        "Goten",
+        "Trunks",
+        "Pan"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "من هو الشرير الذي قام بقتل كوريلين على كوكب ناميك وتسبب في تحول غوكو لـ سوبر سايان لأول مرة؟",
+      "questionText_en": "Who killed Krillin on Planet Namek, triggering Goku's first Super Saiyan transformation?",
+      "options_ar": [
+        "فريزا",
+        "سيل",
+        "ماجين بو",
+        "فيجيتا"
+      ],
+      "options_en": [
+        "Frieza",
+        "Cell",
+        "Majin Buu",
+        "Vegeta"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "كم عدد كرات التنين (Dragon Balls) التي يجب جمعها لاستدعاء التنين شينرون؟",
+      "questionText_en": "How many Dragon Balls are needed to summon Shenron?",
+      "options_ar": [
+        "7 كرات",
+        "6 كرات",
+        "5 كرات",
+        "8 كرات"
+      ],
+      "options_en": [
+        "7 Balls",
+        "6 Balls",
+        "5 Balls",
+        "8 Balls"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "من هو إله الدمار الخاص بالكون السابع (Universe 7)؟",
+      "questionText_en": "Who is the God of Destruction for Universe 7?",
+      "options_ar": [
+        "بيروس",
+        "تشامبا",
+        "ويس",
+        "زينو"
+      ],
+      "options_en": [
+        "Beerus",
+        "Champa",
+        "Whis",
+        "Zeno"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "ما هو اسم الملاك والمساعد الخاص بإله الدمار بيروس؟",
+      "questionText_en": "What is the name of Beerus's attendant and martial arts master?",
+      "options_ar": [
+        "ويس",
+        "فادوس",
+        "الملاك الأكبر",
+        "ميرس"
+      ],
+      "options_en": [
+        "Whis",
+        "Vados",
+        "Grand Priest",
+        " Merus"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما هو اسم الاندماج الناتج بين غوكو وفيجيتا باستخدام أقراط البوتارا (Potara)؟",
+      "questionText_en": "What is the name of Goku and Vegeta's fusion using Potara earrings?",
+      "options_ar": [
+        "فيجيتو",
+        "غوجيتا",
+        "غوتينكس",
+        "غوكيتدا"
+      ],
+      "options_en": [
+        "Vegito",
+        "Gogeta",
+        "Gotenks",
+        "Goketa"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "ما هو اسم الاندماج الناتج عن رقصة الاندماج (Fusion Dance) بين غوكو وفيجيتا؟",
+      "questionText_en": "What is the name of Goku and Vegeta's fusion via the Fusion Dance?",
+      "options_ar": [
+        "غوجيتا",
+        "فيجيتو",
+        "غوتينكس",
+        "كافلا"
+      ],
+      "options_en": [
+        "Gogeta",
+        "Vegito",
+        "Gotenks",
+        "Kefla"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "من هي عبقرية التكنولوجيا وزوجة الأمير فيجيتا؟",
+      "questionText_en": "Who is the tech genius and wife of Prince Vegeta?",
+      "options_ar": [
+        "بولما",
+        "تشي تشي",
+        "أندرويد 18",
+        "فيديل"
+      ],
+      "options_en": [
+        "Bulma",
+        "Chi-Chi",
+        "Android 18",
+        "Videl"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "إلى أي عرق ينتمي بيكولو (Piccolo)؟",
+      "questionText_en": "To which race does Piccolo belong?",
+      "options_ar": [
+        "الناميكيين",
+        "السايان",
+        "البشر",
+        "الصقيع"
+      ],
+      "options_en": [
+        "Namekians",
+        "Saiyans",
+        "Humans",
+        "Frieza Race"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "من هو الشرير الشبيه بغوكو تماماً والذي عاث فساداً في مستقبل ترانكس؟",
+      "questionText_en": "Who is the villain that looks exactly like Goku and destroyed Future Trunks' timeline?",
+      "options_ar": [
+        "غوكو بلاك",
+        "زاماسو",
+        "مورو",
+        "بلاك فريزا"
+      ],
+      "options_en": [
+        "Goku Black",
+        "Zamasu",
+        "Moro",
+        "Black Frieza"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما هي الهيئة أو الحالة الأسطورية التي وصل إليها غوكو في بطولة القوة وتعتمد على تحرك الجسد تلقائياً؟",
+      "questionText_en": "What state did Goku achieve in the Tournament of Power where the body moves automatically?",
+      "options_ar": [
+        "الغريزة الفائقة (Ultra Instinct)",
+        "الغرور الفائق (Ultra Ego)",
+        "سوبر سايان بلو",
+        "السوبر سايان 4"
+      ],
+      "options_en": [
+        "Ultra Instinct",
+        "Ultra Ego",
+        "Super Saiyan Blue",
+        "Super Saiyan 4"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "من هو المحارب الذي فاز ببطولة القوة رسمياً وتمنى أمنية استعادة الأكوان؟",
+      "questionText_en": "Who officially won the Tournament of Power for Universe 7 and made the final wish?",
+      "options_ar": [
+        "أندرويد 17",
+        "غوكو",
+        "فيجيتا",
+        "فريزا"
+      ],
+      "options_en": [
+        "Android 17",
+        "Goku",
+        "Vegeta",
+        "Frieza"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "من هو والد غوكو الحقيقي الذي قاد تمردًا في اللحظات الأخيرة ضد فريزا؟",
+      "questionText_en": "Who is Goku's biological father who fought Frieza until the end?",
+      "options_ar": [
+        "باردوك",
+        "الملك فيجيتا",
+        "بارادوس",
+        "راديتز"
+      ],
+      "options_en": [
+        "Bardock",
+        "King Vegeta",
+        "Paragus",
+        "Raditz"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما هو صلة القرابة بين المحارب راديتز وغوكو؟",
+      "questionText_en": "What is Raditz's relationship to Goku?",
+      "options_ar": [
+        "أخوه الأكبر",
+        "عمه",
+        "والده",
+        "ابن عمه"
+      ],
+      "options_en": [
+        "His older brother",
+        "His uncle",
+        "His father",
+        "His cousin"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "ما هو اللقب الملكي الرسمي لـ فيجيتا؟",
+      "questionText_en": "What is Vegeta's official royal title?",
+      "options_ar": [
+        "أمير السايان",
+        "ملك السايان",
+        "إله السايان",
+        "قائد الجيش"
+      ],
+      "options_en": [
+        "Prince of Saiyans",
+        "King of Saiyans",
+        "God of Saiyans",
+        "Army Commander"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "ما اسم الجهاز الذي تستخدمه جيوش فريزا على الرأس لقياس مستويات طاقة الخصوم؟",
+      "questionText_en": "What is the device worn on the ear used to measure power levels?",
+      "options_ar": [
+        "السكاوتر (Scouter)",
+        "الرادار",
+        "الكبسولة",
+        "السينزو"
+      ],
+      "options_en": [
+        "Scouter",
+        "Radar",
+        "Capsule",
+        "Senzu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "ما اسم التنين الخاص بكوكب ناميك والذي يمكنه تحقيق 3 أمنيات؟",
+      "questionText_en": "What is the name of Planet Namek's dragon who can grant 3 wishes?",
+      "options_ar": [
+        "بورونغا",
+        "شينرون",
+        "سوبر شينرون",
+        "أولونغ"
+      ],
+      "options_en": [
+        "Porunga",
+        "Shenron",
+        "Super Shenron",
+        "Oolong"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "إلى أي كوكب سافر غوكو بعد قتاله مع فريزا وتعلّم هناك تقنية الاندفاع الآني (Instant Transmission)؟",
+      "questionText_en": "To which planet did Goku escape after Namek to learn Instant Transmission?",
+      "options_ar": [
+        "كوكب ياردات",
+        "كوكب ناميك",
+        "كوكب كاي الشمالي",
+        "كوكب الفضاء 419"
+      ],
+      "options_en": [
+        "Planet Yardrat",
+        "Planet Namek",
+        "North Kai's Planet",
+        "Planet 419"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "من هو العالم المجنون وصاحب جيش الشريط الأحمر الذي صنع الأندرويدز وسيل؟",
+      "questionText_en": "Who is the Red Ribbon Army scientist who created the Androids and Cell?",
+      "options_ar": [
+        "الدكتور جيرو",
+        "الدكتور بريفز",
+        "الدكتور ميو",
+        "الدكتور فلوت"
+      ],
+      "options_en": [
+        "Dr. Gero",
+        "Dr. Briefs",
+        "Dr. Myuu",
+        "Dr. Flute"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "لكي يصل سيل (Cell) لشروطه المثالية الكاملة (Perfect Form)، كان عليه امتصاص من؟",
+      "questionText_en": "To achieve his Perfect Form, Cell had to absorb which Androids?",
+      "options_ar": [
+        "أندرويد 17 و 18",
+        "أندرويد 16 و 19",
+        "أندرويد 19 و 20",
+        "أندرويد 13 و 14"
+      ],
+      "options_en": [
+        "Android 17 and 18",
+        "Android 16 and 19",
+        "Android 19 and 20",
+        "Android 13 and 14"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "من هو أول محارب فجّر طاقته ووصل إلى تحول السوبر سايان 2 (Super Saiyan 2) في قتال سيل؟",
+      "questionText_en": "Who was the first character to unlock Super Saiyan 2 during the Cell Games?",
+      "options_ar": [
+        "جوهان",
+        "غوكو",
+        "فيجيتا",
+        "ترانكس المستقبل"
+      ],
+      "options_en": [
+        "Gohan",
+        "Goku",
+        "Vegeta",
+        "Future Trunks"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "كيف ضحى غوكو بحياته لإنقاذ الأرض من سيل عندما قرر تدمير نفسه؟",
+      "questionText_en": "How did Goku sacrifice himself to save Earth from Cell's self-destruction?",
+      "options_ar": [
+        "نقله بـ الاندفاع الآني لكوكب كاي الشمالي",
+        "أطلق عليه كاميهاميها خارقة",
+        "دفعه إلى الشمس",
+        "حبسه في غرفة الوقت والروح"
+      ],
+      "options_en": [
+        "Teleported him to King Kai's planet via Instant Transmission",
+        "Blasted him with a Full Power Kamehameha",
+        "Pushed him into the Sun",
+        "Trapped him in the Hyperbolic Time Chamber"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "من هي الأندرويد التي تزوجها كوريلين وأنجب منها ابنته مارون؟",
+      "questionText_en": "Which Android did Krillin marry?",
+      "options_ar": [
+        "أندرويد 18",
+        "أندرويد 21",
+        "أندرويد 16",
+        "أندرويد 17"
+      ],
+      "options_en": [
+        "Android 18",
+        "Android 21",
+        "Android 16",
+        "Android 17"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما اسم الساحر الشرير الذي قام بالتحكم في فيجيتا (ماجين فيجيتا) وإيقاظ ماجين بو؟",
+      "questionText_en": "Who is the evil wizard who controlled Vegeta and awakened Majin Buu?",
+      "options_ar": [
+        "بابيدي",
+        "بيبيدي",
+        "دابورا",
+        "مورو"
+      ],
+      "options_en": [
+        "Babidi",
+        "Bibidi",
+        "Dabura",
+        "Moro"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "ما هو مستوى السوبر سايان الذي استخدمه غوكو لأول مرة ضد ماجين بو السمين وصدم به الجميع بطول شعره؟",
+      "questionText_en": "Which Super Saiyan form did Goku show for the first time against Fat Buu?",
+      "options_ar": [
+        "سوبر سايان 3",
+        "سوبر سايان 2",
+        "سوبر سايان 4",
+        "سوبر سايان غود"
+      ],
+      "options_en": [
+        "Super Saiyan 3",
+        "Super Saiyan 2",
+        "Super Saiyan 4",
+        "Super Saiyan God"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "ما اسم الاندماج بالرقص الذي نشأ بين ترانكس الصغير وغوتين؟",
+      "questionText_en": "What is the name of the fusion between kid Trunks and Goten?",
+      "options_ar": [
+        "غوتينكس",
+        "فيجيتو",
+        "غوجيتا",
+        "ترانكتين"
+      ],
+      "options_en": [
+        "Gotenks",
+        "Vegito",
+        "Gogeta",
+        "Trunkten"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "ما هو الهجوم النهائي الحاسم الذي استخدمه غوكو لإبادة كيد بو (Kid Buu) تماماً؟",
+      "questionText_en": "What was the final attack Goku used to completely destroy Kid Buu?",
+      "options_ar": [
+        "كرة الطاقة الحيوية (Genki Dama / Spirit Bomb)",
+        "سوبر كاميهاميها",
+        "فاينال فلاش",
+        "قبضة التنين"
+      ],
+      "options_en": [
+        "Genki Dama (Spirit Bomb)",
+        "Super Kamehameha",
+        "Final Flash",
+        "Dragon Fist"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "من هو المقاتل البشري ومحبوب الجماهير المزيف الذي يدعي دائماً أنه منقذ الأرض؟",
+      "questionText_en": "Who is the showboat human martial artist credited with saving Earth?",
+      "options_ar": [
+        "مستر ساتان (Hercule)",
+        "يامتشا",
+        "تينشينهان",
+        "تشاوتزو"
+      ],
+      "options_en": [
+        "Mr. Satan (Hercule)",
+        "Yamcha",
+        "Tien",
+        "Chiaotzu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "من هو التجسيد البشري الطيب لروح كيد بو الذي التقى به غوكو في نهاية دراجون بول Z؟",
+      "questionText_en": "Who is the good human reincarnation of Kid Buu met at the end of DBZ?",
+      "options_ar": [
+        "أوب (Uub)",
+        "بوجاك",
+        "جيريم",
+        "برولي"
+      ],
+      "options_en": [
+        "Uub",
+        "Bojack",
+        "Jiren",
+        "Broly"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "كم عدد السايان ذوي القلوب النقية المطلوبين لإتمام طقوس تحول السوبر سايان غود (Super Saiyan God)؟",
+      "questionText_en": "How many pure-hearted Saiyans are needed for the Super Saiyan God ritual?",
+      "options_ar": [
+        "5 يصبون طاقتهم في سادس",
+        "3 فقط",
+        "7 سايان متطابقين",
+        "4 سايان"
+      ],
+      "options_en": [
+        "5 pouring energy into a 6th",
+        "3 only",
+        "7 matching Saiyans",
+        "4 Saiyans"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما هو الاسم الآخر والبديل لتحول السوبر سايان بلو (Super Saiyan Blue)؟",
+      "questionText_en": "What is the alternative official name for Super Saiyan Blue?",
+      "options_ar": [
+        "سوبر سايان غود سوبر سايان (SSGSS)",
+        "سوبر سايان 5",
+        "السايان الملكي",
+        "الغريزة الزرقاء"
+      ],
+      "options_en": [
+        "Super Saiyan God Super Saiyan (SSGSS)",
+        "Super Saiyan 5",
+        "Royal Saiyan",
+        "Blue Instinct"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "ما اسم الهيئة الذهبية الجديدة والخارقة التي وصل إليها فريزا للانتقام في دراجون بول سوبر؟",
+      "questionText_en": "What is Frieza's bright new golden form called?",
+      "options_ar": [
+        "غولدن فريزا",
+        "ميغا فريزا",
+        "بلاك فريزا",
+        "فريزا التطور المكتمل"
+      ],
+      "options_en": [
+        "Golden Frieza",
+        "Mega Frieza",
+        "Black Frieza",
+        "Perfect Frieza"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "من هو القاتل المأجور والأسطوري من الكون السادس الذي يمتلك مهارة قفزة الوقت (Time Skip)؟",
+      "questionText_en": "Who is the legendary Universe 6 assassin with the Time Skip ability?",
+      "options_ar": [
+        "هيت (Hit)",
+        "كابا",
+        "فروست",
+        "جيس"
+      ],
+      "options_en": [
+        "Hit",
+        "Cabba",
+        "Frost",
+        "Jeice"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "ما هي الهوية الحقيقية لـ غوكو بلاك (Goku Black)؟",
+      "questionText_en": "What is the true identity of Goku Black?",
+      "options_ar": [
+        "زاماسو من خط زمني آخر سرق جسد غوكو",
+        "أخو غوكو التوأم",
+        "سيل متنكر",
+        "مستنسخ صنعه الدكتور جيرو"
+      ],
+      "options_en": [
+        "Zamasu from another timeline who stole Goku's body",
+        "Goku's twin brother",
+        "Cell in disguise",
+        "A clone created by Dr. Gero"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "من هو حاكم كل الأكوان والملقب بـ ملك كل شيء والذي يخشاه الجميع لدرجة محو الأكوان بلحظة؟",
+      "questionText_en": "Who is the supreme ruler of all universes, feared by all Gods?",
+      "options_ar": [
+        "زينو ساما (Zeno)",
+        "الملاك الأكبر",
+        "بيروس",
+        "زالاما"
+      ],
+      "options_en": [
+        "Zeno-sama",
+        "Grand Priest",
+        "Beerus",
+        "Zalama"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "من هو المقاتل الأقوى والمميت من الكون الـ 11 وعضو فخر الفرسان الذي واجه غوكو بالنهاية؟",
+      "questionText_en": "Who is Universe 11's ultimate mortal warrior fought by Goku in the finals?",
+      "options_ar": [
+        "جيرين (Jiren)",
+        "توبو",
+        "ديسبو",
+        "أنيلوزا"
+      ],
+      "options_en": [
+        "Jiren",
+        "Toppo",
+        "Dyspo",
+        "Aniraza"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "ما اسم الحبوب الطبية السحرية التي يزرعها القط كورين وتشفى الجروح وتعيد الطاقة فوراً؟",
+      "questionText_en": "What are the magical beans grown by Korin that heal injuries instantly?",
+      "options_ar": [
+        "حبوب السينزو (Senzu Beans)",
+        "ثمار شجرة القوة",
+        "مكسرات الكاي",
+        "كبسولات الشفاء"
+      ],
+      "options_en": [
+        "Senzu Beans",
+        "Tree of Might Fruit",
+        "Kai Nuts",
+        "Healing Capsules"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "ما التحول الجديد والحصري الذي وصل إليه فيجيتا في المانجا للتنافس مع غريزة غوكو ويعتمد على طاقة التدمير؟",
+      "questionText_en": "What destruction-based form did Vegeta exclusive unlock in the manga?",
+      "options_ar": [
+        "الغرور الفائق (Ultra Ego)",
+        "الغريزة الفائقة",
+        "سوبر سايان 5",
+        "سوبر سايان بلو المتطور"
+      ],
+      "options_en": [
+        "Ultra Ego",
+        "Ultra Instinct",
+        "Super Saiyan 5",
+        "Super Saiyan Blue Evolved"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "ما اسم الهيئة الخارقة والجديدة التي تحول إليها جوهان في فيلم (Dragon Ball Super: Super Hero)؟",
+      "questionText_en": "What is Gohan's ultimate new form from the Super Hero movie called?",
+      "options_ar": [
+        "جوهان الوحش (Gohan Beast)",
+        "جوهان الغريزة",
+        "ألتيميت جوهان 2",
+        "سوبر سايان وايت"
+      ],
+      "options_en": [
+        "Gohan Beast",
+        "Gohan Instinct",
+        "Ultimate Gohan 2",
+        "Super Saiyan White"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم الساياني الأسطوري الهائج الذي يمتلك طاقة خضراء لا نهائية وظهر كخصم ثم صديق لغوكو؟",
+      "questionText_en": "Who is the Legendary Super Saiyan known for his unlimited green-tinted energy?",
+      "options_ar": [
+        "برولي (Broly)",
+        "بارادوس",
+        "نابا",
+        "تارلس"
+      ],
+      "options_en": [
+        "Broly",
+        "Paragus",
+        "Nappa",
+        "Turles"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "من هو الجد البشري بالتبني الذي عثر على غوكو الغضيع في الغابة وقام بتربيته وتسميته؟",
+      "questionText_en": "Who found baby Goku in the woods and raised him?",
+      "options_ar": [
+        "الجد جوهان",
+        "المعلم روشي",
+        "الملك أكس",
+        "الدكتور بريفز"
+      ],
+      "options_en": [
+        "Grandpa Gohan",
+        "Master Roshi",
+        "Ox-King",
+        "Dr. Briefs"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما اسم الغيمة السحرية الطائرة الصفراء التي كان غوكو يركبها في صغره؟",
+      "questionText_en": "What is the name of the magical yellow flying cloud Goku rides?",
+      "options_ar": [
+        "كينتو-أون (Nimbus)",
+        "غيمة شينرون",
+        "فلاينج كلاود",
+        "كبسولة الهواء"
+      ],
+      "options_en": [
+        "Kinto-un (Flying Nimbus)",
+        "Shenron Cloud",
+        "Flying Cloud",
+        "Air Capsule"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "أين تقع الكاميه هاوس (Kame House) المقر الرسمي لإقامة المعلم روشي؟",
+      "questionText_en": "Where is Master Roshi's permanent residence, the Kame House?",
+      "options_ar": [
+        "على جزيرة صغيرة معزولة في البحر",
+        "فوق برج كورين",
+        "في العاصمة الغربية",
+        "في مملكة الشياطين"
+      ],
+      "options_en": [
+        "On a tiny isolated island in the sea",
+        "On top of Korin Tower",
+        "In West City",
+        "In the Demon Realm"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "ماذا يحدث للسايان الطبيعي ذو الذيل عندما ينظر إلى القمر المكتمل؟",
+      "questionText_en": "What happens to a Saiyan with a tail when looking at a full moon?",
+      "options_ar": [
+        "ينقلب إلى قرد عملاق مرعب (Oozaru)",
+        "يموت فوراً",
+        "يفقد طاقته تماماً",
+        "يتحول لسوبر سايان تلقائياً"
+      ],
+      "options_en": [
+        "Transforms into a giant ape (Oozaru)",
+        "Dies instantly",
+        "Loses all energy",
+        "Turns Super Saiyan automatically"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "ما اسم المكان السحري في قصر كاميه حيث يمكن للمقاتل التدرب لمدة سنة كاملة بينما يمر يوم واحد فقط في الخارج؟",
+      "questionText_en": "What is the room in Kami's lookout where 1 year inside equals 1 day outside?",
+      "options_ar": [
+        "غرفة الوقت والروح (Hyperbolic Time Chamber)",
+        "برج كورين تيك",
+        "مستودع الكبسولات",
+        "مملكة كاي العليا"
+      ],
+      "options_en": [
+        "Hyperbolic Time Chamber",
+        "Korin Tech Tower",
+        "Capsule Vault",
+        "Grand Kai Realm"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "من هو ملك عالم الشياطين الذي تحكم فيه بابيدي وحارب جوهان بسيفه وبصق على المقاتلين ليحولهم لحجر؟",
+      "questionText_en": "Who is the King of the Demon Realm controlled by Babidi whose spit turns people to stone?",
+      "options_ar": [
+        "دابورا",
+        "مورو",
+        "بوجاك",
+        "جارليك جونيور"
+      ],
+      "options_en": [
+        "Dabura",
+        "Moro",
+        "Bojack",
+        "Garlic Jr."
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "ما اسم الشركة العملاقة التي تملكها عائلة بولما وتصنع الكبسولات المضغوطة؟",
+      "questionText_en": "What is the multi-billion company owned by Bulma's family?",
+      "options_ar": [
+        "مؤسسة الكبسولة (Capsule Corp)",
+        "ريد ريبون تك",
+        "يوتسوبا إنتيربرايز",
+        "مجموعة زد العالمية"
+      ],
+      "options_en": [
+        "Capsule Corp",
+        "Red Ribbon Tech",
+        "Yotsuba Enterprises",
+        "Z Global Group"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

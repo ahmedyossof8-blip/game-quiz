@@ -1,0 +1,960 @@
+{
+  "anime": "One Piece",
+  "key": "one_piece",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "مين أول شخص انضم لطاقم قبعة القش؟",
+      "questionText_en": "Who was the first person to join the crew?",
+      "options_ar": [
+        "سانجي",
+        "زورو",
+        "نامي",
+        "يوسوب"
+      ],
+      "options_en": [
+        "Sanji",
+        "Zoro",
+        "Nami",
+        "Usopp"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "ما هي المكافأة الأولى على ملصق لوفي؟",
+      "questionText_en": "What was Luffy's first bounty?",
+      "options_ar": [
+        "15 مليون",
+        "30 مليون",
+        "100 مليون",
+        "80 مليون"
+      ],
+      "options_en": [
+        "15M",
+        "30M",
+        "100M",
+        "80M"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "مين الأدميرال اللي بيمتلك قدرة الضوء؟",
+      "questionText_en": "Which Admiral has the power of light?",
+      "options_ar": [
+        "أكاينو",
+        "أوكيجي",
+        "كيزارو",
+        "فوجيتورا"
+      ],
+      "options_en": [
+        "Akainu",
+        "Aokiji",
+        "Kizaru",
+        "Fujitora"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما اسم سيف زورو الذي أخذته من هيوري في وانو؟",
+      "questionText_en": "What is the name of Zoro's sword from Hiyori?",
+      "options_ar": [
+        "شوسوي",
+        "إنما",
+        "وادو إيتشيمونجي",
+        "كيتيتسو"
+      ],
+      "options_en": [
+        "Shusui",
+        "Enma",
+        "Wado Ichimonji",
+        "Kitetsu"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "كم عدد قراصنة التشيبوكاي الأصليين؟",
+      "questionText_en": "How many original Shichibukai were there?",
+      "options_ar": [
+        "5",
+        "7",
+        "9",
+        "4"
+      ],
+      "options_en": [
+        "5",
+        "7",
+        "9",
+        "4"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "من الذي أعطى لوفي قبعة القش؟",
+      "questionText_en": "Who gave Luffy his Straw Hat?",
+      "options_ar": [
+        "جول دي روجر",
+        "شانكس",
+        "غارب",
+        "إيس"
+      ],
+      "options_en": [
+        "Gol D. Roger",
+        "Shanks",
+        "Garp",
+        "Ace"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "أين أعدم ملك القراصنة جول دي روجر؟",
+      "questionText_en": "Where was Gol D. Roger executed?",
+      "options_ar": [
+        "لوج تاون",
+        "واتر 7",
+        "أوهارا",
+        "مارين فورد"
+      ],
+      "options_en": [
+        "Loguetown",
+        "Water 7",
+        "Ohara",
+        "Marineford"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "بماذا يتم تشغيل جسد فرانكي السايبورغ؟",
+      "questionText_en": "What fuels Franky's cyborg body?",
+      "options_ar": [
+        "الكهرباء",
+        "المنشطات",
+        "الكولا",
+        "القهوة"
+      ],
+      "options_en": [
+        "Electricity",
+        "Steroids",
+        "Cola",
+        "Coffee"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "من يستطيع قراءة البونغليف في طاقم لوفي؟",
+      "questionText_en": "Who in the crew can read Poneglyphs?",
+      "options_ar": [
+        "نامي",
+        "روبين",
+        "بروك",
+        "لوفي"
+      ],
+      "options_en": [
+        "Nami",
+        "Robin",
+        "Brook",
+        "Luffy"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "ما اسم سفينة طاقم قبعة القش الأولى؟",
+      "questionText_en": "What was the name of the first Straw Hat ship?",
+      "options_ar": [
+        "غوينغ ميري",
+        "أورو جاكسون",
+        "ريد فورس",
+        "موبي ديك"
+      ],
+      "options_en": [
+        "Going Merry",
+        "Oro Jackson",
+        "Red Force",
+        "Moby Dick"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "من هو قائد الأسطول الحالي للبحرية؟",
+      "questionText_en": "Who is the current Fleet Admiral?",
+      "options_ar": [
+        "سينجوكو",
+        "أكاينو",
+        "كيزارو",
+        "كوزان"
+      ],
+      "options_en": [
+        "Sengoku",
+        "Akainu",
+        "Kizaru",
+        "Kuzan"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "ما هو اللقب المشهور به القرصان دون كيهوتي دوفلامينغو؟",
+      "questionText_en": "What is Doflamingo's underworld codename?",
+      "options_ar": [
+        "الجوكر",
+        "الطائر",
+        "الملك",
+        "الظل"
+      ],
+      "options_en": [
+        "Joker",
+        "The Fly",
+        "King",
+        "Shadow"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "كم سنة قضاها طاقم قبعة القش في التدريب خلال السنتين؟",
+      "questionText_en": "How long was the Straw Hat timeskip training?",
+      "options_ar": [
+        "سنة",
+        "سنتين",
+        "3 سنوات",
+        "5 سنوات"
+      ],
+      "options_en": [
+        "1 Year",
+        "2 Years",
+        "3 Years",
+        "5 Years"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما اسم الجزيرة المائية التي صُنعت فيها سفينة سوني؟",
+      "questionText_en": "Where was Thousand Sunny built?",
+      "options_ar": [
+        "واتر 7",
+        "إنيس لابي",
+        "أوهارا",
+        "شابوندي"
+      ],
+      "options_en": [
+        "Water 7",
+        "Enies Lobby",
+        "Ohara",
+        "Sabaody"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما هي الفاكهة التي كان يمتلكها بورتغاس دي إيس؟",
+      "questionText_en": "What fruit did Portgas D. Ace have?",
+      "options_ar": [
+        "ميرا ميرا",
+        "غورو غورو",
+        "ماجو ماجو",
+        "يامي يامي"
+      ],
+      "options_en": [
+        "Mera Mera",
+        "Goro Goro",
+        "Magu Magu",
+        "Yami Yami"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "من هو العضو رقم 10 الذي انضم رسمياً للطاقم؟",
+      "questionText_en": "Who is the 10th member to officially join?",
+      "options_ar": [
+        "جينبي",
+        "كاروت",
+        "ياماتو",
+        "فيفي"
+      ],
+      "options_en": [
+        "Jinbe",
+        "Carrot",
+        "Yamato",
+        "Vivi"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما اسم الفاكهة الشيطانية التي أكلها لوفي؟ (الاسم الحقيقي)",
+      "questionText_en": "What is the real name of Luffy's Devil Fruit?",
+      "options_ar": [
+        "غومو غومو",
+        "هيتو هيتو: نموذج نيكا",
+        "يامي يامي",
+        "غورا غورا"
+      ],
+      "options_en": [
+        "Gomu Gomu",
+        "Hito Hito: Model Nika",
+        "Yami Yami",
+        "Gura Gura"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "من هو الأب البيولوجي لـ بورتغاس دي إيس؟",
+      "questionText_en": "Who is Portgas D. Ace's biological father?",
+      "options_ar": [
+        "مونكي دي غارب",
+        "جول دي روجر",
+        "اللحية البيضاء",
+        "دراغون"
+      ],
+      "options_en": [
+        "Monkey D. Garp",
+        "Gol D. Roger",
+        "Whitebeard",
+        "Dragon"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "ما هي الجزيرة التي ينحدر منها لوفي وإيس وسابو؟",
+      "questionText_en": "Which island did Luffy, Ace, and Sabo grow up on?",
+      "options_ar": [
+        "جزيرة الفجر",
+        "لوج تاون",
+        "أوهارا",
+        "جزيرة القرع"
+      ],
+      "options_en": [
+        "Dawn Island",
+        "Loguetown",
+        "Ohara",
+        "Drum Island"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "ما اسم سفينة قراصنة اللحية البيضاء؟",
+      "questionText_en": "What is the name of Whitebeard's ship?",
+      "options_ar": [
+        "موبي ديك",
+        "ريد فورس",
+        "أورو جاكسون",
+        "سيربروس"
+      ],
+      "options_en": [
+        "Mobi Dick",
+        "Red Force",
+        "Oro Jackson",
+        "Cerberus"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "من هو اليونكو الملقب بـ ملك الوحوش؟",
+      "questionText_en": "Which Yonko is known as the King of the Beasts?",
+      "options_ar": [
+        "كايدو",
+        "البيغ مام",
+        "اللحية السوداء",
+        "شانكس"
+      ],
+      "options_en": [
+        "Kaido",
+        "Big Mom",
+        "Blackbeard",
+        "Shanks"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "ما هو اسم السيف العملاق الحاد الذي يستعمله ميهوك؟",
+      "questionText_en": "What is the name of Mihawk's main sword?",
+      "options_ar": [
+        "يورو",
+        "شوسوي",
+        "إنما",
+        "رايجين"
+      ],
+      "options_en": [
+        "Yoru",
+        "Shusui",
+        "Enma",
+        "Raijin"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما هي أعلى رتبة وصل إليها كوبي في البحرية حتى الآن؟",
+      "questionText_en": "What is Koby's current rank in the Marines?",
+      "options_ar": [
+        "أدميرال",
+        "كابتن (عقيد)",
+        "نائب أدميرال",
+        "ملازم أول"
+      ],
+      "options_en": [
+        "Admiral",
+        "Captain",
+        "Vice Admiral",
+        "Lieutenant"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "من هو مبتكر ومصمم سفينة غوينغ ميري؟",
+      "questionText_en": "Who designed the Going Merry?",
+      "options_ar": [
+        "ميري",
+        "فرانكي",
+        "آيسبرغ",
+        "توم"
+      ],
+      "options_en": [
+        "Merry",
+        "Franky",
+        "Iceburg",
+        "Tom"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "من هو العضو الذي غادر الطاقم مؤقتاً في واتر 7 بسبب السفينة؟",
+      "questionText_en": "Who left the crew temporarily in Water 7?",
+      "options_ar": [
+        "زورو",
+        "سانجي",
+        "يوسوب",
+        "تشوبر"
+      ],
+      "options_en": [
+        "Zoro",
+        "Sanji",
+        "Usopp",
+        "Chopper"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "ما اسم الجزيرة الطائرة التي يحكمها إينيل؟",
+      "questionText_en": "What is the name of the sky island ruled by Enel?",
+      "options_ar": [
+        "سكايبيا",
+        "الأمازون ليلي",
+        "جزيرة البرمائيين",
+        "أوهارا"
+      ],
+      "options_en": [
+        "Skypiea",
+        "Amazon Lily",
+        "Fishman Island",
+        "Ohara"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما اسم الفاكهة التي أكلها دوفلامينغو؟",
+      "questionText_en": "What Devil Fruit did Doflamingo eat?",
+      "options_ar": [
+        "إيتو إيتو نو مي",
+        "أوب أوب نو مي",
+        "موتشي موتشي",
+        "هيا هيا"
+      ],
+      "options_en": [
+        "Ito Ito no Mi",
+        "Ope Ope no Mi",
+        "Mochi Mochi",
+        "Hie Hie"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "ما هي صلة القرابة بين مونكي دي غارب ولوفي؟",
+      "questionText_en": "What is Garp's relationship to Luffy?",
+      "options_ar": [
+        "والده",
+        "عمه",
+        "جده",
+        "أخوه"
+      ],
+      "options_en": [
+        "Father",
+        "Uncle",
+        "Grandfather",
+        "Brother"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "من هو الشخص الذي قتل أسير السجن والقرصان إيس؟",
+      "questionText_en": "Who killed Portgas D. Ace?",
+      "options_ar": [
+        "أكاينو",
+        "كيزارو",
+        "أوكيجي",
+        "تيتش"
+      ],
+      "options_en": [
+        "Akainu",
+        "Kizaru",
+        "Aokiji",
+        "Teach"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "ما اسم سفينة طاقم قراصنة شانكس؟",
+      "questionText_en": "What is the name of Shanks' ship?",
+      "options_ar": [
+        "ريد فورس",
+        "موبي ديك",
+        "سيربروس",
+        "أورو جاكسون"
+      ],
+      "options_en": [
+        "Red Force",
+        "Moby Dick",
+        "Cerberus",
+        "Oro Jackson"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "ما اسم عاصمة مملكة ألواباستا؟",
+      "questionText_en": "What is the capital city of Alabasta?",
+      "options_ar": [
+        "ألوبارنا",
+        "يوبا",
+        "راينبيس",
+        "إيرومالو"
+      ],
+      "options_en": [
+        "Alubarna",
+        "Yuba",
+        "Rainbase",
+        "Erumalu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "من هو أول أدميرال استقال من البحرية بعد معركة البانك هازارد؟",
+      "questionText_en": "Which Admiral resigned after Punk Hazard fight?",
+      "options_ar": [
+        "أوكيجي (كوزان)",
+        "أكاينو",
+        "كيزارو",
+        "فوجيتورا"
+      ],
+      "options_en": [
+        "Aokiji (Kuzan)",
+        "Akainu",
+        "Kizaru",
+        "Fujitora"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "من هي والدة القرصان إيس؟",
+      "questionText_en": "Who is Ace's biological mother?",
+      "options_ar": [
+        "بورتغاس دي روج",
+        "نيفيرتاري تيتي",
+        "بيلمير",
+        "نيكو أولفيا"
+      ],
+      "options_en": [
+        "Portgas D. Rouge",
+        "Nefertari Titi",
+        "Bellemere",
+        "Nico Olvia"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما هي المكافأة المطلوبة لرأس بروك الأولى؟",
+      "questionText_en": "What was Brook's very first bounty?",
+      "options_ar": [
+        "33 مليون",
+        "80 مليون",
+        "50 مليون",
+        "10 ملايين"
+      ],
+      "options_en": [
+        "33M",
+        "80M",
+        "50M",
+        "10M"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "من هو الطبيب الأصلي الذي صنع زومبي موريا في ثريلر بارك؟",
+      "questionText_en": "Who was the doctor working with Moria in Thriller Bark?",
+      "options_ar": [
+        "الدكتور هوجباك",
+        "فيبانك",
+        "تشوبر",
+        "سيزر كلاون"
+      ],
+      "options_en": [
+        "Dr. Hogback",
+        "Vegapunk",
+        "Chopper",
+        "Caesar Clown"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "ما هو دور السايربوز الثوري سابو في المنظمة؟",
+      "questionText_en": "What is Sabo's rank in the Revolutionary Army?",
+      "options_ar": [
+        "الرجل الثاني (قائد الأركان)",
+        "القائد الأعلى",
+        "جاسوس سرّي",
+        "قائد الجيش الشرقي"
+      ],
+      "options_en": [
+        "No. 2 (Chief of Staff)",
+        "Supreme Leader",
+        "Undercover Spy",
+        "Eastern Commander"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "ما اسم الجزيرة التي تدرب فيها زورو أثناء السنتين؟",
+      "questionText_en": "Where did Zoro train during the timeskip?",
+      "options_ar": [
+        "جزيرة كورايغانا",
+        "روسكاينا",
+        "أمازون ليلي",
+        "شابوندي"
+      ],
+      "options_en": [
+        "Kuraigana Island",
+        "Ruskaina",
+        "Amazon Lily",
+        "Sabaody"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "ما اسم الفاكهة التي تملكها البيغ مام؟",
+      "questionText_en": "What Devil Fruit does Big Mom have?",
+      "options_ar": [
+        "سورو سورو نو مي",
+        "جورا جورا",
+        "موتشي موتشي",
+        "هيا هيا"
+      ],
+      "options_en": [
+        "Soru Soru no Mi",
+        "Gura Gura",
+        "Mochi Mochi",
+        "Hie Hie"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "من هو قائد الفرقة الأولى لقراصنة اللحية البيضاء؟",
+      "questionText_en": "Who was the 1st division commander of Whitebeard?",
+      "options_ar": [
+        "ماركو العنقاء",
+        "إيس",
+        "جوزو",
+        "فيستا"
+      ],
+      "options_en": [
+        "Marco the Phoenix",
+        "Ace",
+        "Jozu",
+        "Vista"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "ما هو نوع الهاكي الذي يستطيع به لوفي إسقاط الضعفاء بدون لمس؟",
+      "questionText_en": "Which Haki lets Luffy knock out weak opponents?",
+      "options_ar": [
+        "الهاكي الملكي",
+        "هاكي التصلب",
+        "هاكي التنبؤ",
+        "الهاكي الأزرق"
+      ],
+      "options_en": [
+        "Haoshoku (Conqueror's)",
+        "Busoshoku",
+        "Kenbunshoku",
+        "Blue Haki"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "ما اسم السفينة التي كان يقودها جولد دي روجر؟",
+      "questionText_en": "What was the name of Gol D. Roger's ship?",
+      "options_ar": [
+        "أورو جاكسون",
+        "موبي ديك",
+        "ريد فورس",
+        "تراست"
+      ],
+      "options_en": [
+        "Oro Jackson",
+        "Moby Dick",
+        "Red Force",
+        "Thrust"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "من هو الشخص الذي قطع قدم زيف (الساق الحمراء) في المانجا؟",
+      "questionText_en": "Who/What caused Zeff to lose his leg in the manga?",
+      "options_ar": [
+        "أكلها لإنقاذ نفسه",
+        "قطعها قرصان",
+        "صخرة في البحر",
+        "البحرية"
+      ],
+      "options_en": [
+        "He ate it to survive",
+        "An enemy pirate",
+        "A rock in the sea",
+        "Marines"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم التنين الذي يعتبر الهيئة الحيوانية لـ كايدو؟",
+      "questionText_en": "What animal form does Kaido transform into?",
+      "options_ar": [
+        "تنين شرقي أزرق",
+        "تنين غربي أحمر",
+        "صقر عملاق",
+        "طائر فينيكس"
+      ],
+      "options_en": [
+        "Azure Eastern Dragon",
+        "Red Western Dragon",
+        "Giant Hawk",
+        "Phoenix"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "ما اسم الحارس الشخصي لـ فيغابانك وقائد فرقة العلم؟",
+      "questionText_en": "Who is Vegapunk's bodyguard?",
+      "options_ar": [
+        "سينتومارو",
+        "كوزان",
+        "باثولوميو كوما",
+        "روب لوتشي"
+      ],
+      "options_en": [
+        "Sentomaru",
+        "Kuzan",
+        "Bartholomew Kuma",
+        "Rob Lucci"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "من هو مستخدم فاكهة الجاذبية (زوشي زوشي نو مي)؟",
+      "questionText_en": "Who uses the gravity Devil Fruit?",
+      "options_ar": [
+        "فوجيتورا",
+        "أكاينو",
+        "كيزارو",
+        "ريوكوجيو"
+      ],
+      "options_en": [
+        "Fujitora",
+        "Akainu",
+        "Kizaru",
+        "Ryokugyu"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "ما اسم السيف الأسطوري الذي كان يملكه الساموراي ريوما؟",
+      "questionText_en": "What is the legendary sword owned by Ryuma?",
+      "options_ar": [
+        "شوسوي",
+        "إنما",
+        "كيتيتسو الثالث",
+        "وادو"
+      ],
+      "options_en": [
+        "Shusui",
+        "Enma",
+        "Kitetsu III",
+        "Wado"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "كم تبلغ المكافأة الأخيرة الموضوعة على رأس كاتاكوري؟",
+      "questionText_en": "What is Katakuri's final bounty?",
+      "options_ar": [
+        "مليار و57 مليون",
+        "800 مليون",
+        "مليار ونصف",
+        "900 مليون"
+      ],
+      "options_en": [
+        "1.057B",
+        "800M",
+        "1.5B",
+        "900M"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "ما اسم المنظمة السرية التي كان يقودها كروكودايل في ألواباستا؟",
+      "questionText_en": "What was Crocodile's secret organization?",
+      "options_ar": [
+        "باروك وركس",
+        "سي بي 9",
+        "الأكاتسكي",
+        "النيو مارينز"
+      ],
+      "options_en": [
+        "Baroque Works",
+        "CP9",
+        "Akatsuki",
+        "New Marines"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "أي من أولاد البيغ مام يعتبر مستخدم فاكهة الموتشي؟",
+      "questionText_en": "Which Big Mom child uses Mochi fruit?",
+      "options_ar": [
+        "كاتاكوري",
+        "بيروسبيرو",
+        "أوفين",
+        "دايفوكو"
+      ],
+      "options_en": [
+        "Katakuri",
+        "Perospero",
+        "Oven",
+        "Daifuku"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "ما هي القرية التي وُلد فيها لوفي وبدأ منها رحلته؟",
+      "questionText_en": "Where was Luffy born?",
+      "options_ar": [
+        "قرية فوشا",
+        "لوج تاون",
+        "شابوندي",
+        "شيلز تاون"
+      ],
+      "options_en": [
+        "Foosha Village",
+        "Loguetown",
+        "Sabaody",
+        "Shells Town"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

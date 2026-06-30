@@ -1,0 +1,960 @@
+{
+  "anime": "Bleach",
+  "key": "bleach",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "ما اسم السيف الخاص بالقائد آيزن سوسكي؟ (#1)",
+      "questionText_en": "What is the name of Aizen Sosuke's Zanpakuto? (#1)",
+      "options_ar": [
+        "زانغيتسو",
+        "كيوكا سويغيتسو",
+        "سينبونزاكورا",
+        "هيليرينمارو"
+      ],
+      "options_en": [
+        "Zangetsu",
+        "Kyoka Suigetsu",
+        "Senbonzakura",
+        "Hyorinmaru"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "مين قائد الفرقة 11 المعروف بحبه للقتال؟ (#2)",
+      "questionText_en": "Who is the captain of Squad 11 known for loving fights? (#2)",
+      "options_ar": [
+        "زاراكي كينباتشي",
+        "بياكويا",
+        "توشيرو",
+        "شونسوي"
+      ],
+      "options_en": [
+        "Zaraki Kenpachi",
+        "Byakuya",
+        "Toshiro",
+        "Shunsui"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "ما اسم طور الإطلاق الثاني للإسبادا؟ (#3)",
+      "questionText_en": "What is the second release form of the Espada? (#3)",
+      "options_ar": [
+        "شيكاي",
+        "بانكاي",
+        "ريسوريكسيون سغوندا إيتابا",
+        "فولستانديغ"
+      ],
+      "options_en": [
+        "Shikai",
+        "Bankai",
+        "Resurrección: Segunda Etapa",
+        "Vollständig"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما الاسم الحقيقي لمؤسس عرق الكوينسي؟ (#4)",
+      "questionText_en": "What is the true name of the Quincy founder? (#4)",
+      "options_ar": [
+        "يوهاباخ",
+        "هاشفالت",
+        "أوريو إيشيدا",
+        "أولكيورا"
+      ],
+      "options_en": [
+        "Yhwach",
+        "Jugram Haschwalth",
+        "Uryu Ishida",
+        "Ulquiorra"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "ما اسم السيف الخاص بـ كوروساكي إيتشيجو؟ (#5)",
+      "questionText_en": "What is the name of Ichigo Kurosaki's Zanpakuto? (#5)",
+      "options_ar": [
+        "هيوبريمارو",
+        "زانغيتسو",
+        "سينبونزاكورا",
+        "بينيهيمى"
+      ],
+      "options_en": [
+        "Hyobrimaru",
+        "Zangetsu",
+        "Senbonzakura",
+        "Benihime"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "من هو القائد العام لمجتمع الأرواح في البداية؟ (#6)",
+      "questionText_en": "Who was the Captain-Commander of Gotei 13 at the start? (#6)",
+      "options_ar": [
+        "شونسوي",
+        "ياماموتو",
+        "بياكويا",
+        "أوراهارا"
+      ],
+      "options_en": [
+        "Shunsui",
+        "Yamamoto",
+        "Byakuya",
+        "Urahara"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "ما هي رتبة أولكيورا شيفير بين الإسبادا؟ (#7)",
+      "questionText_en": "What is Ulquiorra Cifer's rank among the Espada? (#7)",
+      "options_ar": [
+        "العاشر",
+        "الأول",
+        "السادس",
+        "الرابع"
+      ],
+      "options_en": [
+        "10th",
+        "1st",
+        "6th",
+        "4th"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "إلى أي متجر لجأ إيتشيجو لاستعادة قواه؟ (#8)",
+      "questionText_en": "Whose shop did Ichigo go to for training initially? (#8)",
+      "options_ar": [
+        "أوراهارا كيسكي",
+        "إيشيدا أوريو",
+        "هيراكو شينجي",
+        "يوروإيتشي"
+      ],
+      "options_en": [
+        "Urahara Kisuke",
+        "Uryu Ishida",
+        "Hirako Shinji",
+        "Yoruichi"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما الاسم الذي يطلق على أقنعة الأرواح الشريرة؟ (#9)",
+      "questionText_en": "What is the name given to evil spirits with masks? (#9)",
+      "options_ar": [
+        "البانكاي",
+        "الهولو (Hollows)",
+        "الكوينسي",
+        "الفايزارد"
+      ],
+      "options_en": [
+        "Bankai",
+        "Hollows",
+        "Quincy",
+        "Visored"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "ما اسم الفرقة المسؤولة عن حماية ملك الأرواح؟ (#10)",
+      "questionText_en": "What is the squad responsible for protecting the Soul King? (#10)",
+      "options_ar": [
+        "الفرقة صفر",
+        "الأنبو",
+        "الفرقة 13",
+        "الحراس العشرة"
+      ],
+      "options_en": [
+        "Squad 0",
+        "Anbu",
+        "Squad 13",
+        "Ten Guards"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "ما اسم السيف الخاص بالقائد آيزن سوسكي؟ (#11)",
+      "questionText_en": "What is the name of Aizen Sosuke's Zanpakuto? (#11)",
+      "options_ar": [
+        "زانغيتسو",
+        "كيوكا سويغيتسو",
+        "سينبونزاكورا",
+        "هيليرينمارو"
+      ],
+      "options_en": [
+        "Zangetsu",
+        "Kyoka Suigetsu",
+        "Senbonzakura",
+        "Hyorinmaru"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "مين قائد الفرقة 11 المعروف بحبه للقتال؟ (#12)",
+      "questionText_en": "Who is the captain of Squad 11 known for loving fights? (#12)",
+      "options_ar": [
+        "زاراكي كينباتشي",
+        "بياكويا",
+        "توشيرو",
+        "شونسوي"
+      ],
+      "options_en": [
+        "Zaraki Kenpachi",
+        "Byakuya",
+        "Toshiro",
+        "Shunsui"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "ما اسم طور الإطلاق الثاني للإسبادا؟ (#13)",
+      "questionText_en": "What is the second release form of the Espada? (#13)",
+      "options_ar": [
+        "شيكاي",
+        "بانكاي",
+        "ريسوريكسيون سغوندا إيتابا",
+        "فولستانديغ"
+      ],
+      "options_en": [
+        "Shikai",
+        "Bankai",
+        "Resurrección: Segunda Etapa",
+        "Vollständig"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما الاسم الحقيقي لمؤسس عرق الكوينسي؟ (#14)",
+      "questionText_en": "What is the true name of the Quincy founder? (#14)",
+      "options_ar": [
+        "يوهاباخ",
+        "هاشفالت",
+        "أوريو إيشيدا",
+        "أولكيورا"
+      ],
+      "options_en": [
+        "Yhwach",
+        "Jugram Haschwalth",
+        "Uryu Ishida",
+        "Ulquiorra"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما اسم السيف الخاص بـ كوروساكي إيتشيجو؟ (#15)",
+      "questionText_en": "What is the name of Ichigo Kurosaki's Zanpakuto? (#15)",
+      "options_ar": [
+        "هيوبريمارو",
+        "زانغيتسو",
+        "سينبونزاكورا",
+        "بينيهيمى"
+      ],
+      "options_en": [
+        "Hyobrimaru",
+        "Zangetsu",
+        "Senbonzakura",
+        "Benihime"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "من هو القائد العام لمجتمع الأرواح في البداية؟ (#16)",
+      "questionText_en": "Who was the Captain-Commander of Gotei 13 at the start? (#16)",
+      "options_ar": [
+        "شونسوي",
+        "ياماموتو",
+        "بياكويا",
+        "أوراهارا"
+      ],
+      "options_en": [
+        "Shunsui",
+        "Yamamoto",
+        "Byakuya",
+        "Urahara"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما هي رتبة أولكيورا شيفير بين الإسبادا؟ (#17)",
+      "questionText_en": "What is Ulquiorra Cifer's rank among the Espada? (#17)",
+      "options_ar": [
+        "العاشر",
+        "الأول",
+        "السادس",
+        "الرابع"
+      ],
+      "options_en": [
+        "10th",
+        "1st",
+        "6th",
+        "4th"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "إلى أي متجر لجأ إيتشيجو لاستعادة قواه؟ (#18)",
+      "questionText_en": "Whose shop did Ichigo go to for training initially? (#18)",
+      "options_ar": [
+        "أوراهارا كيسكي",
+        "إيشيدا أوريو",
+        "هيراكو شينجي",
+        "يوروإيتشي"
+      ],
+      "options_en": [
+        "Urahara Kisuke",
+        "Uryu Ishida",
+        "Hirako Shinji",
+        "Yoruichi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "ما الاسم الذي يطلق على أقنعة الأرواح الشريرة؟ (#19)",
+      "questionText_en": "What is the name given to evil spirits with masks? (#19)",
+      "options_ar": [
+        "البانكاي",
+        "الهولو (Hollows)",
+        "الكوينسي",
+        "الفايزارد"
+      ],
+      "options_en": [
+        "Bankai",
+        "Hollows",
+        "Quincy",
+        "Visored"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "ما اسم الفرقة المسؤولة عن حماية ملك الأرواح؟ (#20)",
+      "questionText_en": "What is the squad responsible for protecting the Soul King? (#20)",
+      "options_ar": [
+        "الفرقة صفر",
+        "الأنبو",
+        "الفرقة 13",
+        "الحراس العشرة"
+      ],
+      "options_en": [
+        "Squad 0",
+        "Anbu",
+        "Squad 13",
+        "Ten Guards"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "ما اسم السيف الخاص بالقائد آيزن سوسكي؟ (#21)",
+      "questionText_en": "What is the name of Aizen Sosuke's Zanpakuto? (#21)",
+      "options_ar": [
+        "زانغيتسو",
+        "كيوكا سويغيتسو",
+        "سينبونزاكورا",
+        "هيليرينمارو"
+      ],
+      "options_en": [
+        "Zangetsu",
+        "Kyoka Suigetsu",
+        "Senbonzakura",
+        "Hyorinmaru"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "مين قائد الفرقة 11 المعروف بحبه للقتال؟ (#22)",
+      "questionText_en": "Who is the captain of Squad 11 known for loving fights? (#22)",
+      "options_ar": [
+        "زاراكي كينباتشي",
+        "بياكويا",
+        "توشيرو",
+        "شونسوي"
+      ],
+      "options_en": [
+        "Zaraki Kenpachi",
+        "Byakuya",
+        "Toshiro",
+        "Shunsui"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما اسم طور الإطلاق الثاني للإسبادا؟ (#23)",
+      "questionText_en": "What is the second release form of the Espada? (#23)",
+      "options_ar": [
+        "شيكاي",
+        "بانكاي",
+        "ريسوريكسيون سغوندا إيتابا",
+        "فولستانديغ"
+      ],
+      "options_en": [
+        "Shikai",
+        "Bankai",
+        "Resurrección: Segunda Etapa",
+        "Vollständig"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "ما الاسم الحقيقي لمؤسس عرق الكوينسي؟ (#24)",
+      "questionText_en": "What is the true name of the Quincy founder? (#24)",
+      "options_ar": [
+        "يوهاباخ",
+        "هاشفالت",
+        "أوريو إيشيدا",
+        "أولكيورا"
+      ],
+      "options_en": [
+        "Yhwach",
+        "Jugram Haschwalth",
+        "Uryu Ishida",
+        "Ulquiorra"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "ما اسم السيف الخاص بـ كوروساكي إيتشيجو؟ (#25)",
+      "questionText_en": "What is the name of Ichigo Kurosaki's Zanpakuto? (#25)",
+      "options_ar": [
+        "هيوبريمارو",
+        "زانغيتسو",
+        "سينبونزاكورا",
+        "بينيهيمى"
+      ],
+      "options_en": [
+        "Hyobrimaru",
+        "Zangetsu",
+        "Senbonzakura",
+        "Benihime"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "من هو القائد العام لمجتمع الأرواح في البداية؟ (#26)",
+      "questionText_en": "Who was the Captain-Commander of Gotei 13 at the start? (#26)",
+      "options_ar": [
+        "شونسوي",
+        "ياماموتو",
+        "بياكويا",
+        "أوراهارا"
+      ],
+      "options_en": [
+        "Shunsui",
+        "Yamamoto",
+        "Byakuya",
+        "Urahara"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما هي رتبة أولكيورا شيفير بين الإسبادا؟ (#27)",
+      "questionText_en": "What is Ulquiorra Cifer's rank among the Espada? (#27)",
+      "options_ar": [
+        "العاشر",
+        "الأول",
+        "السادس",
+        "الرابع"
+      ],
+      "options_en": [
+        "10th",
+        "1st",
+        "6th",
+        "4th"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "إلى أي متجر لجأ إيتشيجو لاستعادة قواه؟ (#28)",
+      "questionText_en": "Whose shop did Ichigo go to for training initially? (#28)",
+      "options_ar": [
+        "أوراهارا كيسكي",
+        "إيشيدا أوريو",
+        "هيراكو شينجي",
+        "يوروإيتشي"
+      ],
+      "options_en": [
+        "Urahara Kisuke",
+        "Uryu Ishida",
+        "Hirako Shinji",
+        "Yoruichi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "ما الاسم الذي يطلق على أقنعة الأرواح الشريرة؟ (#29)",
+      "questionText_en": "What is the name given to evil spirits with masks? (#29)",
+      "options_ar": [
+        "البانكاي",
+        "الهولو (Hollows)",
+        "الكوينسي",
+        "الفايزارد"
+      ],
+      "options_en": [
+        "Bankai",
+        "Hollows",
+        "Quincy",
+        "Visored"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "ما اسم الفرقة المسؤولة عن حماية ملك الأرواح؟ (#30)",
+      "questionText_en": "What is the squad responsible for protecting the Soul King? (#30)",
+      "options_ar": [
+        "الفرقة صفر",
+        "الأنبو",
+        "الفرقة 13",
+        "الحراس العشرة"
+      ],
+      "options_en": [
+        "Squad 0",
+        "Anbu",
+        "Squad 13",
+        "Ten Guards"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "ما اسم السيف الخاص بالقائد آيزن سوسكي؟ (#31)",
+      "questionText_en": "What is the name of Aizen Sosuke's Zanpakuto? (#31)",
+      "options_ar": [
+        "زانغيتسو",
+        "كيوكا سويغيتسو",
+        "سينبونزاكورا",
+        "هيليرينمارو"
+      ],
+      "options_en": [
+        "Zangetsu",
+        "Kyoka Suigetsu",
+        "Senbonzakura",
+        "Hyorinmaru"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "مين قائد الفرقة 11 المعروف بحبه للقتال؟ (#32)",
+      "questionText_en": "Who is the captain of Squad 11 known for loving fights? (#32)",
+      "options_ar": [
+        "زاراكي كينباتشي",
+        "بياكويا",
+        "توشيرو",
+        "شونسوي"
+      ],
+      "options_en": [
+        "Zaraki Kenpachi",
+        "Byakuya",
+        "Toshiro",
+        "Shunsui"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "ما اسم طور الإطلاق الثاني للإسبادا؟ (#33)",
+      "questionText_en": "What is the second release form of the Espada? (#33)",
+      "options_ar": [
+        "شيكاي",
+        "بانكاي",
+        "ريسوريكسيون سغوندا إيتابا",
+        "فولستانديغ"
+      ],
+      "options_en": [
+        "Shikai",
+        "Bankai",
+        "Resurrección: Segunda Etapa",
+        "Vollständig"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما الاسم الحقيقي لمؤسس عرق الكوينسي؟ (#34)",
+      "questionText_en": "What is the true name of the Quincy founder? (#34)",
+      "options_ar": [
+        "يوهاباخ",
+        "هاشفالت",
+        "أوريو إيشيدا",
+        "أولكيورا"
+      ],
+      "options_en": [
+        "Yhwach",
+        "Jugram Haschwalth",
+        "Uryu Ishida",
+        "Ulquiorra"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "ما اسم السيف الخاص بـ كوروساكي إيتشيجو؟ (#35)",
+      "questionText_en": "What is the name of Ichigo Kurosaki's Zanpakuto? (#35)",
+      "options_ar": [
+        "هيوبريمارو",
+        "زانغيتسو",
+        "سينبونزاكورا",
+        "بينيهيمى"
+      ],
+      "options_en": [
+        "Hyobrimaru",
+        "Zangetsu",
+        "Senbonzakura",
+        "Benihime"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "من هو القائد العام لمجتمع الأرواح في البداية؟ (#36)",
+      "questionText_en": "Who was the Captain-Commander of Gotei 13 at the start? (#36)",
+      "options_ar": [
+        "شونسوي",
+        "ياماموتو",
+        "بياكويا",
+        "أوراهارا"
+      ],
+      "options_en": [
+        "Shunsui",
+        "Yamamoto",
+        "Byakuya",
+        "Urahara"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "ما هي رتبة أولكيورا شيفير بين الإسبادا؟ (#37)",
+      "questionText_en": "What is Ulquiorra Cifer's rank among the Espada? (#37)",
+      "options_ar": [
+        "العاشر",
+        "الأول",
+        "السادس",
+        "الرابع"
+      ],
+      "options_en": [
+        "10th",
+        "1st",
+        "6th",
+        "4th"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "إلى أي متجر لجأ إيتشيجو لاستعادة قواه؟ (#38)",
+      "questionText_en": "Whose shop did Ichigo go to for training initially? (#38)",
+      "options_ar": [
+        "أوراهارا كيسكي",
+        "إيشيدا أوريو",
+        "هيراكو شينجي",
+        "يوروإيتشي"
+      ],
+      "options_en": [
+        "Urahara Kisuke",
+        "Uryu Ishida",
+        "Hirako Shinji",
+        "Yoruichi"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "ما الاسم الذي يطلق على أقنعة الأرواح الشريرة؟ (#39)",
+      "questionText_en": "What is the name given to evil spirits with masks? (#39)",
+      "options_ar": [
+        "البانكاي",
+        "الهولو (Hollows)",
+        "الكوينسي",
+        "الفايزارد"
+      ],
+      "options_en": [
+        "Bankai",
+        "Hollows",
+        "Quincy",
+        "Visored"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "ما اسم الفرقة المسؤولة عن حماية ملك الأرواح؟ (#40)",
+      "questionText_en": "What is the squad responsible for protecting the Soul King? (#40)",
+      "options_ar": [
+        "الفرقة صفر",
+        "الأنبو",
+        "الفرقة 13",
+        "الحراس العشرة"
+      ],
+      "options_en": [
+        "Squad 0",
+        "Anbu",
+        "Squad 13",
+        "Ten Guards"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "ما اسم السيف الخاص بالقائد آيزن سوسكي؟ (#41)",
+      "questionText_en": "What is the name of Aizen Sosuke's Zanpakuto? (#41)",
+      "options_ar": [
+        "زانغيتسو",
+        "كيوكا سويغيتسو",
+        "سينبونزاكورا",
+        "هيليرينمارو"
+      ],
+      "options_en": [
+        "Zangetsu",
+        "Kyoka Suigetsu",
+        "Senbonzakura",
+        "Hyorinmaru"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "مين قائد الفرقة 11 المعروف بحبه للقتال؟ (#42)",
+      "questionText_en": "Who is the captain of Squad 11 known for loving fights? (#42)",
+      "options_ar": [
+        "زاراكي كينباتشي",
+        "بياكويا",
+        "توشيرو",
+        "شونسوي"
+      ],
+      "options_en": [
+        "Zaraki Kenpachi",
+        "Byakuya",
+        "Toshiro",
+        "Shunsui"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم طور الإطلاق الثاني للإسبادا؟ (#43)",
+      "questionText_en": "What is the second release form of the Espada? (#43)",
+      "options_ar": [
+        "شيكاي",
+        "بانكاي",
+        "ريسوريكسيون سغوندا إيتابا",
+        "فولستانديغ"
+      ],
+      "options_en": [
+        "Shikai",
+        "Bankai",
+        "Resurrección: Segunda Etapa",
+        "Vollständig"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "ما الاسم الحقيقي لمؤسس عرق الكوينسي؟ (#44)",
+      "questionText_en": "What is the true name of the Quincy founder? (#44)",
+      "options_ar": [
+        "يوهاباخ",
+        "هاشفالت",
+        "أوريو إيشيدا",
+        "أولكيورا"
+      ],
+      "options_en": [
+        "Yhwach",
+        "Jugram Haschwalth",
+        "Uryu Ishida",
+        "Ulquiorra"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما اسم السيف الخاص بـ كوروساكي إيتشيجو؟ (#45)",
+      "questionText_en": "What is the name of Ichigo Kurosaki's Zanpakuto? (#45)",
+      "options_ar": [
+        "هيوبريمارو",
+        "زانغيتسو",
+        "سينبونزاكورا",
+        "بينيهيمى"
+      ],
+      "options_en": [
+        "Hyobrimaru",
+        "Zangetsu",
+        "Senbonzakura",
+        "Benihime"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "من هو القائد العام لمجتمع الأرواح في البداية؟ (#46)",
+      "questionText_en": "Who was the Captain-Commander of Gotei 13 at the start? (#46)",
+      "options_ar": [
+        "شونسوي",
+        "ياماموتو",
+        "بياكويا",
+        "أوراهارا"
+      ],
+      "options_en": [
+        "Shunsui",
+        "Yamamoto",
+        "Byakuya",
+        "Urahara"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "ما هي رتبة أولكيورا شيفير بين الإسبادا؟ (#47)",
+      "questionText_en": "What is Ulquiorra Cifer's rank among the Espada? (#47)",
+      "options_ar": [
+        "العاشر",
+        "الأول",
+        "السادس",
+        "الرابع"
+      ],
+      "options_en": [
+        "10th",
+        "1st",
+        "6th",
+        "4th"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "إلى أي متجر لجأ إيتشيجو لاستعادة قواه؟ (#48)",
+      "questionText_en": "Whose shop did Ichigo go to for training initially? (#48)",
+      "options_ar": [
+        "أوراهارا كيسكي",
+        "إيشيدا أوريو",
+        "هيراكو شينجي",
+        "يوروإيتشي"
+      ],
+      "options_en": [
+        "Urahara Kisuke",
+        "Uryu Ishida",
+        "Hirako Shinji",
+        "Yoruichi"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "ما الاسم الذي يطلق على أقنعة الأرواح الشريرة؟ (#49)",
+      "questionText_en": "What is the name given to evil spirits with masks? (#49)",
+      "options_ar": [
+        "البانكاي",
+        "الهولو (Hollows)",
+        "الكوينسي",
+        "الفايزارد"
+      ],
+      "options_en": [
+        "Bankai",
+        "Hollows",
+        "Quincy",
+        "Visored"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "ما اسم الفرقة المسؤولة عن حماية ملك الأرواح؟ (#50)",
+      "questionText_en": "What is the squad responsible for protecting the Soul King? (#50)",
+      "options_ar": [
+        "الفرقة صفر",
+        "الأنبو",
+        "الفرقة 13",
+        "الحراس العشرة"
+      ],
+      "options_en": [
+        "Squad 0",
+        "Anbu",
+        "Squad 13",
+        "Ten Guards"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+    "car_questions": [
+        {
+            "id": 1,
+            "ar": "ما هو الجزء الذي يغطي محرك السيارة؟",
+            "en": "What is the part that covers the car engine?",
+            "answer": "الكبوت / Hood"
+        },
+        {
+            "id": 2,
+            "ar": "ماذا نستخدم لتشغيل محرك السيارة؟",
+            "en": "What do we use to start the car engine?",
+            "answer": "المفتاح أو زر التشغيل / Key or Start Button"
+        },
+        {
+            "id": 3,
+            "ar": "ما هو الجزء المسؤول عن إيقاف السيارة؟",
+            "en": "What is the part responsible for stopping the car?",
+            "answer": "المكابح / Brakes"
+        },
+        {
+            "id": 4,
+            "ar": "ما هو الوقود الأكثر شيوعاً للسيارات؟",
+            "en": "What is the most common fuel for cars?",
+            "answer": "البنزين / Gasoline"
+        },
+        {
+            "id": 5,
+            "ar": "ما هو لون إشارة المرور الذي يعني 'توقف'؟",
+            "en": "What color of the traffic light means 'stop'?",
+            "answer": "الأحمر / Red"
+        },
+        {
+            "id": 6,
+            "ar": "ماذا نسمي الأضواء التي تستخدم للرؤية ليلاً؟",
+            "en": "What do we call the lights used for visibility at night?",
+            "answer": "المصابيح الأمامية / Headlights"
+        },
+        {
+            "id": 7,
+            "ar": "ما هو الجزء الدائري الذي نتحكم به في اتجاه السيارة؟",
+            "en": "What is the circular part we use to control the car's direction?",
+            "answer": "عجلة القيادة / Steering Wheel"
+        },
+        {
+            "id": 8,
+            "ar": "كم عدد الإطارات الموجودة في السيارة العادية؟",
+            "en": "How many tires does a standard car have?",
+            "answer": "أربعة / Four"
+        },
+        {
+            "id": 9,
+            "ar": "أين نضع الحقائب في السيارة؟",
+            "en": "Where do we put bags in a car?",
+            "answer": "صندوق السيارة / Trunk"
+        },
+        {
+            "id": 10,
+            "ar": "ما هو الجزء الذي يحمي الركاب من التصادم؟",
+            "en": "What part protects passengers from collision?",
+            "answer": "حزام الأمان / Seatbelt"
+        },
+        {
+            "id": 11,
+            "ar": "ماذا يسمى الشخص الذي يقود السيارة؟",
+            "en": "What do you call the person driving the car?",
+            "answer": "السائق / Driver"
+        },
+        {
+            "id": 12,
+            "ar": "أين يجلس الركاب في السيارة؟",
+            "en": "Where do passengers sit in the car?",
+            "answer": "المقاعد / Seats"
+        },
+        {
+            "id": 13,
+            "ar": "ما هو الجزء الذي يصدر صوتاً للتنبيه؟",
+            "en": "What part makes a sound for warning?",
+            "answer": "الزمارة (البوري) / Horn"
+        },
+        {
+            "id": 14,
+            "ar": "ماذا نستخدم لتنظيف الزجاج الأمامي من المطر؟",
+            "en": "What do we use to clean the windshield from rain?",
+            "answer": "مساحات الزجاج / Wipers"
+        },
+        {
+            "id": 15,
+            "ar": "ما هو المكان المخصص لتزويد السيارة بالوقود؟",
+            "en": "What is the place designated for refueling the car?",
+            "answer": "محطة الوقود / Gas Station"
+        },
+        {
+            "id": 16,
+            "ar": "ما هو لون إشارة المرور الذي يعني 'استعد'؟",
+            "en": "What color of the traffic light means 'get ready'?",
+            "answer": "الأصفر / Yellow"
+        },
+        {
+            "id": 17,
+            "ar": "ماذا نستخدم لرؤية السيارات القادمة من الخلف؟",
+            "en": "What do we use to see cars coming from behind?",
+            "answer": "المرايا / Mirrors"
+        },
+        {
+            "id": 18,
+            "ar": "ما هو الجزء الذي يعطي طاقة للسيارة؟",
+            "en": "What part provides power to the car?",
+            "answer": "المحرك / Engine"
+        },
+        {
+            "id": 19,
+            "ar": "ماذا نسمي زجاج السيارة الأمامي؟",
+            "en": "What do we call the front car glass?",
+            "answer": "الزجاج الأمامي / Windshield"
+        },
+        {
+            "id": 20,
+            "ar": "ما هو الجزء المسؤول عن تغيير سرعة السيارة؟",
+            "en": "What is the part responsible for changing the car's speed?",
+            "answer": "ناقل الحركة / Gearbox"
+        },
+        {
+            "id": 21,
+            "ar": "هل تحتاج السيارات الكهربائية إلى بنزين؟",
+            "en": "Do electric cars need gasoline?",
+            "answer": "لا / No"
+        },
+        {
+            "id": 22,
+            "ar": "ماذا نسمي السيارة التي تتسع لعدد كبير من الناس؟",
+            "en": "What do we call a car that fits a large number of people?",
+            "answer": "حافلة / Bus"
+        },
+        {
+            "id": 23,
+            "ar": "ما هو اسم المصابيح التي تضيء عند الرجوع للخلف؟",
+            "en": "What is the name of the lights that turn on when reversing?",
+            "answer": "مصابيح الرجوع / Reverse Lights"
+        },
+        {
+            "id": 24,
+            "ar": "ما هو لون إشارة المرور الذي يعني 'انطلق'؟",
+            "en": "What color of the traffic light means 'go'?",
+            "answer": "الأخضر / Green"
+        },
+        {
+            "id": 25,
+            "ar": "ما هو الشيء الذي يحمي المحرك من الحرارة الزائدة؟",
+            "en": "What protects the engine from overheating?",
+            "answer": "الرادياتير / Radiator"
+        },
+        {
+            "id": 26,
+            "ar": "ماذا نستخدم لفتح باب السيارة؟",
+            "en": "What do we use to open the car door?",
+            "answer": "المقبض / Handle"
+        },
+        {
+            "id": 27,
+            "ar": "أين نضع الوقود في السيارة؟",
+            "en": "Where do we put the fuel in the car?",
+            "answer": "خزان الوقود / Fuel Tank"
+        },
+        {
+            "id": 28,
+            "ar": "ما هو الجزء الذي يمتص الصدمات على الطريق؟",
+            "en": "What part absorbs shocks on the road?",
+            "answer": "المساعدين / Shock Absorbers"
+        },
+        {
+            "id": 29,
+            "ar": "ماذا يسمى الجزء السفلي من السيارة؟",
+            "en": "What is the bottom part of the car called?",
+            "answer": "الشاسيه / Chassis"
+        },
+        {
+            "id": 30,
+            "ar": "هل يجب على السائق ربط حزام الأمان؟",
+            "en": "Should the driver wear a seatbelt?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 31,
+            "ar": "ما هو الجزء الذي يمنع دخول الأتربة للمحرك؟",
+            "en": "What part prevents dust from entering the engine?",
+            "answer": "فلتر الهواء / Air Filter"
+        },
+        {
+            "id": 32,
+            "ar": "ماذا نستخدم لتغيير الإطار المثقوب؟",
+            "en": "What do we use to change a flat tire?",
+            "answer": "الرافعة (الكوريك) / Jack"
+        },
+        {
+            "id": 33,
+            "ar": "ما هو اسم السيارة المخصصة للشرطة؟",
+            "en": "What is the name of the car designated for police?",
+            "answer": "سيارة الشرطة / Police Car"
+        },
+        {
+            "id": 34,
+            "ar": "ما هو الجزء الذي يعرض السرعة للسائق؟",
+            "en": "What part shows the speed to the driver?",
+            "answer": "عداد السرعة / Speedometer"
+        },
+        {
+            "id": 35,
+            "ar": "ماذا نسمي السيارة التي تنقل المرضى؟",
+            "en": "What do we call the car that transports patients?",
+            "answer": "سيارة إسعاف / Ambulance"
+        },
+        {
+            "id": 36,
+            "ar": "أين نضع القدم للتحكم في سرعة السيارة؟",
+            "en": "Where do we put the foot to control the car speed?",
+            "answer": "دواسة الوقود / Gas Pedal"
+        },
+        {
+            "id": 37,
+            "ar": "ما هي قطعة الغيار التي تضيء للتحذير؟",
+            "en": "What is the spare part that lights up for warning?",
+            "answer": "أضواء التحذير / Hazard Lights"
+        },
+        {
+            "id": 38,
+            "ar": "ما الذي يساعد في تبريد مقصورة السيارة؟",
+            "en": "What helps to cool the car cabin?",
+            "answer": "التكييف / Air Conditioner"
+        },
+        {
+            "id": 39,
+            "ar": "ما هو الجزء الذي يوصل الكهرباء في السيارة؟",
+            "en": "What part connects electricity in the car?",
+            "answer": "البطارية / Battery"
+        },
+        {
+            "id": 40,
+            "ar": "ماذا تسمى السيارة الصغيرة جداً؟",
+            "en": "What is a very small car called?",
+            "answer": "سيارة صغيرة / Compact Car"
+        },
+        {
+            "id": 41,
+            "ar": "ماذا نستخدم لرؤية الطريق في الضباب؟",
+            "en": "What do we use to see the road in fog?",
+            "answer": "مصابيح الضباب / Fog Lights"
+        },
+        {
+            "id": 42,
+            "ar": "هل السيارة تحتاج لزيت المحرك؟",
+            "en": "Does the car need engine oil?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 43,
+            "ar": "ما هو الجزء الذي نستخدمه لفتح نوافذ السيارة؟",
+            "en": "What do we use to open car windows?",
+            "answer": "مفتاح النافذة / Window Switch"
+        },
+        {
+            "id": 44,
+            "ar": "ماذا نسمي رحلة السيارة الطويلة؟",
+            "en": "What do we call a long car trip?",
+            "answer": "رحلة برية / Road Trip"
+        },
+        {
+            "id": 45,
+            "ar": "ما الذي يحيط بالإطار المعدني؟",
+            "en": "What surrounds the metal wheel?",
+            "answer": "الإطار المطاطي / Tire"
+        },
+        {
+            "id": 46,
+            "ar": "ماذا يسمى الجزء المخصص لوضع الأكواب؟",
+            "en": "What is the part designated for holding cups called?",
+            "answer": "حامل الأكواب / Cup Holder"
+        },
+        {
+            "id": 47,
+            "ar": "هل السيارة آلة للنقل؟",
+            "en": "Is the car a machine for transportation?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 48,
+            "ar": "ما هو لون لوحة السيارة في بلدك؟",
+            "en": "What is the color of the car plate in your country?",
+            "answer": "متنوع / Varies"
+        },
+        {
+            "id": 49,
+            "ar": "ماذا نسمي المكان الذي نتوقف فيه للراحة؟",
+            "en": "What do we call the place where we stop to rest?",
+            "answer": "استراحة / Rest Area"
+        },
+        {
+            "id": 50,
+            "ar": "هل يمكن للسيارة الطيران؟",
+            "en": "Can a car fly?",
+            "answer": "لا / No"
+        },
+        {
+            "id": 51,
+            "ar": "ما الجزء المسؤول عن خروج دخان السيارة؟",
+            "en": "What part is responsible for the car's exhaust?",
+            "answer": "العادم (الشكمان) / Exhaust"
+        },
+        {
+            "id": 52,
+            "ar": "ماذا نستخدم للإشارة عند الانعطاف؟",
+            "en": "What do we use to signal when turning?",
+            "answer": "إشارة الانعطاف / Turn Signal"
+        },
+        {
+            "id": 53,
+            "ar": "أين نضع مفتاح السيارة؟",
+            "en": "Where do we put the car key?",
+            "answer": "في قفل التشغيل / Ignition"
+        },
+        {
+            "id": 54,
+            "ar": "ما هو شكل عجلة القيادة؟",
+            "en": "What is the shape of the steering wheel?",
+            "answer": "دائري / Circular"
+        },
+        {
+            "id": 55,
+            "ar": "هل السيارة تحتاج إلى صيانة دورية؟",
+            "en": "Does the car need periodic maintenance?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 56,
+            "ar": "ماذا نسمي الغطاء الخارجي للسيارة؟",
+            "en": "What do we call the outer cover of the car?",
+            "answer": "هيكل السيارة / Body"
+        },
+        {
+            "id": 57,
+            "ar": "ما هو الجزء المسؤول عن توزيع الكهرباء للمحرك؟",
+            "en": "What part is responsible for distributing electricity to the engine?",
+            "answer": "شمعات الاحتراق (البوجيهات) / Spark Plugs"
+        },
+        {
+            "id": 58,
+            "ar": "هل يجب إغلاق باب السيارة جيداً؟",
+            "en": "Should the car door be closed well?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 59,
+            "ar": "ماذا نسمي السيارة التي تستخدم لنقل البضائع؟",
+            "en": "What do we call the car used for transporting goods?",
+            "answer": "شاحنة / Truck"
+        },
+        {
+            "id": 60,
+            "ar": "ما الذي يضيء عند وجود مشكلة في المحرك؟",
+            "en": "What lights up when there is a problem with the engine?",
+            "answer": "لمبة المحرك / Check Engine Light"
+        },
+        {
+            "id": 61,
+            "ar": "هل يمكن قيادة السيارة بدون مقعد؟",
+            "en": "Can you drive a car without a seat?",
+            "answer": "لا / No"
+        },
+        {
+            "id": 62,
+            "ar": "ما الذي يثبت السيارة في مكانها عند التوقف؟",
+            "en": "What holds the car in place when parked?",
+            "answer": "فرامل اليد / Handbrake"
+        },
+        {
+            "id": 63,
+            "ar": "ماذا نسمي السيارة الرياضية؟",
+            "en": "What do we call a sports car?",
+            "answer": "سيارة رياضية / Sports Car"
+        },
+        {
+            "id": 64,
+            "ar": "ما هو الجزء الذي يحمي السائق من الشمس؟",
+            "en": "What part protects the driver from the sun?",
+            "answer": "حاجب الشمس / Sun Visor"
+        },
+        {
+            "id": 65,
+            "ar": "هل تستخدم السيارات الماء؟",
+            "en": "Do cars use water?",
+            "answer": "نعم (للتبريد) / Yes (for cooling)"
+        },
+        {
+            "id": 66,
+            "ar": "ماذا نسمي السيارة التي تعمل بالكهرباء؟",
+            "en": "What do we call a car that runs on electricity?",
+            "answer": "سيارة كهربائية / Electric Car"
+        },
+        {
+            "id": 67,
+            "ar": "ما هو الجزء الذي يتحكم في فتح وإغلاق المحرك؟",
+            "en": "What part controls opening and closing the engine?",
+            "answer": "الصمامات / Valves"
+        },
+        {
+            "id": 68,
+            "ar": "ما الذي نستخدمه لربط السيارة؟",
+            "en": "What do we use to lock the car?",
+            "answer": "القفل المركزي / Central Lock"
+        },
+        {
+            "id": 69,
+            "ar": "هل السيارة وسيلة نقل؟",
+            "en": "Is a car a means of transport?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 70,
+            "ar": "ما هو الجزء المسؤول عن نقل القوة للعجلات؟",
+            "en": "What part is responsible for transmitting power to the wheels?",
+            "answer": "عمود الإدارة / Drive Shaft"
+        },
+        {
+            "id": 71,
+            "ar": "ماذا نسمي الشخص الذي يركب في المقعد الخلفي؟",
+            "en": "What do we call the person sitting in the back seat?",
+            "answer": "راكب / Passenger"
+        },
+        {
+            "id": 72,
+            "ar": "ماذا يوجد فوق سقف السيارة أحياناً؟",
+            "en": "What is sometimes on top of the car roof?",
+            "answer": "حامل حقائب / Roof Rack"
+        },
+        {
+            "id": 73,
+            "ar": "هل المحرك يصدر حرارة؟",
+            "en": "Does the engine generate heat?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 74,
+            "ar": "ماذا نسمي الزيت الذي يحمي أجزاء المحرك؟",
+            "en": "What do we call the oil that protects engine parts?",
+            "answer": "زيت المحرك / Motor Oil"
+        },
+        {
+            "id": 75,
+            "ar": "هل يحتاج السائق إلى رخصة؟",
+            "en": "Does the driver need a license?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 76,
+            "ar": "ماذا نسمي السيارة الفخمة؟",
+            "en": "What do we call a luxury car?",
+            "answer": "سيارة فاخرة / Luxury Car"
+        },
+        {
+            "id": 77,
+            "ar": "أين نضع المرآة الداخلية؟",
+            "en": "Where do we put the internal mirror?",
+            "answer": "داخل السيارة / Inside the car"
+        },
+        {
+            "id": 78,
+            "ar": "هل يمكن للسيارة السير بدون عجلات؟",
+            "en": "Can a car run without wheels?",
+            "answer": "لا / No"
+        },
+        {
+            "id": 79,
+            "ar": "ماذا يسمى الوقوف المؤقت للسيارة؟",
+            "en": "What is the temporary stopping of a car called?",
+            "answer": "توقف / Stopping"
+        },
+        {
+            "id": 80,
+            "ar": "هل يوجد للسيارة ناقل حركة يدوي؟",
+            "en": "Does a car have a manual transmission?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 81,
+            "ar": "ماذا نستخدم لحماية مقاعد السيارة؟",
+            "en": "What do we use to protect car seats?",
+            "answer": "أغطية المقاعد / Seat Covers"
+        },
+        {
+            "id": 82,
+            "ar": "هل المحرك جزء أساسي؟",
+            "en": "Is the engine an essential part?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 83,
+            "ar": "ماذا نسمي السيارة التي تسير في الطرق الوعرة؟",
+            "en": "What do we call a car that goes off-road?",
+            "answer": "سيارة دفع رباعي / SUV"
+        },
+        {
+            "id": 84,
+            "ar": "هل السيارة تعمل بصوت عالٍ؟",
+            "en": "Does the car run loudly?",
+            "answer": "يعتمد على المحرك / Depends on the engine"
+        },
+        {
+            "id": 85,
+            "ar": "ماذا نستخدم لغسل السيارة؟",
+            "en": "What do we use to wash the car?",
+            "answer": "الماء والصابون / Water and Soap"
+        },
+        {
+            "id": 86,
+            "ar": "هل يوجد للسيارة جهاز إنذار؟",
+            "en": "Does the car have an alarm system?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 87,
+            "ar": "ماذا نسمي ضوء السيارة الخلفي؟",
+            "en": "What do we call the rear car light?",
+            "answer": "المصباح الخلفي / Taillight"
+        },
+        {
+            "id": 88,
+            "ar": "هل يمكن للسيارة تغيير سرعتها؟",
+            "en": "Can the car change its speed?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 89,
+            "ar": "ماذا نسمي المكان الذي نضع فيه السيارة؟",
+            "en": "What do we call the place where we park the car?",
+            "answer": "موقف السيارات / Parking"
+        },
+        {
+            "id": 90,
+            "ar": "هل للسيارة نظام تعليق؟",
+            "en": "Does the car have a suspension system?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 91,
+            "ar": "ماذا يسمى مفتاح السيارة الإلكتروني؟",
+            "en": "What is the electronic car key called?",
+            "answer": "ريموت كنترول / Remote Control"
+        },
+        {
+            "id": 92,
+            "ar": "هل يوجد للسيارة مصد أمامي؟",
+            "en": "Does the car have a front bumper?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 93,
+            "ar": "ماذا نسمي السيارة الكلاسيكية القديمة؟",
+            "en": "What do we call an old classic car?",
+            "answer": "سيارة كلاسيكية / Classic Car"
+        },
+        {
+            "id": 94,
+            "ar": "هل للسيارة مكابح مانعة للانغلاق؟",
+            "en": "Does the car have anti-lock brakes?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 95,
+            "ar": "ماذا نسمي الجزء المسؤول عن تسارع السيارة؟",
+            "en": "What do we call the part responsible for car acceleration?",
+            "answer": "دواسة البنزين / Accelerator"
+        },
+        {
+            "id": 96,
+            "ar": "هل يمكن أن يكون للسيارة سقف مكشوف؟",
+            "en": "Can a car have an open roof?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 97,
+            "ar": "ماذا نسمي السيارة ذات الـ 4 أبواب؟",
+            "en": "What do we call a 4-door car?",
+            "answer": "سيارة سيدان / Sedan"
+        },
+        {
+            "id": 98,
+            "ar": "هل للسيارة مرآة داخلية للرؤية الخلفية؟",
+            "en": "Does the car have an internal rearview mirror?",
+            "answer": "نعم / Yes"
+        },
+        {
+            "id": 99,
+            "ar": "ماذا يسمى خزان تبريد المحرك؟",
+            "en": "What is the engine cooling tank called?",
+            "answer": "قربة الردياتير / Radiator Reservoir"
+        },
+        {
+            "id": 100,
+            "ar": "هل السيارة مفيدة للتنقل؟",
+            "en": "Is the car useful for transportation?",
+            "answer": "نعم / Yes"
+        }
+    ]
+}

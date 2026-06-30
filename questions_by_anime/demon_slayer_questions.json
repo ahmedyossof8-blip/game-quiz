@@ -1,0 +1,960 @@
+{
+  "anime": "Demon Slayer",
+  "key": "demon_slayer",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "ما هو اسم بطل السلسلة الأساسي الذي يسعى لإنقاذ شقيقته؟",
+      "questionText_en": "What is the name of the main protagonist who seeks to save his sister?",
+      "options_ar": [
+        "تانجيرو كامادو",
+        "زينيتسو أغاتسوما",
+        "إينوسوكي هاشيبيرا",
+        "غييو توميوكا"
+      ],
+      "options_en": [
+        "Tanjiro Kamado",
+        "Zenitsu Agatsuma",
+        "Inosuke Hashibira",
+        "Giyu Tomioka"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "ما الذي تضعه نيزوكو في فمها دائماً لمنعها من عض البشر؟",
+      "questionText_en": "What does Nezuko always wear in her mouth to prevent her from biting humans?",
+      "options_ar": [
+        "كمامة من الخيزران (البامبو)",
+        "حبل سحري",
+        "قماش قطني",
+        "كمامة حديدية"
+      ],
+      "options_en": [
+        "Bamboo muzzle",
+        "Magical rope",
+        "Cotton cloth",
+        "Iron muzzle"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "من هو ملك الشياطين والأصل لجميع الشياطين في الأنمي؟",
+      "questionText_en": "Who is the Demon King and the progenitor of all demons?",
+      "options_ar": [
+        "موزان كيبوتسوجي",
+        "أكازا",
+        "كوكوشيبو",
+        "دوما"
+      ],
+      "options_en": [
+        "Muzan Kibutsuji",
+        "Akaza",
+        "Kokushibo",
+        "Doma"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما هو أسلوب التنفس الأول الذي تعلمه تانجيرو على يد ساكونجي أوروكوداكي؟",
+      "questionText_en": "What is the first Breathing Style Tanjiro learned from Sakonji Urokodaki?",
+      "options_ar": [
+        "تنفس الماء",
+        "تنفس الشمس",
+        "تنفس الرعد",
+        "تنفس اللهب"
+      ],
+      "options_en": [
+        "Water Breathing",
+        "Sun Breathing",
+        "Thunder Breathing",
+        "Flame Breathing"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "ما القناع الذي يرتديه إينوسوكي هاشيبيرا دائماً على رأسه؟",
+      "questionText_en": "What mask does Inosuke Hashibira always wear on his head?",
+      "options_ar": [
+        "قناع خنزير بري",
+        "قناع ثعلب",
+        "قناع تينغو (الأنف الطويل)",
+        "قناع قطة"
+      ],
+      "options_en": [
+        "Boar mask",
+        "Fox mask",
+        "Tengu mask",
+        "Cat mask"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "من هو هاشيرا اللهب الأسطوري الذي خاض المعركة الشرسة في قطار اللانهاية (Mugen Train)؟",
+      "questionText_en": "Who is the legendary Flame Hashira who fought in the Mugen Train arc?",
+      "options_ar": [
+        "كيوجورو رينغوكو",
+        "تينغين أوزوي",
+        "مويشيرو توكيتو",
+        "سانيمي شينازوغاوا"
+      ],
+      "options_en": [
+        "Kyojuro Rengoku",
+        "Tengen Uzui",
+        "Muichiro Tokito",
+        "Sanemi Shinazugawa"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "ما هي الهيئة أو الحركة الوحيدة التي يتقنها زينيتسو في تنفس الرعد لكنه ينفذها بسرعة البرق؟",
+      "questionText_en": "What is the only Thunder Breathing form Zenitsu mastered but executes at lightning speed?",
+      "options_ar": [
+        "الهيئة الأولى: وميض الرعد والبرق",
+        "الهيئة الثانية: كرة الرعد",
+        "الهيئة الثالثة: سرب البعوض الصاخب",
+        "الهيئة الرابعة: الرعد البعيد"
+      ],
+      "options_en": [
+        "First Form: Thunderclap and Flash",
+        "Second Form: Rice Spirit",
+        "Third Form: Thunder Swarm",
+        "Fourth Form: Distant Thunder"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "من هو الهاشيرا الذي التقى بتانجيرو أولاً في الغابة ووجّهه ليصبح قاتل شياطين بدلاً من قتل نيزوكو؟",
+      "questionText_en": "Which Hashira first met Tanjiro in the woods and spared Nezuko?",
+      "options_ar": [
+        "غييو توميوكا (هاشيرا الماء)",
+        "شينوبو كوتشو",
+        "غيومي هيميجيما",
+        "أوباناي إيغورو"
+      ],
+      "options_en": [
+        "Giyu Tomioka (Water Hashira)",
+        "Shinobu Kocho",
+        "Gyomei Himejima",
+        "Obanai Iguro"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما اسم المنظمة السرية وغير المعترف بها رسمياً من الحكومة التي تحارب الشياطين؟",
+      "questionText_en": "What is the name of the secret organization that hunts demons?",
+      "options_ar": [
+        "فيلق قتلة الشياطين (Demon Slayer Corps)",
+        "منظمة السيف السري",
+        "جماعة الهيوجا",
+        "فيلق الاستطلاع الشرقي"
+      ],
+      "options_en": [
+        "Demon Slayer Corps",
+        "Secret Sword Organization",
+        "Hyuga Clan",
+        "Eastern Survey Corps"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "من هو الهاشيرا الأعمى وأقوى أعضاء الهاشيرا جسدياً ويستخدم فأسًا وسلسلة؟",
+      "questionText_en": "Who is the blind Hashira, considered the strongest physically, who uses an axe and chain?",
+      "options_ar": [
+        "غيومي هيميجيما (هاشيرا الصخر)",
+        "سانيمي شينازوغاوا",
+        "تينغين أوزوي",
+        "مويشيرو توكيتو"
+      ],
+      "options_en": [
+        "Gyomei Himejima (Stone Hashira)",
+        "Sanemi Shinazugawa",
+        "Tengen Uzui",
+        "Muichiro Tokito"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "ما اسم الشياطين الاثني عشر الأقوى التابعين مباشرة لموزان؟",
+      "questionText_en": "What is the name of the twelve elite demons serving directly under Muzan?",
+      "options_ar": [
+        "الأقمار الاثني عشر (Twelve Kizuki)",
+        "الأرواح الملعونة",
+        "أقمار الجحيم",
+        "شياطين النخبة"
+      ],
+      "options_en": [
+        "Twelve Kizuki",
+        "Cursed Spirits",
+        "Hell Moons",
+        "Elite Demons"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "من هو هاشيرا الصوت الذي يمتلك ثلاث زوجات وقاد أرك حي الترفيه؟",
+      "questionText_en": "Who is the Sound Hashira with three wives who led the Entertainment District arc?",
+      "options_ar": [
+        "تينغين أوزوي",
+        "كيوجورو رينغوكو",
+        "غييو توميوكا",
+        "أوباناي إيغورو"
+      ],
+      "options_en": [
+        "Tengen Uzui",
+        "Kyojuro Rengoku",
+        "Giyu Tomioka",
+        "Obanai Iguro"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "ما اسم السيوف الخاصة التي يستخدمها قتلة الشياطين والتي تُصنع من رمل ممتص لأشعة الشمس؟",
+      "questionText_en": "What is the special name of the swords used by Demon Slayers?",
+      "options_ar": [
+        "سيوف النيتشيرين (Nichirin Blades)",
+        "سيوف الكوزاناغي",
+        "السيوف الروحية",
+        "سيوف الزانباكتو"
+      ],
+      "options_en": [
+        "Nichirin Blades",
+        "Kusanagi Swords",
+        "Spirit Blades",
+        "Zanpakuto"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "من هي هاشيرا الحشرات التي لا تمتلك القوة البدنية لقطع رؤوس الشياطين وتستخدم السموم بدلاً من ذلك؟",
+      "questionText_en": "Which Hashira lacks the physical strength to decapitate demons and uses poison instead?",
+      "options_ar": [
+        "شينوبو كوتشو",
+        "ميتسوري كانروجي",
+        "كاناو تسويوري",
+        "نيزوكو كامادو"
+      ],
+      "options_en": [
+        "Shinobu Kocho",
+        "Mitsuri Kanroji",
+        "Kanao Tsuyuri",
+        "Nezuko Kamado"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما اسم الجدة أو الطبيبة الشيطانة اللطيفة التي تحاول صنع مصل لإعادة الشياطين لبشر ومساعدة تانجيرو؟",
+      "questionText_en": "What is the name of the kind demon doctor who helps Tanjiro?",
+      "options_ar": [
+        "تامايو",
+        "داكي",
+        "موكاغو",
+        "أماني"
+      ],
+      "options_en": [
+        "Tamayo",
+        "Daki",
+        "Mukago",
+        "Amane"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "ما اسم الجبل المخيف الذي التقى فيه تانجيرو وزينيتسو وإينوسوكي بعائلة عياكب الشياطين؟",
+      "questionText_en": "What is the name of the mountain where Team Tanjiro encountered the Spider Demon family?",
+      "options_ar": [
+        "جبل ناتاغومو",
+        "جبل فوجي",
+        "جبل ساغيري",
+        "جبل يوشينو"
+      ],
+      "options_en": [
+        "Mt. Natagumo",
+        "Mt. Fuji",
+        "Mt. Sagiri",
+        "Mt. Yoshino"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "من هو روي (Rui) في تصنيفات الأقمار الاثني عشر؟",
+      "questionText_en": "What rank did Rui hold in the Twelve Kizuki?",
+      "options_ar": [
+        "القمر السفلي الخامس",
+        "القمر العلوي السادس",
+        "القمر السفلي الأول",
+        "القمر العلوي الخامس"
+      ],
+      "options_en": [
+        "Lower Moon Five",
+        "Upper Moon Six",
+        "Lower Moon One",
+        "Upper Moon Five"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "ما اسم الرقصة التقليدية التي ورثها تانجيرو عن والده وتبين أنها تنفس الشمس الأسطوري؟",
+      "questionText_en": "What is the ancestral dance passed to Tanjiro by his father that is actually Sun Breathing?",
+      "options_ar": [
+        "هينوكامي كاغورا (Hinokami Kagura)",
+        "رقصة تنين الماء",
+        "رقصة إله النار",
+        "رقصة الشمس المقدسة"
+      ],
+      "options_en": [
+        "Hinokami Kagura",
+        "Water Dragon Dance",
+        "Fire God Dance",
+        "Sacred Sun Dance"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "من هو الشيطان من الأقمار العلوية الذي تسبب في مقتل هاشيرا اللهب رينغوكو؟",
+      "questionText_en": "Which Upper Moon demon was responsible for Kyojuro Rengoku's death?",
+      "options_ar": [
+        "أكازا (القمر العلوي الثالث)",
+        "دوma (القمر العلوي الثاني)",
+        "كوmوشيبو (القمر العلوي الأول)",
+        "هانتينغو"
+      ],
+      "options_en": [
+        "Akaza (Upper Moon Three)",
+        "Doma (Upper Moon Two)",
+        "Kokushibo (Upper Moon One)",
+        "Hantengu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "ما هو تصنيف الأقمار العلوية الذي كان يتقاسمه الأخوان غيوتارو وداكي في حي الترفيه؟",
+      "questionText_en": "What rank did the siblings Gyutaro and Daki hold together?",
+      "options_ar": [
+        "القمر العلوي السادس",
+        "القمر العلوي الرابع",
+        "القمر السفلي الأول",
+        "القمر العلوي الخامس"
+      ],
+      "options_en": [
+        "Upper Moon Six",
+        "Upper Moon Four",
+        "Lower Moon One",
+        "Upper Moon Five"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "من هو النينجا أو رفيق تامايو الشيطان المخلص والغيور جداً والذي يمكنه استخدام تقنيات التمويه البصري بالتعاويذ؟",
+      "questionText_en": "Who is Tamayo's fiercely loyal demon assistant who uses visual camouflage talismans?",
+      "options_ar": [
+        "يوشيرو",
+        "موراتا",
+        "سينجورو",
+        "كوتيتسو"
+      ],
+      "options_en": [
+        "Yushiro",
+        "Murata",
+        "Senjuro",
+        "Kotetsu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "ما اسم السيد الأعلى والمريض لمنظمة فيلق قاتلي الشياطين الذي تحترمه الهاشيرا بشدة؟",
+      "questionText_en": "Who is the leader of the Demon Slayer Corps, highly respected by all Hashira?",
+      "options_ar": [
+        "كاغايا أوبوياشيكي",
+        "ساكونجي أوروكوداكي",
+        "شينجورو رينغوكو",
+        "جيغورو كواجيما"
+      ],
+      "options_en": [
+        "Kagaya Ubuyashiki",
+        "Sakonji Urokodaki",
+        "Shinjuro Rengoku",
+        "Jigoro Kuwajima"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما هو اللون الذي يتخذه نصل سيف النيتشيرين الخاص بتانجيرو كامادو، وهو لون نادر جداً؟",
+      "questionText_en": "What color does Tanjiro Kamado's Nichirin blade turn, which is historically rare?",
+      "options_ar": [
+        "الأسود المظلم",
+        "الأحمر القرمزي",
+        "الأزرق الفاتح",
+        "الأصفر اللامع"
+      ],
+      "options_en": [
+        "Pitch Black",
+        "Crimson Red",
+        "Light Blue",
+        "Bright Yellow"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "من هما الروحان التابعان لأوروكوداكي واللذان ظهرا لتانجيرو لمساعدته في قطع الصخرة الكبيرة؟",
+      "questionText_en": "Who are the two ghost disciples of Urokodaki who helped Tanjiro train to slice the boulder?",
+      "options_ar": [
+        "سابيتو وماكومو",
+        "غينيا وكاناي",
+        "كوتيتسو وهوتارو",
+        "سينجورو وركا"
+      ],
+      "options_en": [
+        "Sabito and Makomo",
+        "Genya and Kanae",
+        "Kotetsu and Hotaru",
+        "Senjuro and Ruka"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "ما اسم الاختبار النهائي المميت الذي يجب على المتدربين اجتيازه في جبل غارق بزهور الوستارية ليصبحوا قاتلي شياطين؟",
+      "questionText_en": "What is the final deadly exam selection trainees must survive to enter the Corps?",
+      "options_ar": [
+        "الانتقاء النهائي (Final Selection)",
+        "اختبار الهاشيرا",
+        "تحدي الأقمار",
+        "تدريب الوستارية"
+      ],
+      "options_en": [
+        "Final Selection",
+        "Hashira Selection",
+        "Moon Challenge",
+        "Wisteria Training"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "ما نوع الزهور الطبيعية التي يكرهها الشياطين وتعتبر سماً قاتلاً لهم ومادة لصنع حواجز الأمان؟",
+      "questionText_en": "What type of flower is poisonous to demons and used to repel them?",
+      "options_ar": [
+        "زهور الوستارية (Wisteria)",
+        "زهور زنبق العنكبوت الأزرق",
+        "زهور عباد الشمس",
+        "زهور الساكورا الملعونة"
+      ],
+      "options_en": [
+        "Wisteria",
+        "Blue Spider Lily",
+        "Sunflower",
+        "Cursed Sakura"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما هي الميزة الجسدية الخارقة التي يمتلكها تانجيرو منذ ولادته وتساعده في تتبع الشياطين؟",
+      "questionText_en": "What heightened sense does Tanjiro naturally possess?",
+      "options_ar": [
+        "حاسة شم خارقة",
+        "حاسة سمع خارقة",
+        "رؤية ليلية مطلقة",
+        "حاسة لمس دقيقة للتشاكرا"
+      ],
+      "options_en": [
+        "Heightened sense of smell",
+        "Heightened sense of hearing",
+        "Absolute night vision",
+        "Precise sense of touch"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "من هو هاشيرا الحب التي تمتلك قوة بدنية هائلة وسيفاً مرناً يشبه الشريط والوشاح؟",
+      "questionText_en": "Which Hashira uses a whip-like, flexible sword and represents Love?",
+      "options_ar": [
+        "ميتسوري كانروجي",
+        "شينوبو كوتشو",
+        "كاناو تسويوري",
+        "أماني أوبوياشيكي"
+      ],
+      "options_en": [
+        "Simple Mitsuri Kanroji",
+        "Shinobu Kocho",
+        "Kanao Tsuyuri",
+        "Amane Ubuyashiki"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "ما اسم القرية السرية التي يتوجه إليها قتلة الشياطين لإصلاح وصنع أسلحتهم؟",
+      "questionText_en": "What is the name of the secret village where bladesmiths create Nichirin swords?",
+      "options_ar": [
+        "قرية صانعي السيوف (Swordsmith Village)",
+        "قرية تامايو",
+        "قرية الوستارية المخفية",
+        "قرية الضباب المستنير"
+      ],
+      "options_en": [
+        "Swordsmith Village",
+        "Tamayo's Village",
+        "Hidden Wisteria Village",
+        "Enlightened Mist Village"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "من هو هاشيرا الضباب العبقري الصغير الذي استعاد ذكرياته وهزم القمر العلوي الخامس غيوكو بمفرده؟",
+      "questionText_en": "Who is the young mist Hashira who defeated Upper Moon Five Gyokko alone?",
+      "options_ar": [
+        "مويشيرو توكيتو",
+        "أوباناي إيغورو",
+        "سانيمي شينازوغاوا",
+        "غييو توميوكا"
+      ],
+      "options_en": [
+        "Muichiro Tokito",
+        "Obanai Iguro",
+        "Sanemi Shinazugawa",
+        "Giyu Tomioka"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "ما اسم القمر العلوي الرابع الذي يمكنه الانقسام إلى عدة شياطين تجسد العواطف (الفرح، الغضب، الحزن، الخوف)؟",
+      "questionText_en": "Which Upper Moon splits into clones representing various emotions like anger and sorrow?",
+      "options_ar": [
+        "هانتينغو",
+        "غيوكو",
+        "ناكيمي",
+        "كايرغاكو"
+      ],
+      "options_en": [
+        "Hantengu",
+        "Gyokko",
+        "Nakime",
+        "Kaigaku"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "من هو الأخ الأصغر لهامشيرا الرياح سانيمي، والذي لا يمتلك أسلوب تنفس ولكنه يأكل لحم الشياطين ليكتسب قوتهم مؤقتاً؟",
+      "questionText_en": "Who is Sanemi's younger brother who eats demon flesh to temporarily gain powers?",
+      "options_ar": [
+        "غينيا شينازوغاوا",
+        "موراتا",
+        "كوتيتسو",
+        "سابيتو"
+      ],
+      "options_en": [
+        "Genya Shinazugawa",
+        "Murata",
+        "Kotetsu",
+        "Sabito"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "ما هي السلعة أو النبتة الأسطورية والنادرة التي يبحث عنها موزان كيبوتسوجي لقرون ليصبح كائناً كاملاً لا تقتله الشمس؟",
+      "questionText_en": "What rare plant has Muzan been hunting for centuries to conquer sunlight?",
+      "options_ar": [
+        "زنبق العنكبوت الأزرق (Blue Spider Lily)",
+        "أوراق الوستارية الذهبية",
+        "جذور شجرة الشمس",
+        "فاكهة الخلود الملعونة"
+      ],
+      "options_en": [
+        "Blue Spider Lily",
+        "Golden Wisteria Leaves",
+        "Sun Tree Roots",
+        "Cursed Immortality Fruit"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما اسم صانع السيوف العصبي والمهووس الخاص بتانجيرو، والذي يرتدي قناع الهوتوتوكو؟",
+      "questionText_en": "Who is Tanjiro's hot-tempered personal swordsmith who wears a Hyottoko mask?",
+      "options_ar": [
+        "هوتارو هاغانيزوكا",
+        "كوتيتسو",
+        "تيتشين",
+        "تيتسوهيدو"
+      ],
+      "options_en": [
+        "Hotaru Haganezuka",
+        "Kotetsu",
+        "Tecchin",
+        "Tetsuhido"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "ما هي العلامة الغامضة التي تظهر على أجساد بعض قتلة الشياطين الأقوياء وتزيد من قوتهم وسرعتهم بشكل جنوني؟",
+      "questionText_en": "What is the mysterious pattern that boosts a Demon Slayer's physical capabilities?",
+      "options_ar": [
+        "علامة قاتل الشياطين (Demon Slayer Mark)",
+        "ختم موزان الملعون",
+        "هالة التنفس الفائق",
+        "علامة الأقمار الروحية"
+      ],
+      "options_en": [
+        "Demon Slayer Mark",
+        "Muzan's Cursed Seal",
+        "Hyper Breathing Aura",
+        "Spiritual Moon Mark"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "من هو القمر العلوي الأول، وأقوى شياطين موزان، والذي يمتلك ستة أعين ويستخدم تنفس القمر؟",
+      "questionText_en": "Who is Upper Moon One, the strongest demon under Muzan, wielding Moon Breathing?",
+      "options_ar": [
+        "كوكوشيبو",
+        "أكازا",
+        "دوما",
+        "غيو_تارو"
+      ],
+      "options_en": [
+        "Kokushibo",
+        "Akaza",
+        "Doma",
+        "Gyutaro"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "من هو منشئ ومبتكر 'تنفس الشمس' الأصلي وأقوى قاتل شياطين في التاريخ والذي كان يرتدي نفس أقراط تانجيرو؟",
+      "questionText_en": "Who is the original creator of Sun Breathing and the strongest swordsman in history?",
+      "options_ar": [
+        "يورييتشي تسيغيكوني",
+        "كوكوشيبو",
+        "سوميوشي",
+        "تانجورو كامادو"
+      ],
+      "options_en": [
+        "Yoriichi Tsugikuni",
+        "Kokushibo",
+        "Sumiyoshi",
+        "Tanjuro Kamado"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "ما اسم القلعة اللانهائية المتغيرة الأبعاد والمكاناً السري للقاءات موزان والأقمار العلوية؟",
+      "questionText_en": "What is the shifting dimensional lair where Muzan gathers the Upper Moons?",
+      "options_ar": [
+        "قلعة اللانهائية (Infinity Castle)",
+        "البعد الملعون",
+        "معبد الشياطين الخفي",
+        "متاهة البيوا"
+      ],
+      "options_en": [
+        "Infinity Castle",
+        "Cursed Dimension",
+        "Hidden Demon Temple",
+        "Biwa Labyrinth"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "من هي الشيطانة التي تعزف على آلة البيوا وتتحكم بهيكل وغرف القلعة اللانهائية وأصبحت لاحقاً القمر العلوي الرابع البديل؟",
+      "questionText_en": "Which demon controls the Infinity Castle layouts by playing a biwa lute?",
+      "options_ar": [
+        "ناكيمي",
+        "داكي",
+        "موكاغو",
+        "روي"
+      ],
+      "options_en": [
+        "Nakime",
+        "Daki",
+        "Mukago",
+        "Rui"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "من هو الشيطان الفظيع من الأقمار العلوية (المرتبة الثانية) الذي يقود طائفة دينية وقتل شقيقة شينوبو السابقة؟",
+      "questionText_en": "Which sadistic Upper Moon Two demon leads a cult and killed Shinobu's sister?",
+      "options_ar": [
+        "دوما",
+        "أكازا",
+        "كوكوشيبو",
+        "غيوكو"
+      ],
+      "options_en": [
+        "Doma",
+        "Akaza",
+        "Kokushibo",
+        "Gyokko"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "ما هي الميزة الخارقة التي يمتلكها زينيتسو أغاتسوما وتساعده على القتال وسماع أصوات دقات القلوب حتى وهو نائم؟",
+      "questionText_en": "What heightened sense does Zenitsu possess?",
+      "options_ar": [
+        "حاسة سمع فائقة",
+        "حاسة بصر تكتيكية",
+        "حاسة شم الدماء",
+        "التنبؤ العقلي"
+      ],
+      "options_en": [
+        "Heightened sense of hearing",
+        "Tactical vision",
+        "Blood scent tracking",
+        "Mental foresight"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "من هو مدرب زينيتسو والهاشيرا السابق لتنفس الرعد الذي انتحر كفارة (هاراكيري) بعد تحول تلميذه الآخر لشيطان؟",
+      "questionText_en": "Who was Zenitsu's mentor and former Thunder Hashira who committed seppuku?",
+      "options_ar": [
+        "جيغورو كواجيما",
+        "ساكونجي أوروكوداكي",
+        "شينجورو رينغوكو",
+        "تيتشين"
+      ],
+      "options_en": [
+        "Jigoro Kuwajima",
+        "Sakonji Urokodaki",
+        "Shinjuro Rengoku",
+        "Tecchin"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم الغراب أو الطائر الذكي المخصص لكل جندي في الفيلق لتوصيل المهام والرسائل؟",
+      "questionText_en": "What is the name of the intelligent crows assigned to deliver missions to Demon Slayers?",
+      "options_ar": [
+        "غربان الكاسوغاي (Kasugai Crows)",
+        "طيور النيتشيرين",
+        "غربان الرسائل السحرية",
+        "البومة الروحية"
+      ],
+      "options_en": [
+        "Kasugai Crows",
+        "Nichirin Birds",
+        "Magical Messenger Crows",
+        "Spiritual Owl"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "من هو هاشيرا الأفعى الذي يمتلك ثعباناً أبيض حول عنقه ويحب ميتسوري كانروجي؟",
+      "questionText_en": "Which Serpent Hashira possesses a white snake around his neck and loves Mitsuri?",
+      "options_ar": [
+        "أوباناي إيغورو",
+        "سانيمي شينازوغاوا",
+        "غيومي هيميجيما",
+        "مويشيرو توكيتو"
+      ],
+      "options_en": [
+        "Obanai Iguro",
+        "Sanemi Shinazugawa",
+        "Gyomei Himejima",
+        "Muichiro Tokito"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما اسم تلميذة شينوبو المتبناة التي تستخدم العملة المعدنية لاتخاذ قراراتها قبل أن تقابل تانجيرو؟",
+      "questionText_en": "Who is Shinobu's adoptive tsuguko who flips a coin to make decisions?",
+      "options_ar": [
+        "كاناو تسويوري",
+        "اوي كانزاكي",
+        "ماكومو",
+        "سومي"
+      ],
+      "options_en": [
+        "Kanao Tsuyuri",
+        "Aoi Kanzaki",
+        "Makomo",
+        "Sumi"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "أي من حواس الجسد تميز قوة هاشيرا الرياح سانيمي شينازوغاوا الجسدية ونوع دمه النادر جداً الجاذب للشياطين؟",
+      "questionText_en": "What makes Sanemi's blood exceptionally unique to demons?",
+      "options_ar": [
+        "دمه يعتبر من فئة الماريشي (يجعل الشياطين سكارى ويترنحون)",
+        "دمه يمنع تجدد الشياطين",
+        "دمه يحول الشياطين لبشر",
+        "دمه يحرق الشياطين كالشمس"
+      ],
+      "options_en": [
+        "Marechi blood that disorients demons",
+        "Blood that stops demon regeneration",
+        "Blood that cures demonification",
+        "Blood that burns like sunlight"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "ما هو الحيوان الوحيد المسموح لـ زينيتسو بامتلاكه بدلاً من غراب الكاسوغاي التقليدي؟",
+      "questionText_en": "What unique animal was assigned to Zenitsu instead of a crow?",
+      "options_ar": [
+        "عصفور (دوري)",
+        "سنجاب طائر",
+        "بومة صغيرة",
+        "أرنب بري"
+      ],
+      "options_en": [
+        "A sparrow",
+        "Flying squirrel",
+        "Little owl",
+        "Wild rabbit"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "من هو الشيطان من الأقمار السفلى (المرتبة الأولى) الذي يندمج مع القطار بالكامل في أرك قطار اللانهاية؟",
+      "questionText_en": "Which Lower Moon One demon fuses with the locomotive during the Mugen Train arc?",
+      "options_ar": [
+        "إينمو (Enmu)",
+        "روي",
+        "وكابا",
+        "كيغاي"
+      ],
+      "options_en": [
+        "Enmu",
+        "Rui",
+        "Wuraba",
+        "Kyogai"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "ما هو العالم الافتراضي البصري الذي يتمكن المقاتلون الأقوياء من دخوله لرؤية تدفق دماء وعضلات الخصم وحركاته مسبقاً؟",
+      "questionText_en": "What is the high-level sensory state that allows perceiving a target's body transparently?",
+      "options_ar": [
+        "العالم الشفاف (Transparent World)",
+        "البعد الروحي الفائق",
+        "منطقة التركيز المطلق",
+        "رؤية الشمس اللانهائية"
+      ],
+      "options_en": [
+        "Transparent World",
+        "Spiritual Focus Domain",
+        "Total Concentration Zone",
+        "Infinite Sun Vision"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "ما هو التحول المفاجئ والأسطوري الذي حدث لـ نيزوكو كامادو في معركتها ضد موزان والشمس في نهاية الجزء الثالث؟",
+      "questionText_en": "What historic event happens to Nezuko at the conclusion of the Swordsmith Village Arc?",
+      "options_ar": [
+        "تمكنت من مقاومة وقهر أشعة الشمس",
+        "استعادت قدرتها على الكلام كبشرية تماماً",
+        "تحولت إلى هاشيرا شيطانة",
+        "فقدت قواها الشيطانية فجأة"
+      ],
+      "options_en": [
+        "Conquered the sunlight",
+        "Completely regained human speech",
+        "Transformed into a Hashira demon",
+        "Lost her demon powers suddenly"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

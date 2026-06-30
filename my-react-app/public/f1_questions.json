@@ -1,0 +1,2858 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "questionText_en": "Which team is known as 'The Scuderia'?",
+      "questionText_ar": "ما هو الفريق الذي يُعرف بـ 'السكوديريا'؟",
+      "options_en": [
+        "Mercedes",
+        "Red Bull",
+        "Ferrari",
+        "McLaren"
+      ],
+      "options_ar": [
+        "مرسيدس",
+        "ريد بول",
+        "فيراري",
+        "ماكلارين"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "questionText_en": "Which flag color means a complete stop of the race?",
+      "questionText_ar": "ما هو لون العلم الذي يعني التوقف التام للسباق؟",
+      "options_en": [
+        "Yellow",
+        "Red",
+        "Green",
+        "Black"
+      ],
+      "options_ar": [
+        "أصفر",
+        "أحمر",
+        "أخضر",
+        "أسود"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "questionText_en": "How many teams participate in a standard F1 season?",
+      "questionText_ar": "كم عدد الفرق المشاركة في موسم الفورمولا 1 القياسي؟",
+      "options_en": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "options_ar": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "questionText_en": "Which country hosts the F1 race at the Monza circuit?",
+      "questionText_ar": "أي دولة تستضيف سباق الفورمولا 1 في حلبة مونزا؟",
+      "options_en": [
+        "Spain",
+        "Italy",
+        "France",
+        "Germany"
+      ],
+      "options_ar": [
+        "إسبانيا",
+        "إيطاليا",
+        "فرنسا",
+        "ألمانيا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "questionText_en": "Who is the 2023 World Champion?",
+      "questionText_ar": "ما اسم بطل العالم لعام 2023؟",
+      "options_en": [
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Fernando Alonso",
+        "Charles Leclerc"
+      ],
+      "options_ar": [
+        "لويس هاميلتون",
+        "ماكس فيرستابن",
+        "فرناندو ألونسو",
+        "شارل لوكلير"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "questionText_en": "What does the black and white checkered flag mean?",
+      "questionText_ar": "ماذا يعني العلم المربّع بالأبيض والأسود؟",
+      "options_en": [
+        "Race start",
+        "Race finish",
+        "Danger",
+        "Bad weather"
+      ],
+      "options_ar": [
+        "بداية السباق",
+        "نهاية السباق",
+        "خطر",
+        "طقس سيئ"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "questionText_en": "In which continent is the Bahrain International Circuit located?",
+      "questionText_ar": "في أي قارة تقع حلبة البحرين الدولية؟",
+      "options_en": [
+        "Europe",
+        "Asia",
+        "Africa",
+        "America"
+      ],
+      "options_ar": [
+        "أوروبا",
+        "آسيا",
+        "أفريقيا",
+        "أمريكا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "questionText_en": "Which team has the Red Bull logo?",
+      "questionText_ar": "ما هو الفريق الذي يمتلك شعار الثور الأحمر؟",
+      "options_en": [
+        "Red Bull",
+        "AlphaTauri",
+        "Williams",
+        "Alpine"
+      ],
+      "options_ar": [
+        "ريد بول",
+        "ألفا توري",
+        "ويليامز",
+        "ألبين"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "questionText_en": "How many wheels are on an F1 car?",
+      "questionText_ar": "كم عدد العجلات في سيارة الفورمولا 1؟",
+      "options_en": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "options_ar": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "questionText_en": "What is the name of the circuit in Monaco?",
+      "questionText_ar": "ما هو اسم الحلبة في موناكو؟",
+      "options_en": [
+        "Street Circuit",
+        "Airport Circuit",
+        "Desert Circuit",
+        "Mountain Circuit"
+      ],
+      "options_ar": [
+        "حلبة الشوارع",
+        "حلبة المطار",
+        "حلبة الصحراء",
+        "حلبة الجبل"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "questionText_en": "Which driver won 7 world titles alongside Schumacher?",
+      "questionText_ar": "أي سائق فاز بـ 7 ألقاب عالمية بجانب شوماخر؟",
+      "options_en": [
+        "Hamilton",
+        "Vettel",
+        "Senna",
+        "Prost"
+      ],
+      "options_ar": [
+        "هاميلتون",
+        "فيتيل",
+        "سينا",
+        "بروست"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 12,
+      "questionText_en": "What does 'Pole Position' mean?",
+      "questionText_ar": "ماذا تعني كلمة 'Pole Position'؟",
+      "options_en": [
+        "Last place",
+        "First starting position",
+        "Fastest pit stop",
+        "Best team"
+      ],
+      "options_ar": [
+        "المركز الأخير",
+        "المركز الأول في الانطلاق",
+        "أسرع توقف صيانة",
+        "أفضل فريق"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 13,
+      "questionText_en": "What does the yellow flag mean?",
+      "questionText_ar": "ماذا تعني الإشارة الصفراء؟",
+      "options_en": [
+        "Danger/Warning",
+        "Safety",
+        "Finish",
+        "Pit entry"
+      ],
+      "options_ar": [
+        "خطر/تحذير",
+        "أمان",
+        "نهاية",
+        "دخول الصيانة"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 14,
+      "questionText_en": "Where is the Mercedes team based?",
+      "questionText_ar": "أين يقع مقر فريق مرسيدس؟",
+      "options_en": [
+        "Germany",
+        "Britain",
+        "Austria",
+        "France"
+      ],
+      "options_ar": [
+        "ألمانيا",
+        "بريطانيا",
+        "النمسا",
+        "فرنسا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 15,
+      "questionText_en": "What is the name of the Spanish driver who won in 2005?",
+      "questionText_ar": "ما اسم السائق الإسباني بطل عام 2005؟",
+      "options_en": [
+        "Sainz",
+        "Alonso",
+        "Perez",
+        "Norris"
+      ],
+      "options_ar": [
+        "ساينز",
+        "ألونسو",
+        "بيريز",
+        "نوريس"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 16,
+      "questionText_en": "What fuel is used in Formula 1?",
+      "questionText_ar": "ما هو الوقود المستخدم في الفورمولا 1؟",
+      "options_en": [
+        "Diesel",
+        "Special gasoline",
+        "Electricity",
+        "Hydrogen"
+      ],
+      "options_ar": [
+        "ديزل",
+        "بنزين خاص",
+        "كهرباء",
+        "هيدروجين"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 17,
+      "questionText_en": "What is the name of the maintenance area?",
+      "questionText_ar": "ما اسم منطقة توقف الصيانة؟",
+      "options_en": [
+        "Garage",
+        "Checkpoint",
+        "Pit Lane",
+        "Parking"
+      ],
+      "options_ar": [
+        "الجراج",
+        "نقطة التفتيش",
+        "منطقة الصيانة",
+        "المواقف"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 18,
+      "questionText_en": "How many drivers per team in a race?",
+      "questionText_ar": "كم عدد السائقين لكل فريق في السباق؟",
+      "options_en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "options_ar": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 19,
+      "questionText_en": "What does the driver wear to protect against fire?",
+      "questionText_ar": "ماذا يلبس السائق لحمايته من الحريق؟",
+      "options_en": [
+        "Cotton",
+        "Fireproof mask",
+        "Scarf",
+        "Glasses"
+      ],
+      "options_ar": [
+        "قطن",
+        "قناع مقاوم للحريق",
+        "وشاح",
+        "نظارات"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 20,
+      "questionText_en": "What does DNF mean?",
+      "questionText_ar": "ماذا تعني DNF؟",
+      "options_en": [
+        "Win",
+        "Did not finish",
+        "Second place",
+        "Penalty"
+      ],
+      "options_ar": [
+        "فوز",
+        "لم ينهِ السباق",
+        "مركز ثانٍ",
+        "عقوبة"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 21,
+      "questionText_en": "Which country hosts the British Grand Prix?",
+      "questionText_ar": "ما هي الدولة التي تستضيف جائزة بريطانيا؟",
+      "options_en": [
+        "England",
+        "Scotland",
+        "Wales",
+        "Ireland"
+      ],
+      "options_ar": [
+        "إنجلترا",
+        "اسكتلندا",
+        "ويلز",
+        "أيرلندا"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 22,
+      "questionText_en": "Which number was Schumacher famous for?",
+      "questionText_ar": "ما هو الرقم الذي اشتهر به شوماخر؟",
+      "options_en": [
+        "1",
+        "5",
+        "7",
+        "3"
+      ],
+      "options_ar": [
+        "1",
+        "5",
+        "7",
+        "3"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 23,
+      "questionText_en": "What is the name of the circuit in Abu Dhabi?",
+      "questionText_ar": "ما اسم الحلبة في أبوظبي؟",
+      "options_en": [
+        "Dubai Circuit",
+        "Yas Marina Circuit",
+        "Desert Circuit",
+        "Gulf Circuit"
+      ],
+      "options_ar": [
+        "حلبة دبي",
+        "حلبة ياس مارينا",
+        "حلبة الصحراء",
+        "حلبة الخليج"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 24,
+      "questionText_en": "Approximate race distance?",
+      "questionText_ar": "طول السباق تقريباً؟",
+      "options_en": [
+        "100km",
+        "200km",
+        "305km",
+        "500km"
+      ],
+      "options_ar": [
+        "100 كم",
+        "200 كم",
+        "305 كم",
+        "500 كم"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 25,
+      "questionText_en": "Device to reduce drag behind the car?",
+      "questionText_ar": "جهاز تقليل السحب خلف السيارة؟",
+      "options_en": [
+        "DRS",
+        "Turbo",
+        "Engine",
+        "Brake"
+      ],
+      "options_ar": [
+        "DRS",
+        "Turbo",
+        "Engine",
+        "Brake"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 26,
+      "questionText_en": "What is the tire brand?",
+      "questionText_ar": "ما هي العلامة التجارية للإطارات؟",
+      "options_en": [
+        "Michelin",
+        "Bridgestone",
+        "Pirelli",
+        "Goodyear"
+      ],
+      "options_ar": [
+        "ميشلان",
+        "بريدجستون",
+        "بيريلي",
+        "جوديير"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 27,
+      "questionText_en": "2021 World Champion?",
+      "questionText_ar": "بطل العالم 2021؟",
+      "options_en": [
+        "Hamilton",
+        "Verstappen",
+        "Bottas",
+        "Norris"
+      ],
+      "options_ar": [
+        "هاميلتون",
+        "فيرستابن",
+        "بوتاس",
+        "نوريس"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 28,
+      "questionText_en": "What does the white flag mean?",
+      "questionText_ar": "ماذا يعني العلم الأبيض؟",
+      "options_en": [
+        "Ambulance",
+        "Danger",
+        "Finish",
+        "Safety"
+      ],
+      "options_ar": [
+        "سيارة إسعاف",
+        "خطر",
+        "نهاية",
+        "أمان"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 29,
+      "questionText_en": "Where is the Red Bull factory?",
+      "questionText_ar": "أين مصنع ريد بول؟",
+      "options_en": [
+        "Austria",
+        "England",
+        "Germany",
+        "Italy"
+      ],
+      "options_ar": [
+        "النمسا",
+        "إنجلترا",
+        "ألمانيا",
+        "إيطاليا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 30,
+      "questionText_en": "Who owns number 44?",
+      "questionText_ar": "من صاحب الرقم 44؟",
+      "options_en": [
+        "Hamilton",
+        "Vettel",
+        "Alonso",
+        "Raikkonen"
+      ],
+      "options_ar": [
+        "هاميلتون",
+        "فيتيل",
+        "ألونسو",
+        "رايكونن"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 31,
+      "questionText_en": "What is the driver head protection system?",
+      "questionText_ar": "ما نظام حماية رأس السائق؟",
+      "options_en": [
+        "Halo",
+        "Helmet",
+        "Seat",
+        "Belt"
+      ],
+      "options_ar": [
+        "Halo",
+        "Helmet",
+        "Seat",
+        "Belt"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 32,
+      "questionText_en": "Where is the Crown Jewel race?",
+      "questionText_ar": "أين درة التاج؟",
+      "options_en": [
+        "Monaco",
+        "Britain",
+        "Italy",
+        "Japan"
+      ],
+      "options_ar": [
+        "موناكو",
+        "بريطانيا",
+        "إيطاليا",
+        "اليابان"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 33,
+      "questionText_en": "Penalty for pit speed limit?",
+      "questionText_ar": "عقوبة سرعة الصيانة؟",
+      "options_en": [
+        "Exit",
+        "Fine",
+        "Time penalty",
+        "None"
+      ],
+      "options_ar": [
+        "خروج",
+        "غرامة",
+        "عقوبة زمنية",
+        "لا شيء"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 34,
+      "questionText_en": "Number of Monaco laps?",
+      "questionText_ar": "عدد دورات موناكو؟",
+      "options_en": [
+        "40",
+        "78",
+        "50",
+        "60"
+      ],
+      "options_ar": [
+        "40",
+        "78",
+        "50",
+        "60"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 35,
+      "questionText_en": "Name of Hungary circuit?",
+      "questionText_ar": "ما اسم حلبة المجر؟",
+      "options_en": [
+        "Hungaroring",
+        "Spa",
+        "Monza",
+        "Silverstone"
+      ],
+      "options_ar": [
+        "هنغارورينغ",
+        "سبا",
+        "مونزا",
+        "سيلفرستون"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 36,
+      "questionText_en": "Raikkonen's nickname?",
+      "questionText_ar": "لقب رايكونن؟",
+      "options_en": [
+        "Verstappen",
+        "Raikkonen",
+        "Bottas",
+        "The Iceman"
+      ],
+      "options_ar": [
+        "فيرستابن",
+        "رايكونن",
+        "بوتاس",
+        "الرجل الثلجي"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 37,
+      "questionText_en": "Which flag allows overtaking?",
+      "questionText_ar": "أي علم يعني السماح بالتجاوز؟",
+      "options_en": [
+        "Yellow",
+        "Red",
+        "Green",
+        "Black"
+      ],
+      "options_ar": [
+        "أصفر",
+        "أحمر",
+        "أخضر",
+        "أسود"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 38,
+      "questionText_en": "Car body material?",
+      "questionText_ar": "مادة جسم السيارة؟",
+      "options_en": [
+        "Iron",
+        "Aluminum",
+        "Carbon fiber",
+        "Wood"
+      ],
+      "options_ar": [
+        "حديد",
+        "ألومنيوم",
+        "كربون فايبر",
+        "خشب"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 39,
+      "questionText_en": "Max race duration?",
+      "questionText_ar": "مدة السباق القصوى؟",
+      "options_en": [
+        "2 hours",
+        "3 hours",
+        "1 hour",
+        "4 hours"
+      ],
+      "options_ar": [
+        "ساعتان",
+        "ثلاث ساعات",
+        "ساعة واحدة",
+        "أربع ساعات"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 40,
+      "questionText_en": "Team leader title?",
+      "questionText_ar": "اسم قائد الفريق؟",
+      "options_en": [
+        "Team Principal",
+        "Lead driver",
+        "Engineer",
+        "President"
+      ],
+      "options_ar": [
+        "مدير الفريق",
+        "سائق أول",
+        "مهندس",
+        "رئيس"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 41,
+      "questionText_en": "Color of Soft tires?",
+      "questionText_ar": "لون إطارات Soft؟",
+      "options_en": [
+        "Red",
+        "Yellow",
+        "White",
+        "Blue"
+      ],
+      "options_ar": [
+        "أحمر",
+        "أصفر",
+        "أبيض",
+        "أزرق"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 42,
+      "questionText_en": "Belgium circuit name?",
+      "questionText_ar": "اسم حلبة بلجيكا؟",
+      "options_en": [
+        "Spa",
+        "Monza",
+        "Silverstone",
+        "Interlagos"
+      ],
+      "options_ar": [
+        "سبا",
+        "مونزا",
+        "سيلفرستون",
+        "إنترلاغوس"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 43,
+      "questionText_en": "Master of rain?",
+      "questionText_ar": "أستاذ المطر؟",
+      "options_en": [
+        "Senna",
+        "Schumacher",
+        "Mansell",
+        "Prost"
+      ],
+      "options_ar": [
+        "سينا",
+        "شوماخر",
+        "مانسيل",
+        "بروست"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 44,
+      "questionText_en": "Canada race city?",
+      "questionText_ar": "مدينة سباق كندا؟",
+      "options_en": [
+        "Toronto",
+        "Montreal",
+        "Vancouver",
+        "Ottawa"
+      ],
+      "options_ar": [
+        "تورونتو",
+        "مونتريال",
+        "فانكوفر",
+        "أوتاوا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 45,
+      "questionText_en": "Team that bought Toro Rosso?",
+      "questionText_ar": "الفريق الذي اشترى تورو روسو؟",
+      "options_en": [
+        "Red Bull",
+        "AlphaTauri",
+        "Aston Martin",
+        "Force India"
+      ],
+      "options_ar": [
+        "ريد بول",
+        "ألفا توري",
+        "أستون مارتن",
+        "فورس إنديا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 46,
+      "questionText_en": "Is F1 global?",
+      "questionText_ar": "هل F1 عالمية؟",
+      "options_en": [
+        "Yes",
+        "No",
+        "Local",
+        "Europe"
+      ],
+      "options_ar": [
+        "نعم",
+        "لا",
+        "محلي",
+        "أوروبا"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 47,
+      "questionText_en": "What does 'Grip' mean?",
+      "questionText_ar": "ماذا تعني 'Grip'؟",
+      "options_en": [
+        "Speed",
+        "Grip",
+        "Power",
+        "Weight"
+      ],
+      "options_ar": [
+        "سرعة",
+        "تماسك",
+        "قوة",
+        "وزن"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 48,
+      "questionText_en": "Where is the Singapore race?",
+      "questionText_ar": "أين سباق سنغافورة؟",
+      "options_en": [
+        "Night",
+        "Day",
+        "In water",
+        "Mountain"
+      ],
+      "options_ar": [
+        "ليل",
+        "نهار",
+        "في الماء",
+        "في الجبل"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 49,
+      "questionText_en": "Who is the 'Red Baron'?",
+      "questionText_ar": "من هو 'البارون الأحمر'؟",
+      "options_en": [
+        "Schumacher",
+        "Hamilton",
+        "Alonso",
+        "Verstappen"
+      ],
+      "options_ar": [
+        "شوماخر",
+        "هاميلتون",
+        "ألونسو",
+        "فيرستابن"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 50,
+      "questionText_en": "What is the 'Pit Crew' job?",
+      "questionText_ar": "ما وظيفة الـ 'Pit Crew'؟",
+      "options_en": [
+        "Driving",
+        "Maintenance",
+        "Training",
+        "Judging"
+      ],
+      "options_ar": [
+        "قيادة",
+        "صيانة",
+        "تدريب",
+        "تحكيم"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": 51,
+      "questionText_en": "What is the true name of the 'Grand Prix'?",
+      "questionText_ar": "ما هو الاسم الحقيقي لسباق 'الجائزة الكبرى'؟",
+      "options_en": [
+        "Speed Prize",
+        "World Race",
+        "Grand Prix",
+        "Drivers Cup"
+      ],
+      "options_ar": [
+        "جائزة السرعة",
+        "سباق العالم",
+        "الجائزة الكبرى",
+        "كأس السائقين"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 52,
+      "questionText_en": "Which driver has won the most Grand Prix races in history?",
+      "questionText_ar": "من هو السائق الذي فاز بأكبر عدد من سباقات الجائزة الكبرى في التاريخ؟",
+      "options_en": [
+        "Michael Schumacher",
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Ayrton Senna"
+      ],
+      "options_ar": [
+        "مايكل شوماخر",
+        "لويس هاميلتون",
+        "سيباستيان فيتيل",
+        "أيرتون سينا"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 53,
+      "questionText_en": "What penalty means starting from the back of the grid?",
+      "questionText_ar": "ما هي العقوبة التي تعني البدء من المركز الأخير؟",
+      "options_en": [
+        "Stop and Go",
+        "Time Penalty",
+        "Back of Grid",
+        "Disqualification"
+      ],
+      "options_ar": [
+        "توقف و انطلاق",
+        "عقوبة زمنية",
+        "البدء من الخلف",
+        "استبعاد"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 54,
+      "questionText_en": "Which team achieved 8 consecutive Constructors' titles?",
+      "questionText_ar": "أي فريق حقق لقب الصانعين 8 مرات متتالية؟",
+      "options_en": [
+        "Ferrari",
+        "Mercedes",
+        "Red Bull",
+        "McLaren"
+      ],
+      "options_ar": [
+        "فيراري",
+        "مرسيدس",
+        "ريد بول",
+        "ماكلارين"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 55,
+      "questionText_en": "What does the 'SC' signal mean on timing screens?",
+      "questionText_ar": "ماذا تعني إشارة 'SC' على شاشات التوقيت؟",
+      "options_en": [
+        "Safety Car",
+        "Speed Change",
+        "Pit Stop",
+        "Danger"
+      ],
+      "options_ar": [
+        "سيارة الأمان",
+        "تغيير السرعة",
+        "توقف الصيانة",
+        "خطر"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 56,
+      "questionText_en": "How many points does the winner receive?",
+      "questionText_ar": "كم عدد النقاط التي يحصل عليها صاحب المركز الأول؟",
+      "options_en": [
+        "10",
+        "15",
+        "25",
+        "30"
+      ],
+      "options_ar": [
+        "10",
+        "15",
+        "25",
+        "30"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 57,
+      "questionText_en": "What is the name of the device that records car data?",
+      "questionText_ar": "ما اسم الجهاز الذي يسجل بيانات السيارة؟",
+      "options_en": [
+        "Black Box",
+        "Search Engine",
+        "Control Unit",
+        "Tracker"
+      ],
+      "options_ar": [
+        "الصندوق الأسود",
+        "محرك البحث",
+        "وحدة التحكم",
+        "جهاز الرصد"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 58,
+      "questionText_en": "In what year did the F1 World Championship begin?",
+      "questionText_ar": "في أي سنة بدأت بطولة العالم للفورمولا 1؟",
+      "options_en": [
+        "1945",
+        "1950",
+        "1955",
+        "1960"
+      ],
+      "options_ar": [
+        "1945",
+        "1950",
+        "1955",
+        "1960"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 59,
+      "questionText_en": "Which is the only team to have participated in all F1 seasons?",
+      "questionText_ar": "ما هو الفريق الوحيد الذي شارك في كل مواسم الفورمولا 1؟",
+      "options_en": [
+        "Ferrari",
+        "Williams",
+        "Mercedes",
+        "Lotus"
+      ],
+      "options_ar": [
+        "فيراري",
+        "ويليامز",
+        "مرسيدس",
+        "لوتس"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 60,
+      "questionText_en": "What is called an illegal overtake?",
+      "questionText_ar": "ماذا يسمى التجاوز غير القانوني؟",
+      "options_en": [
+        "Overtake off track",
+        "Legal overtake",
+        "Fast overtake",
+        "Safe overtake"
+      ],
+      "options_ar": [
+        "تجاوز خارج المسار",
+        "تجاوز قانوني",
+        "تجاوز سريع",
+        "تجاوز آمن"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 61,
+      "questionText_en": "Who holds the record for the fastest lap in F1 history?",
+      "questionText_ar": "من هو صاحب أسرع لفة في تاريخ الفورمولا 1؟",
+      "options_en": [
+        "Hamilton",
+        "Verstappen",
+        "Vettel",
+        "Raikkonen"
+      ],
+      "options_ar": [
+        "هاميلتون",
+        "فيرستابن",
+        "فيتيل",
+        "رايكونن"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 62,
+      "questionText_en": "What does the blue flag signal mean?",
+      "questionText_ar": "ماذا تعني إشارة العلم الأزرق؟",
+      "options_en": [
+        "Allow overtake",
+        "Faster car approaching",
+        "Danger",
+        "Race finish"
+      ],
+      "options_ar": [
+        "السماح بالتجاوز",
+        "سيارة أسرع تقترب",
+        "خطر",
+        "نهاية السباق"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 63,
+      "questionText_en": "Which driver won the 2016 title?",
+      "questionText_ar": "أي سائق فاز بلقب عام 2016؟",
+      "options_en": [
+        "Hamilton",
+        "Rosberg",
+        "Vettel",
+        "Alonso"
+      ],
+      "options_ar": [
+        "هاميلتون",
+        "روزبيرغ",
+        "فيتيل",
+        "ألونسو"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 64,
+      "questionText_en": "What is the minimum weight of the car?",
+      "questionText_ar": "ما هو الحد الأدنى لوزن السيارة؟",
+      "options_en": [
+        "500kg",
+        "600kg",
+        "798kg",
+        "900kg"
+      ],
+      "options_ar": [
+        "500 كجم",
+        "600 كجم",
+        "798 كجم",
+        "900 كجم"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 65,
+      "questionText_en": "How many laps in the Bahrain Grand Prix?",
+      "questionText_ar": "كم لفة في سباق البحرين؟",
+      "options_en": [
+        "40",
+        "57",
+        "60",
+        "70"
+      ],
+      "options_ar": [
+        "40",
+        "57",
+        "60",
+        "70"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 66,
+      "questionText_en": "What does VSC stand for?",
+      "questionText_ar": "ما معنى VSC؟",
+      "options_en": [
+        "Virtual Safety Car",
+        "Real Safety Car",
+        "Speed Limit",
+        "Sudden Stop"
+      ],
+      "options_ar": [
+        "سيارة أمان افتراضية",
+        "سيارة أمان حقيقية",
+        "سرعة محددة",
+        "توقف مفاجئ"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 67,
+      "questionText_en": "Who is the famous Red Bull car designer?",
+      "questionText_ar": "من هو مصمم سيارات ريد بول الشهير؟",
+      "options_en": [
+        "Adrian Newey",
+        "Toto Wolff",
+        "Christian Horner",
+        "Mattia Binotto"
+      ],
+      "options_ar": [
+        "أدريان نيوي",
+        "توتو وولف",
+        "كريستيان هورنر",
+        "ماتيا بينوتو"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 68,
+      "questionText_en": "Which circuit is famous for the 'Mirabeau' corner?",
+      "questionText_ar": "أي حلبة تشتهر بمنعطف 'ميرابو'؟",
+      "options_en": [
+        "Monaco",
+        "Spa",
+        "Monza",
+        "Silverstone"
+      ],
+      "options_ar": [
+        "موناكو",
+        "سبا",
+        "مونزا",
+        "سيلفرستون"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 69,
+      "questionText_en": "What is the name of the team once known as 'Super Aguri'?",
+      "questionText_ar": "ما اسم الفريق الذي كان يعرف بـ 'سوبر أجوري'؟",
+      "options_en": [
+        "Honda",
+        "Red Bull",
+        "Toyota",
+        "Super Aguri"
+      ],
+      "options_ar": [
+        "هوندا",
+        "ريد بول",
+        "تويوتا",
+        "سوبر أجوري"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 70,
+      "questionText_en": "Which engine does McLaren currently use?",
+      "questionText_ar": "أي محرك تستخدمه مكلارين حالياً؟",
+      "options_en": [
+        "Mercedes",
+        "Renault",
+        "Honda",
+        "Ferrari"
+      ],
+      "options_ar": [
+        "مرسيدس",
+        "رينو",
+        "هوندا",
+        "فيراري"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 71,
+      "questionText_en": "What does the black flag signal mean?",
+      "questionText_ar": "ماذا تعني إشارة العلم الأسود؟",
+      "options_en": [
+        "Warning",
+        "Disqualification",
+        "Finish",
+        "Speed"
+      ],
+      "options_ar": [
+        "تحذير",
+        "استبعاد",
+        "نهاية",
+        "سرعة"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 72,
+      "questionText_en": "Who is the first German driver to win the title?",
+      "questionText_ar": "من هو أول سائق ألماني يفوز باللقب؟",
+      "options_en": [
+        "Schumacher",
+        "Vettel",
+        "Rosberg",
+        "Muhle"
+      ],
+      "options_ar": [
+        "شوماخر",
+        "فيتيل",
+        "روزبيرغ",
+        "موهل"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 73,
+      "questionText_en": "What is the maximum number of engines per season?",
+      "questionText_ar": "ما هو الحد الأقصى للمحركات في الموسم؟",
+      "options_en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "options_ar": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 74,
+      "questionText_en": "What does 'Understeer' mean?",
+      "questionText_ar": "ماذا يعني الـ 'Understeer'؟",
+      "options_en": [
+        "Car understeers",
+        "Rear spins",
+        "Power loss",
+        "Total stability"
+      ],
+      "options_ar": [
+        "خروج مقدمة السيارة",
+        "دوران الخلفية",
+        "فقدان القوة",
+        "ثبات تام"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 75,
+      "questionText_en": "How long is the Spa circuit?",
+      "questionText_ar": "كم طول حلبة سبا؟",
+      "options_en": [
+        "5km",
+        "7km",
+        "10km",
+        "12km"
+      ],
+      "options_ar": [
+        "5 كم",
+        "7 كم",
+        "10 كم",
+        "12 كم"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 76,
+      "questionText_en": "What is the approximate engine power?",
+      "questionText_ar": "ما هي قوة المحرك التقريبية؟",
+      "options_en": [
+        "500hp",
+        "1000hp",
+        "1500hp",
+        "2000hp"
+      ],
+      "options_ar": [
+        "500 حصان",
+        "1000 حصان",
+        "1500 حصان",
+        "2000 حصان"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 77,
+      "questionText_en": "Who won the 2020 Turkish GP?",
+      "questionText_ar": "من فاز بسباق تركيا 2020؟",
+      "options_en": [
+        "Hamilton",
+        "Bottas",
+        "Perez",
+        "Vettel"
+      ],
+      "options_ar": [
+        "هاميلتون",
+        "بوتاس",
+        "بيريز",
+        "فيتيل"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 78,
+      "questionText_en": "What is the name of the pit exit lane?",
+      "questionText_ar": "ما هو اسم ممر الخروج من الصيانة؟",
+      "options_en": [
+        "Pit Exit",
+        "Pit Entry",
+        "Track",
+        "Road"
+      ],
+      "options_ar": [
+        "Pit Exit",
+        "Pit Entry",
+        "Track",
+        "Road"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 79,
+      "questionText_en": "Where is the Renault (Alpine) HQ?",
+      "questionText_ar": "أين يقع المقر الرئيسي لرينو (ألبين)؟",
+      "options_en": [
+        "France",
+        "Britain",
+        "Italy",
+        "Germany"
+      ],
+      "options_ar": [
+        "فرنسا",
+        "بريطانيا",
+        "إيطاليا",
+        "ألمانيا"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 80,
+      "questionText_en": "Who owns number 5?",
+      "questionText_ar": "من صاحب الرقم 5؟",
+      "options_en": [
+        "Vettel",
+        "Hamilton",
+        "Alonso",
+        "Verstappen"
+      ],
+      "options_ar": [
+        "فيتيل",
+        "هاميلتون",
+        "ألونسو",
+        "فيرستابن"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 81,
+      "questionText_en": "Who is the former F1 CEO?",
+      "questionText_ar": "ما اسم المدير التنفيذي السابق للفورمولا 1؟",
+      "options_en": [
+        "Bernie Ecclestone",
+        "Toto Wolff",
+        "Zak Brown",
+        "Jean Todt"
+      ],
+      "options_ar": [
+        "بيرني إيكلستون",
+        "توتو وولف",
+        "زاك براون",
+        "جان تود"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 82,
+      "questionText_en": "Which team used the name 'Midland'?",
+      "questionText_ar": "أي فريق استخدم اسم 'ميدلاند'؟",
+      "options_en": [
+        "Jordan",
+        "Williams",
+        "Alpine",
+        "Honda"
+      ],
+      "options_ar": [
+        "جوردان",
+        "ويليامز",
+        "ألبين",
+        "هوندا"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 83,
+      "questionText_en": "How long does a pit stop take?",
+      "questionText_ar": "كم من الوقت يستغرق تغيير الإطارات؟",
+      "options_en": [
+        "1s",
+        "2-3s",
+        "5s",
+        "10s"
+      ],
+      "options_ar": [
+        "ثانية",
+        "2-3 ثوانٍ",
+        "5 ثوانٍ",
+        "10 ثوانٍ"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 84,
+      "questionText_en": "What was the first modern American circuit?",
+      "questionText_ar": "ما هي أول حلبة أمريكية في العصر الحديث؟",
+      "options_en": [
+        "Austin",
+        "Miami",
+        "Las Vegas",
+        "Indianapolis"
+      ],
+      "options_ar": [
+        "أوستن",
+        "ميامي",
+        "لاس فيغاس",
+        "إنديانابوليس"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 85,
+      "questionText_en": "Which flag means danger on track?",
+      "questionText_ar": "أي علم يعني خطر على المسار؟",
+      "options_en": [
+        "Yellow",
+        "Red",
+        "Green",
+        "White"
+      ],
+      "options_ar": [
+        "أصفر",
+        "أحمر",
+        "أخضر",
+        "أبيض"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 86,
+      "questionText_en": "Who is the young driver who shocked the world?",
+      "questionText_ar": "من هو السائق الصغير الذي صدم العالم؟",
+      "options_en": [
+        "Verstappen",
+        "Norris",
+        "Russell",
+        "Pierre Gasly"
+      ],
+      "options_ar": [
+        "فيرستابن",
+        "نوريس",
+        "راسل",
+        "بيار غاسلي"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 87,
+      "questionText_en": "What is the Braking Force?",
+      "questionText_ar": "ما هي قوة الكبح (Braking Force)؟",
+      "options_en": [
+        "5G",
+        "10G",
+        "2G",
+        "1G"
+      ],
+      "options_ar": [
+        "5 جي",
+        "10 جي",
+        "2 جي",
+        "1 جي"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 88,
+      "questionText_en": "Who is the 2007 World Champion?",
+      "questionText_ar": "من هو بطل العالم لعام 2007؟",
+      "options_en": [
+        "Raikkonen",
+        "Hamilton",
+        "Alonso",
+        "Massa"
+      ],
+      "options_ar": [
+        "رايكونن",
+        "هاميلتون",
+        "ألونسو",
+        "ماسا"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 89,
+      "questionText_en": "How many laps in Italy GP?",
+      "questionText_ar": "كم لفة في سباق إيطاليا؟",
+      "options_en": [
+        "53",
+        "60",
+        "70",
+        "80"
+      ],
+      "options_ar": [
+        "53",
+        "60",
+        "70",
+        "80"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 90,
+      "questionText_en": "What does 'Grip' mean in corners?",
+      "questionText_ar": "ماذا تعني 'Grip' في المنعطفات؟",
+      "options_en": [
+        "Grip",
+        "Speed",
+        "Slide",
+        "Spin"
+      ],
+      "options_ar": [
+        "تماسك",
+        "سرعة",
+        "انزلاق",
+        "دوران"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 91,
+      "questionText_en": "Where is the Japanese GP?",
+      "questionText_ar": "أين يقام سباق اليابان؟",
+      "options_en": [
+        "Suzuka",
+        "Fuji",
+        "Tokyo",
+        "Osaka"
+      ],
+      "options_ar": [
+        "سوزوكا",
+        "فوجي",
+        "طوكيو",
+        "أوساكا"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 92,
+      "questionText_en": "Who is 'The Professor' in F1?",
+      "questionText_ar": "من هو 'البروفيسور' في الفورمولا 1؟",
+      "options_en": [
+        "Alain Prost",
+        "Senna",
+        "Schumacher",
+        "Mansell"
+      ],
+      "options_ar": [
+        "ألان بروست",
+        "سينا",
+        "شوماخر",
+        "مانسيل"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 93,
+      "questionText_en": "How many teams in F1 now?",
+      "questionText_ar": "كم عدد الفرق في الفورمولا 1 حالياً؟",
+      "options_en": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "options_ar": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 94,
+      "questionText_en": "What is the name of the driver's helmet?",
+      "questionText_ar": "ما اسم خوذة السائق بالإنجليزية؟",
+      "options_en": [
+        "Helmet",
+        "Cap",
+        "Hat",
+        "Shield"
+      ],
+      "options_ar": [
+        "Helmet",
+        "Cap",
+        "Hat",
+        "Shield"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 95,
+      "questionText_en": "Which team has a blue car?",
+      "questionText_ar": "ما هو الفريق الذي يمتلك سيارة زرقاء؟",
+      "options_en": [
+        "Alpine",
+        "Williams",
+        "Mercedes",
+        "Red Bull"
+      ],
+      "options_ar": [
+        "ألبين",
+        "ويليامز",
+        "مرسيدس",
+        "ريد بول"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 96,
+      "questionText_en": "Which driver won the first race in 2024?",
+      "questionText_ar": "أي سائق فاز بأول سباق في 2024؟",
+      "options_en": [
+        "Verstappen",
+        "Hamilton",
+        "Norris",
+        "Russell"
+      ],
+      "options_ar": [
+        "فيرستابن",
+        "هاميلتون",
+        "نوريس",
+        "راسل"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 97,
+      "questionText_en": "Who is the Ferrari team principal?",
+      "questionText_ar": "من هو مدير فريق فيراري؟",
+      "options_en": [
+        "Vasseur",
+        "Binotto",
+        "Toto",
+        "Horner"
+      ],
+      "options_ar": [
+        "فاسور",
+        "بينوتو",
+        "توتو",
+        "هورنر"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 98,
+      "questionText_en": "What does 'Pole' mean in qualifying?",
+      "questionText_ar": "ماذا يعني الـ 'Pole' في التصفيات؟",
+      "options_en": [
+        "First",
+        "Last",
+        "Fastest",
+        "Slow"
+      ],
+      "options_ar": [
+        "أول",
+        "آخر",
+        "أسرع",
+        "بطيء"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 99,
+      "questionText_en": "Which circuit hosts the Hungary GP?",
+      "questionText_ar": "أي حلبة تستضيف سباق المجر؟",
+      "options_en": [
+        "Hungaroring",
+        "Spa",
+        "Monza",
+        "Silverstone"
+      ],
+      "options_ar": [
+        "هنغارورينغ",
+        "سبا",
+        "مونزا",
+        "سيلفرستون"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 100,
+      "questionText_en": "What are the colors of the checkered flag?",
+      "questionText_ar": "ما هي ألوان العلم المربع؟",
+      "options_en": [
+        "Black and white",
+        "Red and yellow",
+        "Green and blue",
+        "Yellow and black"
+      ],
+      "options_ar": [
+        "أبيض وأسود",
+        "أحمر وأصفر",
+        "أخضر وأزرق",
+        "أصفر وأسود"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": 101,
+      "questionText_en": "Who holds the record for the most consecutive wins in a single season?",
+      "questionText_ar": "من هو السائق صاحب الرقم القياسي في عدد الانتصارات المتتالية في موسم واحد؟",
+      "options_en": [
+        "Max Verstappen",
+        "Sebastian Vettel",
+        "Alberto Ascari",
+        "Michael Schumacher"
+      ],
+      "options_ar": [
+        "ماكس فيرستابن",
+        "سيباستيان فيتيل",
+        "ألبرتو أسكاري",
+        "مايكل شوماخر"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 102,
+      "questionText_en": "Which team won the very first Formula 1 race in history in 1950?",
+      "questionText_ar": "ما هو الفريق الذي فاز بأول سباق للفورمولا 1 في التاريخ عام 1950؟",
+      "options_en": [
+        "Alfa Romeo",
+        "Ferrari",
+        "Maserati",
+        "Talbot-Lago"
+      ],
+      "options_ar": [
+        "ألفا روميو",
+        "فيراري",
+        "مازيراتي",
+        "تالبوت-لاغو"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 103,
+      "questionText_en": "Which circuit hosted the first night race in championship history?",
+      "questionText_ar": "ما هي الحلبة التي شهدت أول سباق ليلي في تاريخ البطولة؟",
+      "options_en": [
+        "Singapore",
+        "Abu Dhabi",
+        "Bahrain",
+        "Jeddah"
+      ],
+      "options_ar": [
+        "سنغافورة",
+        "أبوظبي",
+        "البحرين",
+        "جدة"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 104,
+      "questionText_en": "Which driver is the only one to win the title with two different teams in consecutive years?",
+      "questionText_ar": "أي سائق هو الوحيد الذي فاز بلقب العالم مع فريقين مختلفين في عامين متتاليين؟",
+      "options_en": [
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Juan Manuel Fangio",
+        "Emerson Fittipaldi"
+      ],
+      "options_ar": [
+        "لويس هاميلتون",
+        "مايكل شوماخر",
+        "خوان مانويل فانجيو",
+        "إيمرسون فيتيبالدي"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 105,
+      "questionText_en": "What is the lowest number of cars to finish a race in F1 history?",
+      "questionText_ar": "ما هو أقل عدد من السيارات أنهى سباقاً في تاريخ الفورمولا 1؟",
+      "options_en": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "options_ar": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 106,
+      "questionText_en": "Which driver won the world title in 1970 posthumously?",
+      "questionText_ar": "من هو السائق الذي فاز بلقب العالم عام 1970 بعد وفاته؟",
+      "options_en": [
+        "Jochen Rindt",
+        "Jim Clark",
+        "Graham Hill",
+        "Bruce McLaren"
+      ],
+      "options_ar": [
+        "يوخن ريندت",
+        "جيم كلارك",
+        "جراهام هيل",
+        "بروس ماكلارين"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 107,
+      "questionText_en": "What is the name of the 'Ground Effect' technology that revolutionized the 70s?",
+      "questionText_ar": "ما اسم تقنية 'Ground Effect' التي أحدثت ثورة في السبعينات؟",
+      "options_en": [
+        "Lotus 78",
+        "Ferrari 312T",
+        "Williams FW07",
+        "Tyrrell P34"
+      ],
+      "options_ar": [
+        "لوتس 78",
+        "فيراري 312T",
+        "ويليامز FW07",
+        "تيريل P34"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 108,
+      "questionText_en": "How many teams competed in the 1989 season?",
+      "questionText_ar": "كم عدد الفرق التي تنافست في موسم 1989؟",
+      "options_en": [
+        "18",
+        "20",
+        "22",
+        "26"
+      ],
+      "options_ar": [
+        "18",
+        "20",
+        "22",
+        "26"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 109,
+      "questionText_en": "Which team used 6 wheels on its car?",
+      "questionText_ar": "ما هو الفريق الذي استخدم 6 عجلات في سيارته؟",
+      "options_en": [
+        "Tyrrell",
+        "Williams",
+        "March",
+        "Ferrari"
+      ],
+      "options_ar": [
+        "تيريل",
+        "ويليامز",
+        "مارش",
+        "فيراري"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 110,
+      "questionText_en": "Who is the youngest driver in history to start a race?",
+      "questionText_ar": "من هو أصغر سائق في التاريخ يبدأ سباقاً؟",
+      "options_en": [
+        "Max Verstappen",
+        "Lance Stroll",
+        "Jaime Alguersuari",
+        "Sebastian Vettel"
+      ],
+      "options_ar": [
+        "ماكس فيرستابن",
+        "لانس سترول",
+        "خايمي ألغوارسواري",
+        "سباستيان فيتيل"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 111,
+      "questionText_en": "What was the McLaren car engine in 1988?",
+      "questionText_ar": "ما هو محرك سيارة ماكلارين في عام 1988؟",
+      "options_en": [
+        "Honda",
+        "Ford",
+        "Ferrari",
+        "BMW"
+      ],
+      "options_ar": [
+        "هوندا",
+        "فورد",
+        "فيراري",
+        "بي إم دبليو"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 112,
+      "questionText_en": "Which driver won the first French GP at Le Mans in 1967?",
+      "questionText_ar": "أي سائق فاز بأول سباق 'جي بي' لفرنسا في لومان عام 1967؟",
+      "options_en": [
+        "Jack Brabham",
+        "Jim Clark",
+        "Jackie Stewart",
+        "Dan Gurney"
+      ],
+      "options_ar": [
+        "جاك برابهام",
+        "جيم كلارك",
+        "جاكي ستيوارت",
+        "دان جورني"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 113,
+      "questionText_en": "What is the name of the circuit where Ayrton Senna died?",
+      "questionText_ar": "ما اسم الحلبة التي توفي فيها أيرتون سينا؟",
+      "options_en": [
+        "Imola",
+        "Spa",
+        "Monza",
+        "Interlagos"
+      ],
+      "options_ar": [
+        "إيمولا",
+        "سبا",
+        "مونزا",
+        "إنترلاغوس"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 114,
+      "questionText_en": "Who holds the record for the most Pole Positions?",
+      "questionText_ar": "من هو صاحب الرقم القياسي لأكثر عدد من الـ Pole Position؟",
+      "options_en": [
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Ayrton Senna",
+        "Sebastian Vettel"
+      ],
+      "options_ar": [
+        "لويس هاميلتون",
+        "مايكل شوماخر",
+        "أيرتون سينا",
+        "سيباستيان فيتيل"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 115,
+      "questionText_en": "Which driver won the world title without winning a single race that season?",
+      "questionText_ar": "أي سائق فاز بلقب العالم دون أن يفوز بأي سباق في ذلك الموسم؟",
+      "options_en": [
+        "Mike Hawthorn",
+        "Giuseppe Farina",
+        "Keke Rosberg",
+        "Phil Hill"
+      ],
+      "options_ar": [
+        "مايك هاوثورن",
+        "جوزيبي فارينا",
+        "كيكي روزبيرغ",
+        "فيل هيل"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 116,
+      "questionText_en": "Which team designed the 'Fan Car' in 1978?",
+      "questionText_ar": "ما هو الفريق الذي صمم سيارة 'Fan Car' عام 1978؟",
+      "options_en": [
+        "Brabham",
+        "Lotus",
+        "Tyrrell",
+        "Williams"
+      ],
+      "options_ar": [
+        "برابهام",
+        "لوتس",
+        "تيريل",
+        "ويليامز"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 117,
+      "questionText_en": "Who is the driver with the most race starts without a win?",
+      "questionText_ar": "من هو السائق الذي شارك في أكبر عدد من السباقات دون فوز؟",
+      "options_en": [
+        "Nico Hulkenberg",
+        "Mark Webber",
+        "Adrian Sutil",
+        "Romain Grosjean"
+      ],
+      "options_ar": [
+        "نيكو هولكنبرغ",
+        "مارك ويبر",
+        "أدريان سوتيل",
+        "رومان غروجان"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 118,
+      "questionText_en": "What is the name of the GP held at Brands Hatch?",
+      "questionText_ar": "ما اسم الجائزة التي كانت تُقام في حلبة براندز هاتش؟",
+      "options_en": [
+        "British GP",
+        "European GP",
+        "French GP",
+        "German GP"
+      ],
+      "options_ar": [
+        "جائزة بريطانيا",
+        "جائزة أوروبا",
+        "جائزة فرنسا",
+        "جائزة ألمانيا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 119,
+      "questionText_en": "Which driver holds the record for most laps led?",
+      "questionText_ar": "أي سائق هو صاحب الرقم القياسي لأكثر عدد من اللفات في الصدارة؟",
+      "options_en": [
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Sebastian Vettel",
+        "Ayrton Senna"
+      ],
+      "options_ar": [
+        "لويس هاميلتون",
+        "مايكل شوماخر",
+        "سيباستيان فيتيل",
+        "أيرتون سينا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 120,
+      "questionText_en": "How many Constructors' titles did Williams win?",
+      "questionText_ar": "كم عدد ألقاب الصانعين التي فاز بها فريق ويليامز؟",
+      "options_en": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "options_ar": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 121,
+      "questionText_en": "Which team won 15 out of 16 races in 1988?",
+      "questionText_ar": "ما هو الفريق الذي فاز بـ 15 سباقاً من أصل 16 في 1988؟",
+      "options_en": [
+        "McLaren",
+        "Ferrari",
+        "Williams",
+        "Lotus"
+      ],
+      "options_ar": [
+        "ماكلارين",
+        "فيراري",
+        "ويليامز",
+        "لوتس"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 122,
+      "questionText_en": "Who has the longest F1 career?",
+      "questionText_ar": "من هو صاحب أطول مسيرة في الفورمولا 1؟",
+      "options_en": [
+        "Fernando Alonso",
+        "Michael Schumacher",
+        "Rubens Barrichello",
+        "Kimi Raikkonen"
+      ],
+      "options_ar": [
+        "فرناندو ألونسو",
+        "مايكل شوماخر",
+        "روبنز باريكيلو",
+        "كيمي رايكونن"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 123,
+      "questionText_en": "Which driver is the only one to win a race in four different decades?",
+      "questionText_ar": "أي سائق هو الوحيد الذي فاز بسباق في أربع عقود مختلفة؟",
+      "options_en": [
+        "Fernando Alonso",
+        "Michael Schumacher",
+        "Ayrton Senna",
+        "Lewis Hamilton"
+      ],
+      "options_ar": [
+        "فرناندو ألونسو",
+        "مايكل شوماخر",
+        "أيرتون سينا",
+        "لويس هاميلتون"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 124,
+      "questionText_en": "What is the name of the circuit hosting the Qatar GP?",
+      "questionText_ar": "ما اسم الحلبة التي تستضيف جائزة قطر الكبرى؟",
+      "options_en": [
+        "Lusail",
+        "Bahrain Circuit",
+        "Jeddah Circuit",
+        "Dubai Circuit"
+      ],
+      "options_ar": [
+        "لوسيل",
+        "حلبة البحرين",
+        "حلبة جدة",
+        "حلبة دبي"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 125,
+      "questionText_en": "Who is the current Red Bull Team Principal?",
+      "questionText_ar": "من هو مدير فريق ريد بول الحالي؟",
+      "options_en": [
+        "Christian Horner",
+        "Toto Wolff",
+        "Zak Brown",
+        "Frederic Vasseur"
+      ],
+      "options_ar": [
+        "كريستيان هورنر",
+        "توتو وولف",
+        "زاك براون",
+        "فريدريك فاسور"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 126,
+      "questionText_en": "Which driver won the 1996 world title?",
+      "questionText_ar": "أي سائق فاز بلقب العالم 1996؟",
+      "options_en": [
+        "Damon Hill",
+        "Jacques Villeneuve",
+        "Michael Schumacher",
+        "Mika Hakkinen"
+      ],
+      "options_ar": [
+        "دامون هيل",
+        "جاك فيلنوف",
+        "مايكل شوماخر",
+        "ميكا هاكينن"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 127,
+      "questionText_en": "How many races did Jim Clark win?",
+      "questionText_ar": "كم عدد السباقات التي فاز بها جيم كلارك؟",
+      "options_en": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "options_ar": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 128,
+      "questionText_en": "What is the name of the engine Red Bull used in 2010?",
+      "questionText_ar": "ما اسم المحرك الذي استخدمته ريد بول في 2010؟",
+      "options_en": [
+        "Renault",
+        "Ferrari",
+        "Mercedes",
+        "Cosworth"
+      ],
+      "options_ar": [
+        "رينو",
+        "فيراري",
+        "مرسيدس",
+        "كوزوورث"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 129,
+      "questionText_en": "Which circuit is famous for the 'Eau Rouge' corner?",
+      "questionText_ar": "أي حلبة تشتهر بمنعطف 'إيفروس'؟",
+      "options_en": [
+        "Spa",
+        "Monza",
+        "Imola",
+        "Silverstone"
+      ],
+      "options_ar": [
+        "سبا",
+        "مونزا",
+        "إيمولا",
+        "سيلفرستون"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 130,
+      "questionText_en": "Who holds the record for the fastest pit stop?",
+      "questionText_ar": "من هو صاحب الرقم القياسي لأسرع توقف صيانة؟",
+      "options_en": [
+        "McLaren",
+        "Red Bull",
+        "Ferrari",
+        "Mercedes"
+      ],
+      "options_ar": [
+        "ماكلارين",
+        "ريد بول",
+        "فيراري",
+        "مرسيدس"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 131,
+      "questionText_en": "What year was the 'Halo' introduced?",
+      "questionText_ar": "ما هو العام الذي دخلت فيه 'Halo'؟",
+      "options_en": [
+        "2016",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "options_ar": [
+        "2016",
+        "2018",
+        "2020",
+        "2022"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 132,
+      "questionText_en": "Which driver won only one race in his career?",
+      "questionText_ar": "من هو السائق الذي فاز بسباق واحد فقط في مسيرته؟",
+      "options_en": [
+        "Pierre Gasly",
+        "Esteban Ocon",
+        "George Russell",
+        "All of the above"
+      ],
+      "options_ar": [
+        "بيار غاسلي",
+        "استيبان أوكون",
+        "جورج راسل",
+        "جميع ما سبق"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 133,
+      "questionText_en": "Which circuit is the deadliest in history?",
+      "questionText_ar": "ما هي الحلبة الأكثر دموية في التاريخ؟",
+      "options_en": [
+        "Nurburgring",
+        "Spa",
+        "Imola",
+        "Monza"
+      ],
+      "options_ar": [
+        "نوربورغرينغ",
+        "سبا",
+        "إيمولا",
+        "مونزا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 134,
+      "questionText_en": "Which engine won the 2009 title?",
+      "questionText_ar": "أي محرك فاز بلقب 2009؟",
+      "options_en": [
+        "Mercedes",
+        "Renault",
+        "Ferrari",
+        "Toyota"
+      ],
+      "options_ar": [
+        "مرسيدس",
+        "رينو",
+        "فيراري",
+        "تويوتا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 135,
+      "questionText_en": "Who is nicknamed 'The Rocket Man'?",
+      "questionText_ar": "من هو السائق الذي لقب بـ 'الرجل الصاروخ'؟",
+      "options_en": [
+        "Michael Schumacher",
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Ayrton Senna"
+      ],
+      "options_ar": [
+        "مايكل شوماخر",
+        "لويس هاميلتون",
+        "سيباستيان فيتيل",
+        "أيرتون سينا"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 136,
+      "questionText_en": "What does the waved flag mean?",
+      "questionText_ar": "ماذا تعني إشارة العلم المتعرج؟",
+      "options_en": [
+        "Warning",
+        "Danger",
+        "Finish",
+        "Speed"
+      ],
+      "options_ar": [
+        "تحذير",
+        "خطر",
+        "نهاية",
+        "سرعة"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 137,
+      "questionText_en": "How many wins did Alonso achieve?",
+      "questionText_ar": "كم عدد الانتصارات التي حققها ألونسو؟",
+      "options_en": [
+        "30",
+        "32",
+        "35",
+        "40"
+      ],
+      "options_ar": [
+        "30",
+        "32",
+        "35",
+        "40"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 138,
+      "questionText_en": "Which team has the 'Silver Arrow' car?",
+      "questionText_ar": "ما هو الفريق الذي يمتلك سيارة 'الرصاصة الفضية'؟",
+      "options_en": [
+        "Mercedes",
+        "Audi",
+        "BMW",
+        "Ferrari"
+      ],
+      "options_ar": [
+        "مرسيدس",
+        "أودي",
+        "بي إم دبليو",
+        "فيراري"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 139,
+      "questionText_en": "Who won the 1999 championship?",
+      "questionText_ar": "من فاز ببطولة 1999؟",
+      "options_en": [
+        "Mika Hakkinen",
+        "Michael Schumacher",
+        "Eddie Irvine",
+        "David Coulthard"
+      ],
+      "options_ar": [
+        "ميكا هاكينن",
+        "مايكل شوماخر",
+        "إيدي إيرفين",
+        "ديفيد كولتارد"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 140,
+      "questionText_en": "What is the name of the circuit in France?",
+      "questionText_ar": "ما اسم الحلبة في فرنسا؟",
+      "options_en": [
+        "Paul Ricard",
+        "Magny-Cours",
+        "Le Mans",
+        "Paris"
+      ],
+      "options_ar": [
+        "بول ريكارد",
+        "ماغني-كور",
+        "لو مان",
+        "باريس"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 141,
+      "questionText_en": "Who is the fastest one-lap driver in history?",
+      "questionText_ar": "من هو أسرع سائق في لفة واحدة في التاريخ؟",
+      "options_en": [
+        "Ayrton Senna",
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Max Verstappen"
+      ],
+      "options_ar": [
+        "أيرتون سينا",
+        "لويس هاميلتون",
+        "مايكل شوماخر",
+        "ماكس فيرستابن"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 142,
+      "questionText_en": "Which engine won the 2014 title?",
+      "questionText_ar": "أي محرك فاز بلقب 2014؟",
+      "options_en": [
+        "Mercedes",
+        "Renault",
+        "Ferrari",
+        "Honda"
+      ],
+      "options_ar": [
+        "مرسيدس",
+        "رينو",
+        "فيراري",
+        "هوندا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 143,
+      "questionText_en": "Who is the driver who won 100 races?",
+      "questionText_ar": "من هو السائق الذي فاز بـ 100 سباق؟",
+      "options_en": [
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Sebastian Vettel",
+        "Max Verstappen"
+      ],
+      "options_ar": [
+        "لويس هاميلتون",
+        "مايكل شوماخر",
+        "سيباستيان فيتيل",
+        "ماكس فيرستابن"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 144,
+      "questionText_en": "What does 'Drift' mean?",
+      "questionText_ar": "ماذا يعني الـ 'Drift'؟",
+      "options_en": [
+        "Slide",
+        "Speed",
+        "Grip",
+        "Spin"
+      ],
+      "options_ar": [
+        "انزلاق",
+        "سرعة",
+        "تماسك",
+        "دوران"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 145,
+      "questionText_en": "Who is the 1980 World Champion?",
+      "questionText_ar": "من هو بطل العالم 1980؟",
+      "options_en": [
+        "Alan Jones",
+        "Nelson Piquet",
+        "Niki Lauda",
+        "Mario Andretti"
+      ],
+      "options_ar": [
+        "آلان جونز",
+        "نيلسون بيكيه",
+        "نيكي لاودا",
+        "ماريو أندريتي"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 146,
+      "questionText_en": "Which team won the 2005 title?",
+      "questionText_ar": "ما هو الفريق الذي فاز بلقب 2005؟",
+      "options_en": [
+        "Renault",
+        "McLaren",
+        "Ferrari",
+        "Red Bull"
+      ],
+      "options_ar": [
+        "رينو",
+        "مكلارين",
+        "فيراري",
+        "ريد بول"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 147,
+      "questionText_en": "Who is nicknamed 'The Professor'?",
+      "questionText_ar": "من هو السائق الذي لقب بـ 'البروفيسور'؟",
+      "options_en": [
+        "Alain Prost",
+        "Niki Lauda",
+        "Jim Clark",
+        "Jackie Stewart"
+      ],
+      "options_ar": [
+        "ألان بروست",
+        "نيكي لاودا",
+        "جيم كلارك",
+        "جاكي ستيوارت"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 148,
+      "questionText_en": "Where is the Austrian GP?",
+      "questionText_ar": "أين سباق النمسا؟",
+      "options_en": [
+        "Red Bull Ring",
+        "Spa",
+        "Monza",
+        "Imola"
+      ],
+      "options_ar": [
+        "ريد بول رينغ",
+        "سبا",
+        "مونزا",
+        "إيمولا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 149,
+      "questionText_en": "How many titles did Schumacher win?",
+      "questionText_ar": "كم عدد ألقاب شوماخر؟",
+      "options_en": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "options_ar": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 150,
+      "questionText_en": "Who is the first driver to win a night race?",
+      "questionText_ar": "من هو أول سائق يفوز بسباق في ليلة؟",
+      "options_en": [
+        "Fernando Alonso",
+        "Lewis Hamilton",
+        "Michael Schumacher",
+        "Sebastian Vettel"
+      ],
+      "options_ar": [
+        "فرناندو ألونسو",
+        "لويس هاميلتون",
+        "مايكل شوماخر",
+        "سيباستيان فيتيل"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

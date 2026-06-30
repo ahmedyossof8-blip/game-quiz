@@ -1,0 +1,960 @@
+{
+  "anime": "Attack on Titan",
+  "key": "attack_on_titan",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "من هو صاحب العملاق المطرقة قبل أن يأخذه إيرين؟",
+      "questionText_en": "Who was the holder of the War Hammer Titan before Eren took it?",
+      "options_ar": [
+        "لارة تايبر",
+        "ويلي تايبر",
+        "بوركو",
+        "بييك"
+      ],
+      "options_en": [
+        "Lara Tybur",
+        "Willy Tybur",
+        "Porco",
+        "Pieck"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "ما هو اسم الحبوب التي تناولها إيرين ليحصل على قدرة التصلب？",
+      "questionText_en": "What was the label on the bottle Eren drank to get the hardening ability?",
+      "options_ar": [
+        "الدرع",
+        "القوة",
+        "المطرقة",
+        "الملك"
+      ],
+      "options_en": [
+        "Armor",
+        "Power",
+        "Hammer",
+        "King"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "كم عدد السنوات التي يعيشها الشخص بعد وراثة أحد العمالقة التسعة؟",
+      "questionText_en": "How many years does a person live after inheriting one of the Nine Titans?",
+      "options_ar": [
+        "13 سنة",
+        "10 سنوات",
+        "15 سنة",
+        "20 سنة"
+      ],
+      "options_en": [
+        "13 years",
+        "10 years",
+        "15 years",
+        "20 years"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "من هو القائد الذي خلف إروين سميث في قيادة فيلق الاستطلاع؟",
+      "questionText_en": "Who succeeded Erwin Smith as the Commander of the Scout Regiment?",
+      "options_ar": [
+        "هانجي زوي",
+        "ليفاي أكرمان",
+        "أرمين أرليرت",
+        "جان"
+      ],
+      "options_en": [
+        "Hange Zoë",
+        "Levi Ackerman",
+        "Armin Arlert",
+        "Jean"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "ما هو الاسم الحقيقي للعملاق الوحش؟",
+      "questionText_en": "What is the real name of the Beast Titan?",
+      "options_ar": [
+        "زيك ييغر",
+        "جريشا ييغر",
+        "توم كزافير",
+        "مارسيل"
+      ],
+      "options_en": [
+        "Zeke Jaeger",
+        "Grisha Jaeger",
+        "Tom Ksaver",
+        "Marcel"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "ما اسم والدة إيرين ياغر التي قُتلت في الحلقة الأولى؟",
+      "questionText_en": "What is the name of Eren Jaeger's mother who was killed in the first episode?",
+      "options_ar": [
+        "كارلا",
+        "دينا",
+        "فاي",
+        "كوتشيل"
+      ],
+      "options_en": [
+        "Carla",
+        "Dina",
+        "Faye",
+        "Kuchel"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "من الشخص الذي التهم بيرتولدت ليحصل على قوة العملاق الضخم؟",
+      "questionText_en": "Who ate Bertholdt to inherit the Colossal Titan power?",
+      "options_ar": [
+        "أرمين",
+        "إيرين",
+        "إروين",
+        "فالكو"
+      ],
+      "options_en": [
+        "Armin",
+        "Eren",
+        "Erwin",
+        "Falco"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "ما اسم عم ليفاي أكرمان الذي قام بتربيته وتعليمه القتال؟",
+      "questionText_en": "What is the name of Levi Ackerman's uncle who raised and trained him?",
+      "options_ar": [
+        "كيني",
+        "رود",
+        "أوري",
+        "دوت"
+      ],
+      "options_en": [
+        "Kenny",
+        "Rod",
+        "Uri",
+        "Dot"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما هو الجدار الساقط أولاً في بداية الأنمي؟",
+      "questionText_en": "Which wall was breached first at the beginning of the anime?",
+      "options_ar": [
+        "جدار ماريا",
+        "جدار روز",
+        "جدار سينا",
+        "جدار تايبر"
+      ],
+      "options_en": [
+        "Wall Maria",
+        "Wall Rose",
+        "Wall Sina",
+        "Wall Tybur"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "ما اسم المقاطعة التي نشأ فيها إيرين وميكاسا وأرمين؟",
+      "questionText_en": "What is the name of the district where Eren, Mikasa, and Armin grew up?",
+      "options_ar": [
+        "شيغانشينا",
+        "تروست",
+        "ستوهيس",
+        "أورفود"
+      ],
+      "options_en": [
+        "Shiganshina",
+        "Trost",
+        "Stohess",
+        "Orvud"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "من هو العملاق الذي التهم مارسيل غاليارد في صغره؟",
+      "questionText_en": "Which Titan ate Marcel Galliard when they were young?",
+      "options_ar": [
+        "يمير",
+        "أرمين",
+        "فالكو",
+        "إيرين"
+      ],
+      "options_en": [
+        "Ymir",
+        "Armin",
+        "Falco",
+        "Eren"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "ما اسم والد زيك وإيرين؟",
+      "questionText_en": "What is the name of Zeke and Eren's father?",
+      "options_ar": [
+        "جريشا",
+        "أوري",
+        "رود",
+        "كينغ"
+      ],
+      "options_en": [
+        "Grisha",
+        "Uri",
+        "Rod",
+        "King"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "ما اسم والدة زيك ياغر صاحبة الدم الملكي؟",
+      "questionText_en": "What is the name of Zeke Jaeger's mother who had royal blood?",
+      "options_ar": [
+        "دينا فريتز",
+        "كارلا",
+        "يمير فريتز",
+        "فريدا"
+      ],
+      "options_en": [
+        "Dina Fritz",
+        "Carla",
+        "Ymir Fritz",
+        "Frieda"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "من هي الفتاة التي كانت تحمل هوية 'أني ليونهارت'؟",
+      "questionText_en": "Which Titan identity was held by Annie Leonhart?",
+      "options_ar": [
+        "العملاقة الأنثى",
+        "العملاق الفك",
+        "العملاق المطرقة",
+        "العملاق المدرع"
+      ],
+      "options_en": [
+        "Female Titan",
+        "Jaw Titan",
+        "War Hammer Titan",
+        "Armored Titan"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما هو اسم الجزيرة التي تقع فيها الجدران الثلاثة؟",
+      "questionText_en": "What is the name of the island where the three walls are located?",
+      "options_ar": [
+        "باراديس",
+        "مارلي",
+        "هيزورو",
+        "أوتشيا"
+      ],
+      "options_en": [
+        "Paradis",
+        "Marley",
+        "Hizuru",
+        "Othya"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "ما هي الدولة المعادية لـ باراديس والتي ينتمي لها راينر وبيرتولدت؟",
+      "questionText_en": "What is the enemy nation of Paradis to which Reiner and Bertholdt belong?",
+      "options_ar": [
+        "مارلي",
+        "هيزورو",
+        "الشرق الأوسط",
+        "إليديا"
+      ],
+      "options_en": [
+        "Marley",
+        "Hizuru",
+        "Mid-East",
+        "Eldia"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "من هو قائد فيلق الحامية الذي يشتهر بحبه لشرب الخمر؟",
+      "questionText_en": "Who is the Commander of the Garrison Regiment famous for his love of drinking?",
+      "options_ar": [
+        "دوت بيكسيس",
+        "نايل دوك",
+        "كيت شاديس",
+        "إروين"
+      ],
+      "options_en": [
+        "Dot Pixis",
+        "Nile Dok",
+        "Keith Shadis",
+        "Erwin"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "من الشخصية التي قتلت ساشا بلوز في الموسم الرابع؟",
+      "questionText_en": "Which character killed Sasha Blouse in Season 4?",
+      "options_ar": [
+        "غابي براون",
+        "فالكو",
+        "بييك",
+        "يلينّا"
+      ],
+      "options_en": [
+        "Gabi Braun",
+        "Falco",
+        "Pieck",
+        "Yelena"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "ما هو الطعام الذي سرقته ساشا في أول يوم تدريب لها؟",
+      "questionText_en": "What food did Sasha steal on her first day of training?",
+      "options_ar": [
+        "بطاطا",
+        "لحم",
+        "خبز",
+        "تفاح"
+      ],
+      "options_en": [
+        "Potato",
+        "Meat",
+        "Bread",
+        "Apple"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "من هي العضوة الوحيدة من فريق ليفاي القديم التي ماتت سحقاً بواسطة العملاقة الأنثى؟",
+      "questionText_en": "Who was the female member of Levi's original squad crushed by the Female Titan?",
+      "options_ar": [
+        "بترا رال",
+        "نيفا",
+        "هانجي",
+        "هيتش"
+      ],
+      "options_en": [
+        "Petra Ral",
+        "Nifa",
+        "Hange",
+        "Hitch"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "ماذا وجد إيرين ورفاقه داخل قبو منزل جريشا ياغر؟",
+      "questionText_en": "What did Eren and his friends find inside the basement of Grisha's house?",
+      "options_ar": [
+        "كتب وصور تثبت وجود بشر بالخارج",
+        "مصل العمالقة",
+        "مفتاح سري ثانٍ",
+        "سلاح مدمر"
+      ],
+      "options_en": [
+        "Books and photos proving humanity outside",
+        "Titan serum",
+        "Another secret key",
+        "A destructive weapon"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "ما اسم الفصيل العسكري التابع لإيرين والذي انقلب على حكومة باراديس؟",
+      "questionText_en": "What is the name of Eren's military faction that overthrew Paradis' government?",
+      "options_ar": [
+        "الياغريون",
+        "فيلق الاستطلاع",
+        "الشرطة العسكرية",
+        "الحماة"
+      ],
+      "options_en": [
+        "Jaegerists",
+        "Scout Regiment",
+        "Military Police",
+        "The Garrison"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما هو الاسم الحقيقي لـ كريستا لينز؟",
+      "questionText_en": "What is the real name of Christa Lenz?",
+      "options_ar": [
+        "هيستوريا رايس",
+        "فريدا رايس",
+        "يمير",
+        "أني"
+      ],
+      "options_en": [
+        "Historia Reiss",
+        "Frieda Reiss",
+        "Ymir",
+        "Annie"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "ما اسم السلاح المتفجر الذي تم اختراعه في باراديس للقضاء على العملاق المدرع؟",
+      "questionText_en": "What explosive weapon was invented in Paradis to defeat the Armored Titan?",
+      "options_ar": [
+        "رماح الرعد",
+        "مدافع تروست",
+        "شفرات التصلب",
+        "قنابل الدخان"
+      ],
+      "options_en": [
+        "Thunder Spears",
+        "Trost Cannons",
+        "Hardened Blades",
+        "Smoke Bombs"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "من هو الشخص المعروف بلقب 'البومة' والذي أعطى جريشا قوة العملاق المهاجم؟",
+      "questionText_en": "Who is the person known as 'The Owl' who gave Grisha the Attack Titan?",
+      "options_ar": [
+        "إيرين كروغر",
+        "أوري فريتز",
+        "توم كزافير",
+        "كينغ رايس"
+      ],
+      "options_en": [
+        "Eren Kruger",
+        "Uri Fritz",
+        "Tom Ksaver",
+        "King Reiss"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "أي عملاق يمتلك القدرة الفريدة على رؤية ذكريات المستقبل لأصحابه القادمين؟",
+      "questionText_en": "Which Titan possesses the unique ability to see the future memories of its successors?",
+      "options_ar": [
+        "العملاق المهاجم",
+        "العملاق المؤسس",
+        "العملاق الوحش",
+        "العملاق الضخم"
+      ],
+      "options_en": [
+        "Attack Titan",
+        "Founding Titan",
+        "Beast Titan",
+        "Colossal Titan"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "من هو الراوي الصوتي لأحداث أنمي هجوم العمالقة؟",
+      "questionText_en": "Who is the voice narrator of the Attack on Titan anime events?",
+      "options_ar": [
+        "أرمين أرليرت",
+        "إيرين ياغر",
+        "ميكاسا أكرمان",
+        "إروين سميث"
+      ],
+      "options_en": [
+        "Armin Arlert",
+        "Eren Jaeger",
+        "Mikasa Ackerman",
+        "Erwin Smith"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "ما هو المكان الروحي الذي تصنع فيه يمير أجساد العمالقة من الرمال؟",
+      "questionText_en": "What is the spiritual place where Ymir molds Titan bodies from sand?",
+      "options_ar": [
+        "المسارات",
+        "القبو",
+        "الcoordinate",
+        "العالم السفلي"
+      ],
+      "options_en": [
+        "The Paths",
+        "The Basement",
+        "The Coordinate",
+        "The Underworld"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "ما اللقب الذي أطلق على كني أكرمان بسبب قتله لرجال الشرطة العسكرية؟",
+      "questionText_en": "What nickname was given to Kenny Ackerman for killing Military Police officers?",
+      "options_ar": [
+        "كني السفاح",
+        "كني الظل",
+        "كني المتمرد",
+        "كني العجوز"
+      ],
+      "options_en": [
+        "Kenny the Ripper",
+        "Kenny the Shadow",
+        "Kenny the Rebel",
+        "Kenny the Old"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "ما اسم العائلة الملكية الحقيقية التي كانت تحكم خلف الستار في باراديس؟",
+      "questionText_en": "What is the name of the real royal family ruling from behind the scenes in Paradis?",
+      "options_ar": [
+        "عائلة رايس",
+        "عائلة فريتز",
+        "عائلة تايبر",
+        "عائلة أكرمان"
+      ],
+      "options_en": [
+        "Reiss Family",
+        "Fritz Family",
+        "Tybur Family",
+        "Ackerman Family"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "من كان مدرب الدفعة 104 في معسكر التدريب؟",
+      "questionText_en": "Who was the instructor for the 104th Cadet Corps training camp?",
+      "options_ar": [
+        "كيت شاديس",
+        "هانجي",
+        "إروين",
+        "بيكسيس"
+      ],
+      "options_en": [
+        "Keith Shadis",
+        "Hange",
+        "Erwin",
+        "Pixis"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "كم عدد الجدران التي تحمي البشر في جزيرة باراديس؟",
+      "questionText_en": "How many walls protect humans on Paradis Island?",
+      "options_ar": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "options_en": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "ما اسم الجدار الداخلي والأكثر أماناً حيث تعيش الطبقة النبيلة؟",
+      "questionText_en": "What is the name of the innermost and safest wall where the nobility lives?",
+      "options_ar": [
+        "جدار سينا",
+        "جدار روز",
+        "جدار ماريا",
+        "جدار فريتز"
+      ],
+      "options_en": [
+        "Wall Sina",
+        "Wall Rose",
+        "Wall Maria",
+        "Wall Fritz"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما الكائن الكامن والسر الخطير داخل الجدران؟",
+      "questionText_en": "What hidden entity and dangerous secret lies inside the walls?",
+      "options_ar": [
+        "عمالقة ضخمون",
+        "أسلحة نووية",
+        "مصل العمالقة",
+        "كنوز قديمة"
+      ],
+      "options_en": [
+        "Colossal Titans",
+        "Nuclear Weapons",
+        "Titan Serum",
+        "Ancient Treasures"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "من الشخصية التي قامت بقطع رأس إيرين في نهاية دك الأرض؟",
+      "questionText_en": "Which character decapitated Eren at the end of the Rumbling?",
+      "options_ar": [
+        "ميكاسا",
+        "أرمين",
+        "ليفاي",
+        "جان"
+      ],
+      "options_en": [
+        "Mikasa",
+        "Armin",
+        "Levi",
+        "Jean"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "ما هو الرمز الحيواني الذي يظهر دائماً في النهاية ليعبر عن حرية إيرين؟",
+      "questionText_en": "What animal symbol always appears at the end to represent Eren's freedom?",
+      "options_ar": [
+        "طائر",
+        "ذئب",
+        "فراشة",
+        "صقر"
+      ],
+      "options_en": [
+        "A Bird",
+        "A Wolf",
+        "A Butterfly",
+        "A Falcon"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "من هو مخترع معدات المناورة ثلاثية الأبعاد (3D Maneuver Gear)؟",
+      "questionText_en": "Who is the inventor of the 3D Maneuver Gear?",
+      "options_ar": [
+        "أنجيل أنتونوبولوس",
+        "هانجي",
+        "إيلينا",
+        "أرتورو"
+      ],
+      "options_en": [
+        "Angel Aaltonen",
+        "Hange",
+        "Yelena",
+        "Arturo"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "ما هي الخطية التي ارتكبها جريشا ياغر ضد عائلة رايس؟",
+      "questionText_en": "What sin did Grisha Jaeger commit against the Reiss family?",
+      "options_ar": [
+        "سرقة العملاق المؤسس وقتل العائلة",
+        "إفشاء أسرارهم لمارلي",
+        "تسميم الملك",
+        "تدمير الكنيسة"
+      ],
+      "options_en": [
+        "Stealing the Founding Titan and killing them",
+        "Leaking secrets to Marley",
+        "Poisoning the King",
+        "Destroying the church"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "ما اسم العملاق المدرع الحالي؟",
+      "questionText_en": "What is the name of the current Armored Titan?",
+      "options_ar": [
+        "راينر براون",
+        "بوركو",
+        "مارسيل",
+        "غابي"
+      ],
+      "options_en": [
+        "Reiner Braun",
+        "Porco",
+        "Marcel",
+        "Gabi"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "ما هي قدرة بييك فينغر الخاصة (اسم عملاقها)؟",
+      "questionText_en": "What is Pieck Finger's special Titan name?",
+      "options_ar": [
+        "العملاق العربة",
+        "العملاق الفك",
+        "العملاق المهاجم",
+        "العملاق الوحش"
+      ],
+      "options_en": [
+        "Cart Titan",
+        "Jaw Titan",
+        "Attack Titan",
+        "Beast Titan"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "أي صديق مقرب لإيرين مات في هجوم تروست وجعل جان يقرر الانضمام لفيلق الاستطلاع؟",
+      "questionText_en": "Which close friend of Eren died in Trost, driving Jean to join the Scouts?",
+      "options_ar": [
+        "ماركو بوت",
+        "كوني",
+        "ساشا",
+        "توماس"
+      ],
+      "options_en": [
+        "Marco Bott",
+        "Connie",
+        "Sasha",
+        "Thomas"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "ما اسم السائل الذي يحول الإليديين إلى عمالقة عاديين؟",
+      "questionText_en": "What is the liquid that transforms Eldians into pure Titans?",
+      "options_ar": [
+        "سائل النخاع الشوكي للعمالقة",
+        "دم الملك فريتز",
+        "ترياق التصلب",
+        "غاز زيك الملعون"
+      ],
+      "options_en": [
+        "Titan Spinal Fluid",
+        "King Fritz Blood",
+        "Hardening Antidote",
+        "Zeke's Cursed Gas"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "من كان يمتلك قوة العملاق الفك قبل فالكو وبوركو؟",
+      "questionText_en": "Who held the Jaw Titan power before Falco and Porco?",
+      "options_ar": [
+        "يمير الصديقة",
+        "مارسيل",
+        "أني",
+        "ماركو"
+      ],
+      "options_en": [
+        "Ymir (Friend)",
+        "Marcel",
+        "Annie",
+        "Marco"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "من هو الملك الأول للجدران الذي غسل أدمغة البشر لنسيان الماضي؟",
+      "questionText_en": "Who was the first King of the Walls who wiped humanity's memories?",
+      "options_ar": [
+        "كارل فريتز",
+        "أوري فريتز",
+        "رود رايس",
+        "فولدمورت فريتز"
+      ],
+      "options_en": [
+        "Karl Fritz",
+        "Uri Fritz",
+        "Rod Reiss",
+        "Voldemort Fritz"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما اسم الغاز والمادة المستخدمة لتشغيل معدات المناورة؟",
+      "questionText_en": "What is the resource used to power the 3D Maneuver Gear gas?",
+      "options_ar": [
+        "خام الخيزران الجليدي",
+        "النفط الأسود",
+        "مادة التصلب",
+        "البخار المصفى"
+      ],
+      "options_en": [
+        "Iceburst Stone",
+        "Black Oil",
+        "Hardening Matter",
+        "Filtered Steam"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "ما هو الهدف الأساسي من الهجوم الانتحاري الذي قاده إروين ضد العملاق الوحش؟",
+      "questionText_en": "What was the main action of Erwin's final charge against the Beast Titan?",
+      "options_ar": [
+        "هجوم انتحاري تشتيتي",
+        "تسلل هادئ",
+        "هجوم بالسيوف فقط",
+        "تراجع تكتيكي"
+      ],
+      "options_en": [
+        "A suicidal distraction charge",
+        "Quiet infiltration",
+        "Blades-only assault",
+        "Tactical retreat"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "من كتب الرسالة التي سلمها فالكو لإيرين عندما كان متنكراً في مارلي؟",
+      "questionText_en": "Who wrote the letter Falco delivered for Eren when he disguised in Marley?",
+      "options_ar": [
+        "إيرين نفسه إلى حلفائه",
+        "فيلق الاستطلاع",
+        "زيك ياغر",
+        "راينر"
+      ],
+      "options_en": [
+        "Eren himself to his allies",
+        "The Scout Regiment",
+        "Zeke Jaeger",
+        "Reiner"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "ما هو اللقب العسكري لإروين سميث؟",
+      "questionText_en": "What was Erwin Smith's military rank?",
+      "options_ar": [
+        "القائد العام للفيلق",
+        "العريف",
+        "اللواء",
+        "رئيس الشرطة"
+      ],
+      "options_en": [
+        "Commander",
+        "Captain",
+        "Major General",
+        "Police Chief"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "كم كان عمر إيرين عندما سقط جدار ماريا في البداية؟",
+      "questionText_en": "How old was Eren when Wall Maria fell initially?",
+      "options_ar": [
+        "10 سنوات",
+        "12 سنة",
+        "8 سنوات",
+        "15 سنة"
+      ],
+      "options_en": [
+        "10 years old",
+        "12 years old",
+        "8 years old",
+        "15 years old"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "ما اسم العقد النفسي الذي يمنع أصحاب الدم الملكي من إعلان الحرب لو ورثوا العملاق المؤسس؟",
+      "questionText_en": "What is the psychological vow preventing royal blood from waging war with the Founder?",
+      "options_ar": [
+        "عقد السلام المطلق لكارل فريتز",
+        "لعنة يمير",
+        "أمر الملك رايس",
+        "عهد دوت بيكسيس"
+      ],
+      "options_en": [
+        "Karl Fritz's Vow of Renouncing War",
+        "Ymir's Curse",
+        "King Reiss Command",
+        "Dot Pixis Vow"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

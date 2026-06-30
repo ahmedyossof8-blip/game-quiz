@@ -1,0 +1,702 @@
+[
+    {
+        "id": 1,
+        "ar": "ما هو الفريق الذي فاز بأول كأس عالم؟",
+        "en": "Which team won the first World Cup?",
+        "ans_ar": "الأوروغواي",
+        "ans_en": "Uruguay"
+    },
+    {
+        "id": 2,
+        "ar": "كم عدد اللاعبين في فريق كرة القدم على أرض الملعب؟",
+        "en": "How many players are on a football team on the pitch?",
+        "ans_ar": "11 لاعباً",
+        "ans_en": "11 players"
+    },
+    {
+        "id": 3,
+        "ar": "من هو اللاعب الملقب بـ 'البرغوث'؟",
+        "en": "Which player is nicknamed 'La Pulga'?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 4,
+        "ar": "ماذا يسمى المكان الذي تلعب فيه كرة القدم؟",
+        "en": "What is the place where football is played called?",
+        "ans_ar": "ملعب",
+        "ans_en": "Stadium/Pitch"
+    },
+    {
+        "id": 5,
+        "ar": "كم مدة المباراة الرسمية في كرة القدم؟",
+        "en": "How long is a standard football match?",
+        "ans_ar": "90 دقيقة",
+        "ans_en": "90 minutes"
+    },
+    {
+        "id": 6,
+        "ar": "ما هو لون البطاقة التي تعني الطرد؟",
+        "en": "What color card means a red card?",
+        "ans_ar": "الأحمر",
+        "ans_en": "Red"
+    },
+    {
+        "id": 7,
+        "ar": "ماذا يفعل حارس المرمى؟",
+        "en": "What does a goalkeeper do?",
+        "ans_ar": "يمنع الكرة من دخول المرمى",
+        "ans_en": "Prevents the ball from entering the goal"
+    },
+    {
+        "id": 8,
+        "ar": "في أي بلد أقيمت كأس العالم 2022؟",
+        "en": "In which country was the 2022 World Cup held?",
+        "ans_ar": "قطر",
+        "ans_en": "Qatar"
+    },
+    {
+        "id": 9,
+        "ar": "كم عدد أهداف الفريق الفائز في تعادل 0-0؟",
+        "en": "How many goals does the winning team have in a 0-0 draw?",
+        "ans_ar": "صفر",
+        "ans_en": "Zero"
+    },
+    {
+        "id": 10,
+        "ar": "ما اسم البطولة الأهم للأندية في أوروبا؟",
+        "en": "What is the name of the most important club tournament in Europe?",
+        "ans_ar": "دوري أبطال أوروبا",
+        "ans_en": "UEFA Champions League"
+    },
+    {
+        "id": 11,
+        "ar": "من هو اللاعب الذي يرتدي القفازات؟",
+        "en": "Which player wears gloves?",
+        "ans_ar": "حارس المرمى",
+        "ans_en": "Goalkeeper"
+    },
+    {
+        "id": 12,
+        "ar": "ماذا يعني 'هاتريك'؟",
+        "en": "What does a 'hat-trick' mean?",
+        "ans_ar": "تسجيل 3 أهداف في مباراة واحدة",
+        "ans_en": "Scoring 3 goals in one match"
+    },
+    {
+        "id": 13,
+        "ar": "من هو كريستيانو رونالدو؟",
+        "en": "Who is Cristiano Ronaldo?",
+        "ans_ar": "لاعب كرة قدم برتغالي",
+        "ans_en": "Portuguese football player"
+    },
+    {
+        "id": 14,
+        "ar": "ما هو الفريق الذي يرتدي القميص الأبيض والأسود؟",
+        "en": "Which team wears black and white stripes?",
+        "ans_ar": "يوفنتوس",
+        "ans_en": "Juventus"
+    },
+    {
+        "id": 15,
+        "ar": "ماذا يحدث عند ركل الكرة خارج الملعب من الجانب؟",
+        "en": "What happens when the ball is kicked out of the side of the field?",
+        "ans_ar": "رمية تماس",
+        "ans_en": "Throw-in"
+    },
+    {
+        "id": 16,
+        "ar": "هل يُسمح للاعبين بلمس الكرة باليد؟",
+        "en": "Are players allowed to touch the ball with their hands?",
+        "ans_ar": "لا، إلا حارس المرمى",
+        "ans_en": "No, except the goalkeeper"
+    },
+    {
+        "id": 17,
+        "ar": "كم عدد الفرق التي تشارك في المباراة؟",
+        "en": "How many teams participate in a match?",
+        "ans_ar": "فريقان",
+        "ans_en": "Two teams"
+    },
+    {
+        "id": 18,
+        "ar": "ما اسم الكرة التي نلعب بها؟",
+        "en": "What is the ball we play with called?",
+        "ans_ar": "كرة القدم",
+        "ans_en": "Football"
+    },
+    {
+        "id": 19,
+        "ar": "من هو المدرب؟",
+        "en": "Who is the coach?",
+        "ans_ar": "الشخص الذي يدير الفريق",
+        "ans_en": "The person managing the team"
+    },
+    {
+        "id": 20,
+        "ar": "ما معنى الفوز؟",
+        "en": "What does winning mean?",
+        "ans_ar": "تسجيل أهداف أكثر من الخصم",
+        "ans_en": "Scoring more goals than the opponent"
+    },
+    {
+        "id": 21,
+        "ar": "ما هي أكبر بطولة دولية في العالم؟",
+        "en": "What is the biggest international tournament in the world?",
+        "ans_ar": "كأس العالم",
+        "ans_en": "World Cup"
+    },
+    {
+        "id": 22,
+        "ar": "ماذا يلبس اللاعبون في أقدامهم؟",
+        "en": "What do players wear on their feet?",
+        "ans_ar": "حذاء كرة قدم",
+        "ans_en": "Football boots"
+    },
+    {
+        "id": 23,
+        "ar": "ما معنى كلمة 'تسلل'؟",
+        "en": "What does 'offside' mean?",
+        "ans_ar": "وجود لاعب خلف آخر مدافع",
+        "ans_en": "A player being behind the last defender"
+    },
+    {
+        "id": 24,
+        "ar": "كم عدد الحكام في المباراة عادة؟",
+        "en": "How many referees are there usually in a match?",
+        "ans_ar": "حكم ساحة ومساعدان",
+        "ans_en": "Main referee and two assistants"
+    },
+    {
+        "id": 25,
+        "ar": "ماذا يحصل الفائز في البطولة؟",
+        "en": "What does the winner of a tournament get?",
+        "ans_ar": "كأس/ميدالية",
+        "ans_en": "Trophy/Medal"
+    },
+    {
+        "id": 26,
+        "ar": "ما اسم ضربة الجزاء؟",
+        "en": "What is the name of a penalty kick?",
+        "ans_ar": "ركلة جزاء",
+        "ans_en": "Penalty kick"
+    },
+    {
+        "id": 27,
+        "ar": "هل كرة القدم رياضة جماعية؟",
+        "en": "Is football a team sport?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 28,
+        "ar": "أين يضع اللاعب الكرة عند تنفيذ ضربة المرمى؟",
+        "en": "Where does the player put the ball for a goal kick?",
+        "ans_ar": "داخل منطقة الـ 6 ياردة",
+        "ans_en": "Inside the 6-yard box"
+    },
+    {
+        "id": 29,
+        "ar": "ما لون البطاقة التي تعني التحذير؟",
+        "en": "What color card means a warning?",
+        "ans_ar": "الأصفر",
+        "ans_en": "Yellow"
+    },
+    {
+        "id": 30,
+        "ar": "من هو اللاعب الملقب بالملك؟",
+        "en": "Which player is nicknamed 'The King'?",
+        "ans_ar": "بيليه",
+        "ans_en": "Pelé"
+    },
+    {
+        "id": 31,
+        "ar": "ما معنى 'هدف'؟",
+        "en": "What is a 'goal'?",
+        "ans_ar": "دخول الكرة المرمى",
+        "ans_en": "Ball entering the goal"
+    },
+    {
+        "id": 32,
+        "ar": "من يحدد قواعد اللعبة؟",
+        "en": "Who makes the rules of the game?",
+        "ans_ar": "الفيفا",
+        "ans_en": "FIFA"
+    },
+    {
+        "id": 33,
+        "ar": "ما هو المنتخب الأكثر فوزاً بكأس العالم؟",
+        "en": "Which national team has won the most World Cups?",
+        "ans_ar": "البرازيل",
+        "ans_en": "Brazil"
+    },
+    {
+        "id": 34,
+        "ar": "ماذا يسمى المشجعون؟",
+        "en": "What are the fans called?",
+        "ans_ar": "جمهور/مشجعون",
+        "ans_en": "Fans/Supporters"
+    },
+    {
+        "id": 35,
+        "ar": "هل يمكن للتعادل أن ينهي المباراة؟",
+        "en": "Can a match end in a draw?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 36,
+        "ar": "ماذا يعني 'الوقت الضائع'؟",
+        "en": "What does 'stoppage time' mean?",
+        "ans_ar": "وقت إضافي لنهاية الشوط",
+        "ans_en": "Added time at the end of a half"
+    },
+    {
+        "id": 37,
+        "ar": "ما معنى تبديل لاعب؟",
+        "en": "What does a player substitution mean?",
+        "ans_ar": "خروج لاعب ودخول آخر",
+        "ans_en": "A player leaving and another entering"
+    },
+    {
+        "id": 38,
+        "ar": "ما هو دور قائد الفريق؟",
+        "en": "What is the role of the team captain?",
+        "ans_ar": "قيادة الفريق",
+        "ans_en": "Leading the team"
+    },
+    {
+        "id": 39,
+        "ar": "ماذا يحدث بعد انتهاء الشوط الأول؟",
+        "en": "What happens after the first half ends?",
+        "ans_ar": "استراحة",
+        "ans_en": "Break/Halftime"
+    },
+    {
+        "id": 40,
+        "ar": "ما معنى 'ديربي'؟",
+        "en": "What does a 'derby' mean?",
+        "ans_ar": "مباراة بين فريقين من نفس المدينة",
+        "ans_en": "Match between teams from the same city"
+    },
+    {
+        "id": 41,
+        "ar": "هل كرة القدم شائعة في العالم؟",
+        "en": "Is football popular worldwide?",
+        "ans_ar": "نعم، جداً",
+        "ans_en": "Yes, very much"
+    },
+    {
+        "id": 42,
+        "ar": "ماذا يسمى تسجيل الكرة في مرماك؟",
+        "en": "What is scoring in your own goal called?",
+        "ans_ar": "هدف عكسي",
+        "ans_en": "Own goal"
+    },
+    {
+        "id": 43,
+        "ar": "ما معنى 'تسديدة'؟",
+        "en": "What is a 'shot'?",
+        "ans_ar": "ركل الكرة نحو المرمى",
+        "ans_en": "Kicking the ball towards the goal"
+    },
+    {
+        "id": 44,
+        "ar": "ما معنى 'ركنية'؟",
+        "en": "What is a 'corner kick'?",
+        "ans_ar": "ركلة من زاوية الملعب",
+        "ans_en": "Kick from the field corner"
+    },
+    {
+        "id": 45,
+        "ar": "ما هو اسم النادي الذي يلعب فيه محمد صلاح؟",
+        "en": "What is the name of the club Mohamed Salah plays for?",
+        "ans_ar": "ليفربول",
+        "ans_en": "Liverpool"
+    },
+    {
+        "id": 46,
+        "ar": "هل يمكن للحكم أن يلغي هدفاً؟",
+        "en": "Can the referee cancel a goal?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 47,
+        "ar": "ما معنى 'الدفاع'؟",
+        "en": "What is 'defense'?",
+        "ans_ar": "منع الخصم من التسجيل",
+        "ans_en": "Preventing the opponent from scoring"
+    },
+    {
+        "id": 48,
+        "ar": "ما معنى 'الهجوم'؟",
+        "en": "What is 'attack'?",
+        "ans_ar": "محاولة تسجيل أهداف",
+        "ans_en": "Trying to score goals"
+    },
+    {
+        "id": 49,
+        "ar": "ما هو الوقت الرسمي للشوط الواحد؟",
+        "en": "What is the official time for one half?",
+        "ans_ar": "45 دقيقة",
+        "ans_en": "45 minutes"
+    },
+    {
+        "id": 50,
+        "ar": "ماذا يرتدي الحكم؟",
+        "en": "What does the referee wear?",
+        "ans_ar": "قميص ملون/زي رسمي",
+        "ans_en": "Official uniform"
+    },
+    {
+        "id": 51,
+        "ar": "ما هو الدوري الإنجليزي الممتاز؟",
+        "en": "What is the Premier League?",
+        "ans_ar": "أقوى دوري في إنجلترا",
+        "ans_en": "The top league in England"
+    },
+    {
+        "id": 52,
+        "ar": "هل يوجد وقت إضافي؟",
+        "en": "Is there extra time?",
+        "ans_ar": "نعم في بعض المباريات",
+        "ans_en": "Yes, in some matches"
+    },
+    {
+        "id": 53,
+        "ar": "ماذا يعني 'الفار' (VAR)؟",
+        "en": "What does 'VAR' mean?",
+        "ans_ar": "حكم الفيديو المساعد",
+        "ans_en": "Video Assistant Referee"
+    },
+    {
+        "id": 54,
+        "ar": "كيف تبدأ المباراة؟",
+        "en": "How does the match start?",
+        "ans_ar": "بركلة البداية (السنتر)",
+        "ans_en": "Kick-off"
+    },
+    {
+        "id": 55,
+        "ar": "ما معنى 'تكتيك'؟",
+        "en": "What is a 'tactic'?",
+        "ans_ar": "خطة اللعب",
+        "ans_en": "Game plan"
+    },
+    {
+        "id": 56,
+        "ar": "كم لاعب احتياط يمكن للفريق استخدامه؟",
+        "en": "How many substitutes can a team use?",
+        "ans_ar": "5 لاعبين",
+        "ans_en": "5 players"
+    },
+    {
+        "id": 57,
+        "ar": "ما هو لقب منتخب البرازيل؟",
+        "en": "What is the nickname of the Brazilian national team?",
+        "ans_ar": "السيليساو",
+        "ans_en": "Seleção"
+    },
+    {
+        "id": 58,
+        "ar": "هل الملعب مستطيل؟",
+        "en": "Is the pitch rectangular?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 59,
+        "ar": "ما معنى 'الاستحواذ'؟",
+        "en": "What does 'possession' mean?",
+        "ans_ar": "السيطرة على الكرة",
+        "ans_en": "Control of the ball"
+    },
+    {
+        "id": 60,
+        "ar": "من سجل هدف 'يد الله'؟",
+        "en": "Who scored the 'Hand of God' goal?",
+        "ans_ar": "مارادونا",
+        "ans_en": "Maradona"
+    },
+    {
+        "id": 61,
+        "ar": "ما هو أسرع هدف في تاريخ كأس العالم؟",
+        "en": "What is the fastest goal in World Cup history?",
+        "ans_ar": "هاكان شوكور",
+        "ans_en": "Hakan Şükür"
+    },
+    {
+        "id": 62,
+        "ar": "هل يمكن لعب الكرة بالرأس؟",
+        "en": "Can the ball be played with the head?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 63,
+        "ar": "ما معنى 'بطولة'؟",
+        "en": "What is a 'tournament'?",
+        "ans_ar": "سلسلة مباريات للفوز بالكأس",
+        "ans_en": "A series of matches to win a trophy"
+    },
+    {
+        "id": 64,
+        "ar": "هل تُلعب كرة القدم بالقدم فقط؟",
+        "en": "Is football played only with the feet?",
+        "ans_ar": "معظم الوقت بالقدم",
+        "ans_en": "Mostly with the feet"
+    },
+    {
+        "id": 65,
+        "ar": "ماذا يعني 'تأهل'؟",
+        "en": "What does 'qualify' mean?",
+        "ans_ar": "الوصول للمرحلة التالية",
+        "ans_en": "Reaching the next stage"
+    },
+    {
+        "id": 66,
+        "ar": "ما هو أكبر ملعب في العالم؟",
+        "en": "What is the largest stadium in the world?",
+        "ans_ar": "ملعب رونغرادو ماي دي",
+        "ans_en": "Rungrado 1st of May Stadium"
+    },
+    {
+        "id": 67,
+        "ar": "ماذا يعني 'نادي'؟",
+        "en": "What does 'club' mean?",
+        "ans_ar": "فريق رياضي",
+        "ans_en": "Sports team"
+    },
+    {
+        "id": 68,
+        "ar": "هل هناك كرة قدم للسيدات؟",
+        "en": "Is there women's football?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 69,
+        "ar": "كم عدد الحكام المساعدين؟",
+        "en": "How many assistant referees are there?",
+        "ans_ar": "اثنان",
+        "ans_en": "Two"
+    },
+    {
+        "id": 70,
+        "ar": "ما معنى 'ضربة مرمى'؟",
+        "en": "What is a 'goal kick'?",
+        "ans_ar": "ركلة تُنفذ من منطقة المرمى",
+        "ans_en": "Kick taken from the goal area"
+    },
+    {
+        "id": 71,
+        "ar": "ما معنى 'خطأ'؟",
+        "en": "What is a 'foul'?",
+        "ans_ar": "مخالفة لقوانين اللعبة",
+        "ans_en": "Violation of the rules"
+    },
+    {
+        "id": 72,
+        "ar": "ما معنى 'احتراف'؟",
+        "en": "What does 'professionalism' mean?",
+        "ans_ar": "اللعب كمهنة",
+        "ans_en": "Playing as a job"
+    },
+    {
+        "id": 73,
+        "ar": "ما اسم الاتحاد الدولي لكرة القدم؟",
+        "en": "What is the name of the international football federation?",
+        "ans_ar": "فيفا",
+        "ans_en": "FIFA"
+    },
+    {
+        "id": 74,
+        "ar": "ما معنى 'نهاية المباراة'؟",
+        "en": "What does 'final whistle' mean?",
+        "ans_ar": "صافرة الحكم لإنهاء المباراة",
+        "ans_en": "Referee's whistle to end the match"
+    },
+    {
+        "id": 75,
+        "ar": "هل كرة القدم رياضة شعبية؟",
+        "en": "Is football a popular sport?",
+        "ans_ar": "الأكثر شعبية",
+        "ans_en": "The most popular"
+    },
+    {
+        "id": 76,
+        "ar": "ماذا يعني 'إعارة'؟",
+        "en": "What does a 'loan' mean?",
+        "ans_ar": "انتقال مؤقت لفريق آخر",
+        "ans_en": "Temporary transfer to another team"
+    },
+    {
+        "id": 77,
+        "ar": "ما معنى 'انتقال'؟",
+        "en": "What does a 'transfer' mean?",
+        "ans_ar": "تغيير النادي",
+        "ans_en": "Changing clubs"
+    },
+    {
+        "id": 78,
+        "ar": "هل هناك ضربات ترجيح؟",
+        "en": "Are there penalty shootouts?",
+        "ans_ar": "نعم لحسم التعادل",
+        "ans_en": "Yes, to resolve a draw"
+    },
+    {
+        "id": 79,
+        "ar": "ما معنى 'نجم'؟",
+        "en": "What is a 'star' player?",
+        "ans_ar": "لاعب موهوب ومشهور",
+        "ans_en": "A talented and famous player"
+    },
+    {
+        "id": 80,
+        "ar": "ماذا يسمى تسجيل الكرة بالرأس؟",
+        "en": "What is a 'header'?",
+        "ans_ar": "ضربة رأسية",
+        "ans_en": "Header"
+    },
+    {
+        "id": 81,
+        "ar": "هل تعجبك كرة القدم؟",
+        "en": "Do you like football?",
+        "ans_ar": "نعم، إنها ممتعة",
+        "ans_en": "Yes, it's fun"
+    },
+    {
+        "id": 82,
+        "ar": "ما معنى 'تطوير'؟",
+        "en": "What is 'development'?",
+        "ans_ar": "تحسين مهارات الفريق",
+        "ans_en": "Improving team skills"
+    },
+    {
+        "id": 83,
+        "ar": "من هو أسرع لاعب؟",
+        "en": "Who is the fastest player?",
+        "ans_ar": "تتغير الإجابة (مبابي مثلاً)",
+        "ans_en": "Answers vary (e.g., Mbappé)"
+    },
+    {
+        "id": 84,
+        "ar": "ما معنى 'تكتل دفاعي'؟",
+        "en": "What does 'park the bus' mean?",
+        "ans_ar": "دفاع مكثف",
+        "ans_en": "Heavy defense"
+    },
+    {
+        "id": 85,
+        "ar": "ما معنى 'جمهور'؟",
+        "en": "What are 'spectators'?",
+        "ans_ar": "مشاهدون",
+        "ans_en": "Viewers"
+    },
+    {
+        "id": 86,
+        "ar": "هل يوجد دوري للسيدات في مصر؟",
+        "en": "Is there a women's league in Egypt?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 87,
+        "ar": "ما معنى 'تمركز'؟",
+        "en": "What does 'positioning' mean?",
+        "ans_ar": "وقوف اللاعب في المكان الصحيح",
+        "ans_en": "Standing in the right place"
+    },
+    {
+        "id": 88,
+        "ar": "ما معنى 'مهارة'؟",
+        "en": "What is a 'skill'?",
+        "ans_ar": "قدرة اللاعب الفنية",
+        "ans_en": "Player's technical ability"
+    },
+    {
+        "id": 89,
+        "ar": "ماذا يحمل الحكم ليعلن التبديل؟",
+        "en": "What does the referee carry to signal a substitution?",
+        "ans_ar": "لوحة التبديل",
+        "ans_en": "Substitution board"
+    },
+    {
+        "id": 90,
+        "ar": "كم مدة الشوط الإضافي الواحد؟",
+        "en": "How long is one extra time half?",
+        "ans_ar": "15 دقيقة",
+        "ans_en": "15 minutes"
+    },
+    {
+        "id": 91,
+        "ar": "هل كرة القدم تحتاج لياقة؟",
+        "en": "Does football require fitness?",
+        "ans_ar": "نعم جداً",
+        "ans_en": "Yes, very much"
+    },
+    {
+        "id": 92,
+        "ar": "ما معنى 'توازن'؟",
+        "en": "What is 'balance'?",
+        "ans_ar": "التنسيق بين الدفاع والهجوم",
+        "ans_en": "Coordination between defense and attack"
+    },
+    {
+        "id": 93,
+        "ar": "من أين تُلعب الركلة الحرة؟",
+        "en": "Where is a free kick taken from?",
+        "ans_ar": "مكان حدوث الخطأ",
+        "ans_en": "Spot of the foul"
+    },
+    {
+        "id": 94,
+        "ar": "ما معنى 'موهبة'؟",
+        "en": "What is a 'talent'?",
+        "ans_ar": "قدرة فطرية",
+        "ans_en": "Innate ability"
+    },
+    {
+        "id": 95,
+        "ar": "هل يمكن للحارس تسجيل هدف؟",
+        "en": "Can the goalkeeper score a goal?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    },
+    {
+        "id": 96,
+        "ar": "ما معنى 'تعادل'؟",
+        "en": "What does 'draw' mean?",
+        "ans_ar": "نفس عدد الأهداف للفريقين",
+        "ans_en": "Same number of goals for both teams"
+    },
+    {
+        "id": 97,
+        "ar": "كم لاعب في المباراة (الفريقين معاً)؟",
+        "en": "How many players in a match (both teams together)?",
+        "ans_ar": "22 لاعباً",
+        "ans_en": "22 players"
+    },
+    {
+        "id": 98,
+        "ar": "ماذا يسمى اللاعب الذي يقطع الكرات؟",
+        "en": "What is a player who intercepts balls called?",
+        "ans_ar": "مدافع/محور",
+        "ans_en": "Defender/Midfielder"
+    },
+    {
+        "id": 99,
+        "ar": "ما معنى 'استبعاد'؟",
+        "en": "What does 'exclusion' mean?",
+        "ans_ar": "طرد من الملعب",
+        "ans_en": "Sent off the pitch"
+    },
+    {
+        "id": 100,
+        "ar": "هل كرة القدم لعبة عالمية؟",
+        "en": "Is football a global game?",
+        "ans_ar": "نعم",
+        "ans_en": "Yes"
+    }
+]

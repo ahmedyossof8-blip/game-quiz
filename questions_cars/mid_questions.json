@@ -1,0 +1,604 @@
+{
+    "intermediate_car_questions": [
+        {
+            "id": 1,
+            "ar": "ما هو الفرق بين نظام الدفع الأمامي والدفع الخلفي؟",
+            "en": "What is the difference between FWD and RWD systems?",
+            "answer": "توزيع القوة للمحور الأمامي مقابل المحور الخلفي"
+        },
+        {
+            "id": 2,
+            "ar": "ماذا تعني عبارة 'حصان ميكانيكي' (Horsepower)؟",
+            "en": "What does the term 'Horsepower' mean?",
+            "answer": "وحدة قياس قدرة المحرك على إنجاز الشغل"
+        },
+        {
+            "id": 3,
+            "ar": "ما هي وظيفة الشاحن التوربيني (Turbocharger)؟",
+            "en": "What is the function of a Turbocharger?",
+            "answer": "ضغط الهواء الداخل للمحرك لزيادة القوة"
+        },
+        {
+            "id": 4,
+            "ar": "ما فائدة نظام ABS في المكابح؟",
+            "en": "What is the benefit of the ABS system in brakes?",
+            "answer": "منع انغلاق العجلات أثناء الفرملة المفاجئة"
+        },
+        {
+            "id": 5,
+            "ar": "ما هو دور عمود الكامات (Camshaft) في المحرك؟",
+            "en": "What is the role of the Camshaft in the engine?",
+            "answer": "التحكم في فتح وإغلاق صمامات المحرك"
+        },
+        {
+            "id": 6,
+            "ar": "ما الفرق بين ناقل الحركة الأوتوماتيكي واليدوي؟",
+            "en": "What is the difference between automatic and manual transmission?",
+            "answer": "تغيير السرعات تلقائياً مقابل التحكم اليدوي من السائق"
+        },
+        {
+            "id": 7,
+            "ar": "لماذا يتم تدوير إطارات السيارة (Tire Rotation)؟",
+            "en": "Why should car tires be rotated?",
+            "answer": "لضمان تآكل متساوٍ لجميع الإطارات"
+        },
+        {
+            "id": 8,
+            "ar": "ما هو نظام التعليق الهوائي؟",
+            "en": "What is an air suspension system?",
+            "answer": "نظام يستخدم أكياس الهواء بدلاً من النوابض المعدنية"
+        },
+        {
+            "id": 9,
+            "ar": "ماذا يعني الرمز 'RPM' في لوحة العدادات؟",
+            "en": "What does the 'RPM' symbol on the dashboard mean?",
+            "answer": "عدد دورات المحرك في الدقيقة"
+        },
+        {
+            "id": 10,
+            "ar": "ما هي وظيفة حساس الأكسجين (O2 Sensor)؟",
+            "en": "What is the function of the O2 sensor?",
+            "answer": "قياس نسبة الأكسجين في غازات العادم لضبط خليط الوقود"
+        },
+        {
+            "id": 11,
+            "ar": "ماذا يحدث عند تعطل دينامو السيارة (Alternator)؟",
+            "en": "What happens when the alternator fails?",
+            "answer": "عدم شحن البطارية وتوقف السيارة عند نفاذها"
+        },
+        {
+            "id": 12,
+            "ar": "ما الفرق بين الفرامل القرصية والفرامل الأسطوانية؟",
+            "en": "Difference between disc brakes and drum brakes?",
+            "answer": "القرصية تبرد أسرع وأكثر كفاءة من الأسطوانية"
+        },
+        {
+            "id": 13,
+            "ar": "ما هي وظيفة 'الإنتر كولر' (Intercooler)؟",
+            "en": "What is the function of the Intercooler?",
+            "answer": "تبريد الهواء المضغوط قبل دخوله للمحرك"
+        },
+        {
+            "id": 14,
+            "ar": "ما هو الغرض من استخدام زيت 'Synthetic' مقارنة بالعادي؟",
+            "en": "Purpose of synthetic oil versus conventional?",
+            "answer": "أداء أفضل في درجات الحرارة وعمر أطول"
+        },
+        {
+            "id": 15,
+            "ar": "ماذا يعني مصطلح 'DOHC' في محركات السيارات؟",
+            "en": "What does 'DOHC' mean in car engines?",
+            "answer": "عمود كامات علوي مزدوج"
+        },
+        {
+            "id": 16,
+            "ar": "ما هو نظام التحكم في الجر (Traction Control)؟",
+            "en": "What is Traction Control?",
+            "answer": "منع انزلاق العجلات عند التسارع على أسطح ملساء"
+        },
+        {
+            "id": 17,
+            "ar": "لماذا يجب ضبط 'زوايا العجل' (Alignment)؟",
+            "en": "Why is wheel alignment important?",
+            "answer": "لضمان سير السيارة باستقامة وتجنب تآكل الإطارات"
+        },
+        {
+            "id": 18,
+            "ar": "ما هو الفرق بين نظام التبريد المفتوح والمغلق؟",
+            "en": "Difference between open and closed cooling systems?",
+            "answer": "المغلق يمنع تبخر السائل ويحفظ الضغط"
+        },
+        {
+            "id": 19,
+            "ar": "ما هو دور 'حذافة' المحرك (Flywheel)؟",
+            "en": "What is the role of the engine flywheel?",
+            "answer": "تخزين الطاقة الحركية وتسهيل دوران المحرك"
+        },
+        {
+            "id": 20,
+            "ar": "ماذا تعني 'نسبة الانضغاط' (Compression Ratio)؟",
+            "en": "What is 'Compression Ratio'?",
+            "answer": "نسبة حجم الأسطوانة بين أقصى نقطة وأدنى نقطة"
+        },
+        {
+            "id": 21,
+            "ar": "ما هو الفرق بين نظام التوجيه الهيدروليكي والكهربائي؟",
+            "en": "Hydraulic vs electric power steering?",
+            "answer": "الهيدروليكي يستخدم ضغط السائل، والكهربائي موتور"
+        },
+        {
+            "id": 22,
+            "ar": "ما هي وظيفة فلتر الوقود؟",
+            "en": "What is the fuel filter's job?",
+            "answer": "تصفية الشوائب من الوقود قبل وصوله للمحرك"
+        },
+        {
+            "id": 23,
+            "ar": "ماذا يحدث إذا كان ضغط الإطارات منخفضاً جداً؟",
+            "en": "What happens if tire pressure is too low?",
+            "answer": "زيادة استهلاك الوقود وتآكل الإطار"
+        },
+        {
+            "id": 24,
+            "ar": "ما هو 'توقيت الإشعال' (Ignition Timing)؟",
+            "en": "What is Ignition Timing?",
+            "answer": "لحظة إطلاق الشرارة داخل غرفة الاحتراق"
+        },
+        {
+            "id": 25,
+            "ar": "ما هو دور 'الكاتاليتيك كونفرتر' (Catalytic Converter)؟",
+            "en": "What is the role of the catalytic converter?",
+            "answer": "تقليل الانبعاثات الضارة من العادم"
+        },
+        {
+            "id": 26,
+            "ar": "ما هو الفرق بين المحرك الملاكي و 'Boxer'؟",
+            "en": "Difference between inline and boxer engines?",
+            "answer": "ترتيب الأسطوانات (خط مستقيم مقابل أفقي متقابل)"
+        },
+        {
+            "id": 27,
+            "ar": "لماذا يوجد 'ثرموستات' في نظام التبريد؟",
+            "en": "Why is there a thermostat in the cooling system?",
+            "answer": "تنظيم درجة حرارة المحرك بفتح وغلق دائرة المياه"
+        },
+        {
+            "id": 28,
+            "ar": "ماذا يعني الدفع الكلي (AWD)؟",
+            "en": "What does AWD mean?",
+            "answer": "إرسال القوة لجميع العجلات الأربعة باستمرار"
+        },
+        {
+            "id": 29,
+            "ar": "ما هو الفرق بين الهجين (Hybrid) والكهربائي الكامل؟",
+            "en": "Hybrid vs fully electric cars?",
+            "answer": "الهجين يستخدم بنزين وكهرباء، الكهربائي بطارية فقط"
+        },
+        {
+            "id": 30,
+            "ar": "ما وظيفة 'الريلاي' (Relay) في كهرباء السيارة؟",
+            "en": "Function of a relay in car electrics?",
+            "answer": "تشغيل دائرة كهربائية قوية بواسطة إشارة ضعيفة"
+        },
+        {
+            "id": 31,
+            "ar": "ماذا تعني الرموز الموجودة على جانب الإطار؟",
+            "en": "What do the numbers on the tire sidewall mean?",
+            "answer": "الأبعاد (العرض، الارتفاع، القطر)"
+        },
+        {
+            "id": 32,
+            "ar": "ما هو الفرق بين المكربن (Carburetor) و 'Injection'؟",
+            "en": "Difference between carburetor and injection?",
+            "answer": "الحقن إلكتروني وأدق، المكربن ميكانيكي قديم"
+        },
+        {
+            "id": 33,
+            "ar": "ما فائدة 'عمود التوازن' (Sway Bar)؟",
+            "en": "What is the benefit of a sway bar?",
+            "answer": "تقليل ميلان السيارة في المنعطفات"
+        },
+        {
+            "id": 34,
+            "ar": "لماذا تصدر السيارة صوتاً عالياً عند تلف 'الشكمان'؟",
+            "en": "Why does the car sound loud when the muffler is broken?",
+            "answer": "عدم وجود حاجز لامتصاص ضغط غازات العادم"
+        },
+        {
+            "id": 35,
+            "ar": "ما هو نظام 'التحكم في الانغلاق' (ESP)؟",
+            "en": "What is ESP/ESC system?",
+            "answer": "مساعدة السائق في الحفاظ على مسار السيارة ومنع الدوران"
+        },
+        {
+            "id": 36,
+            "ar": "ما الفرق بين التبريد بالماء والتبريد بالهواء؟",
+            "en": "Liquid vs air cooling engines?",
+            "answer": "الماء أكثر كفاءة واستقراراً في درجات الحرارة"
+        },
+        {
+            "id": 37,
+            "ar": "ما وظيفة 'بوجيهات' الاحتراق؟",
+            "en": "What is the function of spark plugs?",
+            "answer": "إحداث شرارة كهربائية لحرق الخليط"
+        },
+        {
+            "id": 38,
+            "ar": "لماذا تسخن السيارة عند نقص سائل التبريد؟",
+            "en": "Why does the car overheat when coolant is low?",
+            "answer": "عدم وجود وسيط لنقل الحرارة من المحرك للرادياتير"
+        },
+        {
+            "id": 39,
+            "ar": "ما هي وظيفة 'سير الكاتينة' (Timing Belt)؟",
+            "en": "What is the function of the timing belt?",
+            "answer": "مزامنة حركة أعمدة الكامات مع عمود الكرنك"
+        },
+        {
+            "id": 40,
+            "ar": "ما هو الفرق بين 'Torque' و 'Horsepower'؟",
+            "en": "Difference between Torque and Horsepower?",
+            "answer": "العزم قوة السحب، والقدرة سرعة إنجاز العمل"
+        },
+        {
+            "id": 41,
+            "ar": "ما هو دور 'البطارية' في محرك بنزين؟",
+            "en": "Role of the battery in a gas engine?",
+            "answer": "توفير الطاقة للبدء وتشغيل الكهرباء عند التوقف"
+        },
+        {
+            "id": 42,
+            "ar": "لماذا يفضل استخدام 'فلتر' هواء نظيف؟",
+            "en": "Why use a clean air filter?",
+            "answer": "لضمان دخول كمية هواء كافية للمحرك"
+        },
+        {
+            "id": 43,
+            "ar": "ماذا يعني نظام 'Variable Valve Timing'؟",
+            "en": "What does Variable Valve Timing mean?",
+            "answer": "تغيير توقيت فتح الصمامات بناءً على دورات المحرك"
+        },
+        {
+            "id": 44,
+            "ar": "ما هو الغرض من 'عازل الصوت' في غطاء المحرك؟",
+            "en": "Purpose of hood insulation?",
+            "answer": "تقليل ضوضاء المحرك وحماية الطلاء من الحرارة"
+        },
+        {
+            "id": 45,
+            "ar": "ما الفرق بين الفرامل اليدوية والميكانيكية؟",
+            "en": "Difference between handbrake and service brakes?",
+            "answer": "اليدوية ميكانيكية للطوارئ أو الوقوف، الرئيسية هيدروليكية"
+        },
+        {
+            "id": 46,
+            "ar": "ما هي وظيفة 'طلمبة المياه' (Water Pump)؟",
+            "en": "Function of the water pump?",
+            "answer": "تدوير سائل التبريد بين المحرك والرادياتير"
+        },
+        {
+            "id": 47,
+            "ar": "ماذا يحدث عند تعطل 'حساس الحرارة'؟",
+            "en": "What happens if the temp sensor fails?",
+            "answer": "قراءة خاطئة لدرجة الحرارة وقد يؤدي لسخونة المحرك"
+        },
+        {
+            "id": 48,
+            "ar": "ما هو دور 'المساعدين' (Struts)؟",
+            "en": "What is the role of the struts?",
+            "answer": "امتصاص الصدمات وتثبيت ثبات السيارة"
+        },
+        {
+            "id": 49,
+            "ar": "لماذا يوجد 'زيت' في ناقل الحركة؟",
+            "en": "Why is there oil in the transmission?",
+            "answer": "لتزييت التروس وتقليل الحرارة الناتجة عن الاحتكاك"
+        },
+        {
+            "id": 50,
+            "ar": "ما هو نظام 'الاستارت' (Starter Motor)؟",
+            "en": "What is the starter motor?",
+            "answer": "موتور كهربائي صغير يدير المحرك للعمل"
+        },
+        {
+            "id": 51,
+            "ar": "ما الفرق بين 'الجنط' الحديد والألمنيوم؟",
+            "en": "Steel vs alloy wheels?",
+            "answer": "الألمنيوم أخف وأجمل، الحديد أقوى للظروف الصعبة"
+        },
+        {
+            "id": 52,
+            "ar": "ماذا يعني أن السيارة 'تستهلك زيت'؟",
+            "en": "What does 'burning oil' mean?",
+            "answer": "تسرب الزيت لغرفة الاحتراق واحتراقه مع الوقود"
+        },
+        {
+            "id": 53,
+            "ar": "ما فائدة 'الجناح' الخلفي (Spoiler)؟",
+            "en": "Benefit of a rear spoiler?",
+            "answer": "تحسين الانسيابية وتقليل الرفع على السرعات العالية"
+        },
+        {
+            "id": 54,
+            "ar": "ما هو الفرق بين نظام الدفع الثنائي والرباعي؟",
+            "en": "2WD vs 4WD?",
+            "answer": "الثنائي يوزع القوة لمحورين، الرباعي للأربعة"
+        },
+        {
+            "id": 55,
+            "ar": "لماذا يجب تغيير 'زيت الفرامل'؟",
+            "en": "Why change brake fluid?",
+            "answer": "لأنه يمتص الرطوبة مما يؤثر على كفاءة الفرملة"
+        },
+        {
+            "id": 56,
+            "ar": "ما وظيفة 'الكربراتير' في السيارات القديمة؟",
+            "en": "What is the function of a carburetor?",
+            "answer": "خلط الهواء والوقود بنسب معينة قبل دخول المحرك"
+        },
+        {
+            "id": 57,
+            "ar": "ماذا يعني 'تفتفة' المحرك؟",
+            "en": "What does engine misfire mean?",
+            "answer": "عدم حدوث احتراق في إحدى الأسطوانات"
+        },
+        {
+            "id": 58,
+            "ar": "ما هو دور 'المروحة' في الرادياتير؟",
+            "en": "Role of the radiator fan?",
+            "answer": "سحب الهواء لتبريد السائل في الرادياتير"
+        },
+        {
+            "id": 59,
+            "ar": "ما الفرق بين 'البوجيهات' الإيريديوم والنيكل؟",
+            "en": "Iridium vs Nickel spark plugs?",
+            "answer": "الإيريديوم يعيش أطول ويعطي أداءً أدق"
+        },
+        {
+            "id": 60,
+            "ar": "ما فائدة 'غطاء الردياتير'؟",
+            "en": "Function of the radiator cap?",
+            "answer": "الحفاظ على ضغط نظام التبريد"
+        },
+        {
+            "id": 61,
+            "ar": "ماذا يعني مصطلح 'Overheating'؟",
+            "en": "What does 'Overheating' mean?",
+            "answer": "ارتفاع درجة حرارة المحرك فوق المسموح به"
+        },
+        {
+            "id": 62,
+            "ar": "ما الفرق بين الإطارات الصيفية والشتوية؟",
+            "en": "Summer vs Winter tires?",
+            "answer": "الشتوية بها نقوش أعمق للثبات على الجليد"
+        },
+        {
+            "id": 63,
+            "ar": "ما هو نظام 'التحكم في الرحلات' (Cruise Control)؟",
+            "en": "What is Cruise Control?",
+            "answer": "الحفاظ على سرعة السيارة ثابته دون الضغط على الدواسة"
+        },
+        {
+            "id": 64,
+            "ar": "لماذا تصدر الفرامل صفيراً؟",
+            "en": "Why do brakes squeal?",
+            "answer": "تآكل تيل الفرامل أو تراكم الأتربة"
+        },
+        {
+            "id": 65,
+            "ar": "ما هو دور 'خزان البنزين'؟",
+            "en": "Role of the fuel tank?",
+            "answer": "تخزين الوقود بأمان"
+        },
+        {
+            "id": 66,
+            "ar": "ما الفرق بين السيارة 'Turbo' و 'Supercharged'؟",
+            "en": "Turbo vs Supercharger?",
+            "answer": "التيربو يستمد قوته من العادم، السوبر تشارج من المحرك"
+        },
+        {
+            "id": 67,
+            "ar": "ما وظيفة 'فلتر الزيت'؟",
+            "en": "Function of the oil filter?",
+            "answer": "تنقية الزيت من الشوائب المعدنية"
+        },
+        {
+            "id": 68,
+            "ar": "ماذا يعني 'Check Engine'؟",
+            "en": "What does Check Engine light mean?",
+            "answer": "وجود مشكلة في نظام إدارة المحرك"
+        },
+        {
+            "id": 69,
+            "ar": "ما فائدة 'المرايا الجانبية'؟",
+            "en": "Benefit of side mirrors?",
+            "answer": "توسيع مجال الرؤية الخلفية للسائق"
+        },
+        {
+            "id": 70,
+            "ar": "ما هو الفرق بين ناقل الحركة CVT والتقليدي؟",
+            "en": "CVT vs conventional transmission?",
+            "answer": "الـ CVT لا يحتوي على تروس محددة"
+        },
+        {
+            "id": 71,
+            "ar": "لماذا يفضل عدم ملء خزان الوقود لآخره دائماً؟",
+            "en": "Why avoid overfilling the fuel tank?",
+            "answer": "بسبب الحاجة لمساحة لتمدد الأبخرة"
+        },
+        {
+            "id": 72,
+            "ar": "ماذا يحدث عند تعطل 'حساس الكرنك'؟",
+            "en": "What happens if the crank sensor fails?",
+            "answer": "توقف المحرك عن العمل فوراً"
+        },
+        {
+            "id": 73,
+            "ar": "ما وظيفة 'طلمبة البنزين'؟",
+            "en": "Function of the fuel pump?",
+            "answer": "سحب الوقود من الخزان للمحرك"
+        },
+        {
+            "id": 74,
+            "ar": "ما الفرق بين 'الشاسيه' والبدن؟",
+            "en": "Chassis vs Body?",
+            "answer": "الشاسيه هيكل السيارة السفلي، البدن هو الغلاف الخارجي"
+        },
+        {
+            "id": 75,
+            "ar": "لماذا يجب تغيير 'سائل الفرامل' بانتظام؟",
+            "en": "Why replace brake fluid regularly?",
+            "answer": "لمنع غليانه وتلف الأجزاء الهيدروليكية"
+        },
+        {
+            "id": 76,
+            "ar": "ما هو دور 'المفتاح الذكي'؟",
+            "en": "Role of the smart key?",
+            "answer": "تشفير السيارة ومنع سرقتها بدون المفتاح"
+        },
+        {
+            "id": 77,
+            "ar": "ما الفرق بين الفرامل الـ ABS والـ ESP؟",
+            "en": "ABS vs ESP?",
+            "answer": "ABS يمنع الانغلاق، ESP يمنع الانزلاق الجانبي"
+        },
+        {
+            "id": 78,
+            "ar": "ما فائدة 'حزام الأمان'؟",
+            "en": "Benefit of seatbelt?",
+            "answer": "تثبيت الركاب ومنع اصطدامهم أثناء الحوادث"
+        },
+        {
+            "id": 79,
+            "ar": "ماذا تعني 'الرؤية الليلية' في بعض السيارات؟",
+            "en": "What is night vision in cars?",
+            "answer": "استخدام كاميرات حرارية لرؤية الطريق ليلاً"
+        },
+        {
+            "id": 80,
+            "ar": "لماذا تصدر السيارة دخاناً أسود؟",
+            "en": "Why does the car emit black smoke?",
+            "answer": "احتراق زائد للوقود (خليط غني)"
+        },
+        {
+            "id": 81,
+            "ar": "ما هو 'الكبوت'؟",
+            "en": "What is the hood?",
+            "answer": "غطاء غرفة المحرك"
+        },
+        {
+            "id": 82,
+            "ar": "ما الفرق بين 'سير التقسيمة' و 'سير الدينامو'؟",
+            "en": "Timing belt vs alternator belt?",
+            "answer": "التقسيمة للمحرك، الدينامو للملحقات الكهربائية"
+        },
+        {
+            "id": 83,
+            "ar": "ما وظيفة 'سنسور الركن' (Parking Sensor)؟",
+            "en": "Function of parking sensors?",
+            "answer": "تحذير السائق من الاقتراب من الأجسام"
+        },
+        {
+            "id": 84,
+            "ar": "لماذا تهتز السيارة عند سرعات عالية؟",
+            "en": "Why does the car vibrate at high speeds?",
+            "answer": "مشكلة في توازن الإطارات أو العفشة"
+        },
+        {
+            "id": 85,
+            "ar": "ما هو نظام 'الوسائد الهوائية' (Airbags)؟",
+            "en": "What is the airbag system?",
+            "answer": "بالونات تنتفخ لحماية الركاب عند الاصطدام"
+        },
+        {
+            "id": 86,
+            "ar": "ما الفرق بين الإطارات 'Radial' و 'Bias'؟",
+            "en": "Radial vs Bias tires?",
+            "answer": "الـ Radial أكثر متانة وثباتاً في السرعات"
+        },
+        {
+            "id": 87,
+            "ar": "ما وظيفة 'كمبيوتر السيارة' (ECU)؟",
+            "en": "Function of the ECU?",
+            "answer": "إدارة وعمليات المحرك الإلكترونية"
+        },
+        {
+            "id": 88,
+            "ar": "لماذا يفضل وضع مفتاح السيارة في 'الكونتاكت'؟",
+            "en": "Why insert the key into the ignition?",
+            "answer": "لفتح الدوائر الكهربائية والبدء"
+        },
+        {
+            "id": 89,
+            "ar": "ما فائدة 'المساحات' (Wipers)؟",
+            "en": "Benefit of windshield wipers?",
+            "answer": "تنظيف الرؤية من الأمطار"
+        },
+        {
+            "id": 90,
+            "ar": "ماذا يحدث عند ترك مفتاح السيارة في وضع التشغيل؟",
+            "en": "What happens if the key is left on?",
+            "answer": "نفاذ طاقة البطارية"
+        },
+        {
+            "id": 91,
+            "ar": "ما هو الفرق بين 'نظام الغاز' والبنزين؟",
+            "en": "CNG vs Gasoline?",
+            "answer": "الغاز أرخص وأكثر نظافة للبيئة"
+        },
+        {
+            "id": 92,
+            "ar": "ما وظيفة 'قفل الأطفال' في الأبواب؟",
+            "en": "Function of child safety locks?",
+            "answer": "منع فتح الأبواب من الداخل"
+        },
+        {
+            "id": 93,
+            "ar": "لماذا يجب عدم ترك المحرك يعمل في مكان مغلق؟",
+            "en": "Why avoid engine idling in a closed space?",
+            "answer": "بسبب خطر غاز أول أكسيد الكربون"
+        },
+        {
+            "id": 94,
+            "ar": "ما الفرق بين 'الديزل' و 'البنزين'؟",
+            "en": "Diesel vs Gasoline?",
+            "answer": "الديزل يعتمد على الضغط، البنزين على الشرارة"
+        },
+        {
+            "id": 95,
+            "ar": "ما هو دور 'المكثف' (Condenser)؟",
+            "en": "Role of the condenser?",
+            "answer": "جزء من نظام التكييف لتبريد الغاز"
+        },
+        {
+            "id": 96,
+            "ar": "لماذا يجب فحص 'مستوى الزيت'؟",
+            "en": "Why check oil levels?",
+            "answer": "للتأكد من تشحيم أجزاء المحرك"
+        },
+        {
+            "id": 97,
+            "ar": "ما وظيفة 'الدركسيون'؟",
+            "en": "Function of the steering wheel?",
+            "answer": "توجيه العجلات الأمامية"
+        },
+        {
+            "id": 98,
+            "ar": "ماذا يحدث إذا تعطل 'الرادياتير'؟",
+            "en": "What happens if the radiator fails?",
+            "answer": "ارتفاع حرارة المحرك بشكل كارثي"
+        },
+        {
+            "id": 99,
+            "ar": "ما الفرق بين الضوء العالي والمنخفض؟",
+            "en": "High beam vs Low beam?",
+            "answer": "العالي لرؤية أبعد، المنخفض للمسافات القريبة"
+        },
+        {
+            "id": 100,
+            "ar": "ما فائدة 'صيانة السيارة' الدورية؟",
+            "en": "Benefit of periodic maintenance?",
+            "answer": "إطالة عمر السيارة وتقليل الأعطال"
+        }
+    ]
+}

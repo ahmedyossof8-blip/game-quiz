@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Production build output
+my-react-app/dist/
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-wal
+my-react-app/server/*.db
+my-react-app/server/*.db-journal
+my-react-app/server/*.db-wal
+
+# Uploaded assets
+my-react-app/server/uploads/*
+!my-react-app/server/uploads/.gitkeep
+
+# Local env files
+.env
+*.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db

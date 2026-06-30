@@ -1,0 +1,702 @@
+[
+    {
+        "id": 101,
+        "ar": "ما هو المنتخب الذي فاز بأكبر عدد من ألقاب كأس العالم؟",
+        "en": "Which national team has won the most World Cup titles?",
+        "ans_ar": "البرازيل",
+        "ans_en": "Brazil"
+    },
+    {
+        "id": 102,
+        "ar": "من هو الهداف التاريخي لبطولة دوري أبطال أوروبا؟",
+        "en": "Who is the all-time top scorer of the UEFA Champions League?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 103,
+        "ar": "ما هو الفريق الملقب بـ 'الشياطين الحمر' في إنجلترا؟",
+        "en": "Which team is nicknamed 'The Red Devils' in England?",
+        "ans_ar": "مانشستر يونايتد",
+        "ans_en": "Manchester United"
+    },
+    {
+        "id": 104,
+        "ar": "في أي عام تم تأسيس الاتحاد الدولي لكرة القدم (FIFA)؟",
+        "en": "In what year was FIFA founded?",
+        "ans_ar": "1904",
+        "ans_en": "1904"
+    },
+    {
+        "id": 105,
+        "ar": "من هو اللاعب الوحيد الذي فاز بـ 8 كرات ذهبية؟",
+        "en": "Who is the only player to have won 8 Ballon d'Or awards?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 106,
+        "ar": "ما هي الدولة التي استضافت أول بطولة كأس عالم عام 1930؟",
+        "en": "Which country hosted the first World Cup in 1930?",
+        "ans_ar": "الأوروغواي",
+        "ans_en": "Uruguay"
+    },
+    {
+        "id": 107,
+        "ar": "ما هو النادي الإسباني الملقب بـ 'الملكي'؟",
+        "en": "Which Spanish club is nicknamed 'Los Blancos' (The Royal)?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 108,
+        "ar": "من هو المدرب الذي حقق الثلاثية التاريخية مع برشلونة وبايرن ميونخ ومانشستر سيتي؟",
+        "en": "Which manager won the historic treble with Barcelona, Bayern Munich, and Manchester City?",
+        "ans_ar": "بيب غوارديولا",
+        "ans_en": "Pep Guardiola"
+    },
+    {
+        "id": 109,
+        "ar": "ما هو الدوري الذي يُعرف بـ 'الليغا'؟",
+        "en": "Which league is known as 'La Liga'?",
+        "ans_ar": "الدوري الإسباني",
+        "ans_en": "Spanish League"
+    },
+    {
+        "id": 110,
+        "ar": "كم مرة فازت إيطاليا بكأس العالم؟",
+        "en": "How many times has Italy won the World Cup?",
+        "ans_ar": "4 مرات",
+        "ans_en": "4 times"
+    },
+    {
+        "id": 111,
+        "ar": "من هو اللاعب الذي سجل أسرع هدف في تاريخ كأس العالم؟",
+        "en": "Who scored the fastest goal in World Cup history?",
+        "ans_ar": "هاكان شوكور",
+        "ans_en": "Hakan Şükür"
+    },
+    {
+        "id": 112,
+        "ar": "ما اسم ملعب نادي أرسنال الإنجليزي؟",
+        "en": "What is the name of Arsenal's stadium?",
+        "ans_ar": "استاد الإمارات",
+        "ans_en": "Emirates Stadium"
+    },
+    {
+        "id": 113,
+        "ar": "ما هو المنتخب الأفريقي الذي وصل لنصف نهائي كأس العالم 2022؟",
+        "en": "Which African team reached the 2022 World Cup semi-finals?",
+        "ans_ar": "المغرب",
+        "ans_en": "Morocco"
+    },
+    {
+        "id": 114,
+        "ar": "من هو حارس المرمى الوحيد الذي فاز بالكرة الذهبية؟",
+        "en": "Who is the only goalkeeper to have won the Ballon d'Or?",
+        "ans_ar": "ليف ياشين",
+        "ans_en": "Lev Yashin"
+    },
+    {
+        "id": 115,
+        "ar": "كم عدد الفرق التي تشارك في كأس العالم حالياً (نظام 2022)؟",
+        "en": "How many teams participate in the World Cup currently (2022 system)?",
+        "ans_ar": "32 فريقاً",
+        "ans_en": "32 teams"
+    },
+    {
+        "id": 116,
+        "ar": "ما اسم البطولة القارية للمنتخبات في أمريكا الجنوبية؟",
+        "en": "What is the name of the continental tournament for national teams in South America?",
+        "ans_ar": "كوبا أمريكا",
+        "ans_en": "Copa América"
+    },
+    {
+        "id": 117,
+        "ar": "ما هو النادي الذي يطلق عليه لقب 'السيدة العجوز'؟",
+        "en": "Which club is nicknamed 'The Old Lady'?",
+        "ans_ar": "يوفنتوس",
+        "ans_en": "Juventus"
+    },
+    {
+        "id": 118,
+        "ar": "من هو اللاعب الذي سجل هدف 'يد الله' الشهير؟",
+        "en": "Who scored the famous 'Hand of God' goal?",
+        "ans_ar": "دييغو مارادونا",
+        "ans_en": "Diego Maradona"
+    },
+    {
+        "id": 119,
+        "ar": "ما اسم البطولة التي تجمع بطل الدوري وبطل الكأس في إنجلترا؟",
+        "en": "What is the name of the tournament between the league champion and the FA Cup winner in England?",
+        "ans_ar": "درع المجتمع",
+        "ans_en": "Community Shield"
+    },
+    {
+        "id": 120,
+        "ar": "من هو الهداف التاريخي للمنتخب البرازيلي؟",
+        "en": "Who is the all-time top scorer for the Brazilian national team?",
+        "ans_ar": "نيمار",
+        "ans_en": "Neymar"
+    },
+    {
+        "id": 121,
+        "ar": "ما هو النادي الأكثر فوزاً بدوري أبطال أوروبا؟",
+        "en": "Which club has won the most UEFA Champions League titles?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 122,
+        "ar": "من هو اللاعب الملقب بـ 'الظاهرة'؟",
+        "en": "Which player is nicknamed 'El Fenomeno'?",
+        "ans_ar": "رونالدو نازاريو",
+        "ans_en": "Ronaldo Nazario"
+    },
+    {
+        "id": 123,
+        "ar": "ما اسم الدولة التي فازت بكأس العالم 2010؟",
+        "en": "Which country won the 2010 World Cup?",
+        "ans_ar": "إسبانيا",
+        "ans_en": "Spain"
+    },
+    {
+        "id": 124,
+        "ar": "ما هي مدة عقد اللاعبين غالباً؟",
+        "en": "What is the usual duration of player contracts?",
+        "ans_ar": "متغير (عادة 3-5 سنوات)",
+        "ans_en": "Variable (usually 3-5 years)"
+    },
+    {
+        "id": 125,
+        "ar": "ما هو الفريق الذي يلقب بـ 'الريدز'؟",
+        "en": "Which team is nicknamed 'The Reds'?",
+        "ans_ar": "ليفربول",
+        "ans_en": "Liverpool"
+    },
+    {
+        "id": 126,
+        "ar": "كم عدد التبديلات المسموح بها في الوقت الأصلي للمباراة؟",
+        "en": "How many substitutions are allowed in regular time?",
+        "ans_ar": "5 تبديلات",
+        "ans_en": "5 substitutions"
+    },
+    {
+        "id": 127,
+        "ar": "ما هو ملعب نادي برشلونة؟",
+        "en": "What is the name of FC Barcelona's stadium?",
+        "ans_ar": "كامب نو",
+        "ans_en": "Camp Nou"
+    },
+    {
+        "id": 128,
+        "ar": "ما هي الدولة التي فازت بأول كأس أمم أفريقية؟",
+        "en": "Which country won the first Africa Cup of Nations?",
+        "ans_ar": "مصر",
+        "ans_en": "Egypt"
+    },
+    {
+        "id": 129,
+        "ar": "من هو اللاعب الذي سجل هدف الفوز في نهائي كأس العالم 2010؟",
+        "en": "Who scored the winning goal in the 2010 World Cup final?",
+        "ans_ar": "أندريس إنييستا",
+        "ans_en": "Andrés Iniesta"
+    },
+    {
+        "id": 130,
+        "ar": "ماذا يعني مصطلح 'كلين شيت' (Clean Sheet)؟",
+        "en": "What does the term 'Clean Sheet' mean?",
+        "ans_ar": "عدم تلقي أهداف",
+        "ans_en": "Keeping a clean sheet (no goals conceded)"
+    },
+    {
+        "id": 131,
+        "ar": "كم عدد البطولات التي فازت بها ألمانيا (بما فيها ألمانيا الغربية)؟",
+        "en": "How many World Cups has Germany won (including West Germany)?",
+        "ans_ar": "4 مرات",
+        "ans_en": "4 times"
+    },
+    {
+        "id": 132,
+        "ar": "من هو المدرب صاحب لقب 'السبيشال وان'؟",
+        "en": "Which manager is known as 'The Special One'?",
+        "ans_ar": "جوزيه مورينيو",
+        "ans_en": "José Mourinho"
+    },
+    {
+        "id": 133,
+        "ar": "ما اسم الكرة المستخدمة في كأس العالم 2022؟",
+        "en": "What was the name of the 2022 World Cup ball?",
+        "ans_ar": "الرحلة",
+        "ans_en": "Al Rihla"
+    },
+    {
+        "id": 134,
+        "ar": "ما هي القارة الأكثر فوزاً بكأس العالم؟",
+        "en": "Which continent has won the most World Cups?",
+        "ans_ar": "أوروبا",
+        "ans_en": "Europe"
+    },
+    {
+        "id": 135,
+        "ar": "من هو الفريق الذي فاز بالدوري الإنجليزي دون أي خسارة (2003-2004)؟",
+        "en": "Which team won the Premier League without losing any match (2003-2004)?",
+        "ans_ar": "أرسنال",
+        "ans_en": "Arsenal"
+    },
+    {
+        "id": 136,
+        "ar": "ما هي الدولة التي استضافت كأس أمم أوروبا 2016؟",
+        "en": "Which country hosted the 2016 European Championship?",
+        "ans_ar": "فرنسا",
+        "ans_en": "France"
+    },
+    {
+        "id": 137,
+        "ar": "ماذا يسمى الركلة التي تُنفذ من نقطة الجزاء؟",
+        "en": "What is the kick taken from the penalty spot called?",
+        "ans_ar": "ركلة جزاء",
+        "ans_en": "Penalty kick"
+    },
+    {
+        "id": 138,
+        "ar": "من هو اللاعب الفرنسي الذي سجل 4 أهداف في نهائي كأس العالم؟",
+        "en": "Which French player scored 4 goals in World Cup finals?",
+        "ans_ar": "كيليان مبابي",
+        "ans_en": "Kylian Mbappé"
+    },
+    {
+        "id": 139,
+        "ar": "ما اسم الفريق الذي يلعب في ملعب 'سانتياغو برنابيو'؟",
+        "en": "Which team plays at the 'Santiago Bernabéu'?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 140,
+        "ar": "ما هي العقوبة التي يتلقاها اللاعب عند جمع بطاقتين صفراوين؟",
+        "en": "What punishment does a player receive for collecting two yellow cards?",
+        "ans_ar": "بطاقة حمراء (طرد)",
+        "ans_en": "Red card (sent off)"
+    },
+    {
+        "id": 141,
+        "ar": "من هو اللاعب الذي يحمل الرقم 10 في منتخب الأرجنتين؟",
+        "en": "Who wears the number 10 for the Argentina national team?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 142,
+        "ar": "ما هي أكبر نتيجة في تاريخ كأس العالم؟",
+        "en": "What is the biggest scoreline in World Cup history?",
+        "ans_ar": "10-1 (المجر ضد السلفادور)",
+        "ans_en": "10-1 (Hungary vs El Salvador)"
+    },
+    {
+        "id": 143,
+        "ar": "كم مرة فازت فرنسا بكأس العالم؟",
+        "en": "How many times has France won the World Cup?",
+        "ans_ar": "مرتين",
+        "ans_en": "2 times"
+    },
+    {
+        "id": 144,
+        "ar": "ما اسم ملعب نادي بايرن ميونخ؟",
+        "en": "What is the name of Bayern Munich's stadium?",
+        "ans_ar": "أليانز أرينا",
+        "ans_en": "Allianz Arena"
+    },
+    {
+        "id": 145,
+        "ar": "ما هو الفريق الملقب بـ 'البلوز'؟",
+        "en": "Which team is nicknamed 'The Blues'?",
+        "ans_ar": "تشيلسي",
+        "ans_en": "Chelsea"
+    },
+    {
+        "id": 146,
+        "ar": "من هو أول لاعب عربي يفوز بدوري أبطال أوروبا؟",
+        "en": "Who is the first Arab player to win the Champions League?",
+        "ans_ar": "رابح ماجر",
+        "ans_en": "Rabah Madjer"
+    },
+    {
+        "id": 147,
+        "ar": "ما هي مدة الاستراحة بين الشوطين؟",
+        "en": "How long is the half-time break?",
+        "ans_ar": "15 دقيقة",
+        "ans_en": "15 minutes"
+    },
+    {
+        "id": 148,
+        "ar": "ما هو الفريق الإيطالي الذي ألوانه أحمر وأسود؟",
+        "en": "Which Italian team has red and black colors?",
+        "ans_ar": "ميلان",
+        "ans_en": "AC Milan"
+    },
+    {
+        "id": 149,
+        "ar": "ما معنى 'هاتريك'؟",
+        "en": "What does 'hat-trick' mean?",
+        "ans_ar": "تسجيل 3 أهداف في مباراة واحدة",
+        "ans_en": "Scoring 3 goals in one match"
+    },
+    {
+        "id": 150,
+        "ar": "في أي بلد يقع نادي بوروسيا دورتموند؟",
+        "en": "In which country is Borussia Dortmund located?",
+        "ans_ar": "ألمانيا",
+        "ans_en": "Germany"
+    },
+    {
+        "id": 151,
+        "ar": "من هو الهداف التاريخي لكأس العالم؟",
+        "en": "Who is the all-time top scorer in the World Cup?",
+        "ans_ar": "ميروسلاف كلوزه",
+        "ans_en": "Miroslav Klose"
+    },
+    {
+        "id": 152,
+        "ar": "ما اسم البطولة التي تضم منتخبات أمريكا الجنوبية والشمالية؟",
+        "en": "What is the tournament that includes South and North American national teams?",
+        "ans_ar": "كوبا أمريكا",
+        "ans_en": "Copa América"
+    },
+    {
+        "id": 153,
+        "ar": "ما هو الفريق الملقب بـ 'السيتيزين'؟",
+        "en": "Which team is nicknamed 'The Citizens'?",
+        "ans_ar": "مانشستر سيتي",
+        "ans_en": "Manchester City"
+    },
+    {
+        "id": 154,
+        "ar": "من هو اللاعب الذي لقب بـ 'الساحر' رونالدينيو؟",
+        "en": "Who is the player nicknamed 'The Magician' Ronaldinho?",
+        "ans_ar": "رونالدينيو غاوتشو",
+        "ans_en": "Ronaldinho Gaúcho"
+    },
+    {
+        "id": 155,
+        "ar": "كم عدد الفرق في الدوري الإنجليزي الممتاز؟",
+        "en": "How many teams are in the Premier League?",
+        "ans_ar": "20 فريقاً",
+        "ans_en": "20 teams"
+    },
+    {
+        "id": 156,
+        "ar": "ما اسم الكأس الذي يقدم للفائز بكأس العالم؟",
+        "en": "What is the name of the trophy given to the World Cup winner?",
+        "ans_ar": "كأس الفيفا للعالم",
+        "ans_en": "FIFA World Cup Trophy"
+    },
+    {
+        "id": 157,
+        "ar": "في أي مدينة يقع ملعب 'أولد ترافورد'؟",
+        "en": "In which city is 'Old Trafford' located?",
+        "ans_ar": "مانشستر",
+        "ans_en": "Manchester"
+    },
+    {
+        "id": 158,
+        "ar": "ماذا يعني التسلل (Offside)؟",
+        "en": "What does offside mean?",
+        "ans_ar": "وجود اللاعب قبل آخر مدافع عند تمرير الكرة",
+        "ans_en": "Player is behind the last defender when the ball is played"
+    },
+    {
+        "id": 159,
+        "ar": "من هو النادي الإنجليزي صاحب لقب 'المدفعجية'؟",
+        "en": "Which English club is nicknamed 'The Gunners'?",
+        "ans_ar": "أرسنال",
+        "ans_en": "Arsenal"
+    },
+    {
+        "id": 160,
+        "ar": "ما هي الدولة الأكثر فوزاً بكأس أمم آسيا؟",
+        "en": "Which country has won the most AFC Asian Cups?",
+        "ans_ar": "اليابان",
+        "ans_en": "Japan"
+    },
+    {
+        "id": 161,
+        "ar": "ما هو الفريق الذي فاز بلقب الدوري الإسباني 2023-2024؟",
+        "en": "Which team won the 2023-2024 La Liga title?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 162,
+        "ar": "من هو اللاعب البرتغالي الملقب بـ 'الدون'؟",
+        "en": "Who is the Portuguese player nicknamed 'CR7'?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 163,
+        "ar": "كم عدد الأشواط في مباراة كرة القدم؟",
+        "en": "How many halves in a football match?",
+        "ans_ar": "شوطان",
+        "ans_en": "Two halves"
+    },
+    {
+        "id": 164,
+        "ar": "ماذا يسمى الحكم الذي يقف خارج الملعب؟",
+        "en": "What is the referee who stands outside the pitch called?",
+        "ans_ar": "الحكم الرابع",
+        "ans_en": "Fourth official"
+    },
+    {
+        "id": 165,
+        "ar": "ما اسم ملعب نادي ليفربول؟",
+        "en": "What is the name of Liverpool's stadium?",
+        "ans_ar": "أنفيلد",
+        "ans_en": "Anfield"
+    },
+    {
+        "id": 166,
+        "ar": "ما هو الفريق الألماني الملقب بـ 'البافاري'؟",
+        "en": "Which German team is nicknamed 'The Bavarians'?",
+        "ans_ar": "بايرن ميونخ",
+        "ans_en": "Bayern Munich"
+    },
+    {
+        "id": 167,
+        "ar": "من هو اللاعب الذي فاز بجائزة 'الفتى الذهبي' مؤخراً؟",
+        "en": "Who recently won the 'Golden Boy' award?",
+        "ans_ar": "جود بيلينجهام",
+        "ans_en": "Jude Bellingham"
+    },
+    {
+        "id": 168,
+        "ar": "ما هي البطولة التي يشارك فيها أبطال القارات؟",
+        "en": "What is the tournament where continental champions participate?",
+        "ans_ar": "كأس القارات",
+        "ans_en": "Confederations Cup"
+    },
+    {
+        "id": 169,
+        "ar": "ماذا يحدث إذا تعادل الفريقان في مباراة إقصائية؟",
+        "en": "What happens if both teams draw in a knockout match?",
+        "ans_ar": "وقت إضافي ثم ركلات ترجيح",
+        "ans_en": "Extra time then penalty shootouts"
+    },
+    {
+        "id": 170,
+        "ar": "كم عدد البطولات التي فازت بها الأرجنتين بكأس العالم؟",
+        "en": "How many World Cups has Argentina won?",
+        "ans_ar": "3 مرات",
+        "ans_en": "3 times"
+    },
+    {
+        "id": 171,
+        "ar": "ما اسم مدرب منتخب مصر الحالي؟",
+        "en": "Who is the current coach of the Egypt national team?",
+        "ans_ar": "حسام حسن",
+        "ans_en": "Hossam Hassan"
+    },
+    {
+        "id": 172,
+        "ar": "ما هو النادي الذي يطلق عليه 'البي إس جي'؟",
+        "en": "Which club is known as 'PSG'?",
+        "ans_ar": "باريس سان جيرمان",
+        "ans_en": "Paris Saint-Germain"
+    },
+    {
+        "id": 173,
+        "ar": "في أي سنة بدأت بطولة الدوري الإنجليزي بمسماها الجديد (Premier League)؟",
+        "en": "In what year did the Premier League start with its new name?",
+        "ans_ar": "1992",
+        "ans_en": "1992"
+    },
+    {
+        "id": 174,
+        "ar": "من هو اللاعب الذي ارتدى الرقم 7 في مانشستر يونايتد؟",
+        "en": "Which player wore number 7 at Manchester United?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 175,
+        "ar": "ما هو الفريق الذي فاز بلقب الدوري الإيطالي 2023-2024؟",
+        "en": "Which team won the 2023-2024 Serie A title?",
+        "ans_ar": "إنتر ميلان",
+        "ans_en": "Inter Milan"
+    },
+    {
+        "id": 176,
+        "ar": "ما معنى مصطلح 'تيكي تاكا'؟",
+        "en": "What does the term 'tiki-taka' mean?",
+        "ans_ar": "أسلوب تمريرات قصيرة سريع",
+        "ans_en": "Style of quick short passes"
+    },
+    {
+        "id": 177,
+        "ar": "من هو لاعب كرة القدم الذي يمتلك أكبر عدد من المتابعين على إنستغرام؟",
+        "en": "Which footballer has the most followers on Instagram?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 178,
+        "ar": "ما اسم البطولة التي تجمع أبطال أوروبا سنوياً؟",
+        "en": "What is the tournament that gathers European champions annually?",
+        "ans_ar": "دوري أبطال أوروبا",
+        "ans_en": "UEFA Champions League"
+    },
+    {
+        "id": 179,
+        "ar": "ما هو الفريق الذي يلقب بـ 'السبيرز'؟",
+        "en": "Which team is nicknamed 'The Spurs'?",
+        "ans_ar": "توتنهام",
+        "ans_en": "Tottenham"
+    },
+    {
+        "id": 180,
+        "ar": "من هو اللاعب الفائز بجائزة 'ذا بيست' (The Best) الأخيرة؟",
+        "en": "Who is the winner of the last 'The Best' award?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 181,
+        "ar": "كم لاعب يتواجد في مقاعد البدلاء في قائمة الفريق؟",
+        "en": "How many players are on the substitute bench in a team list?",
+        "ans_ar": "يختلف حسب البطولة",
+        "ans_en": "Varies by tournament"
+    },
+    {
+        "id": 182,
+        "ar": "ما هي الدولة التي فازت بكأس العالم 1998؟",
+        "en": "Which country won the 1998 World Cup?",
+        "ans_ar": "فرنسا",
+        "ans_en": "France"
+    },
+    {
+        "id": 183,
+        "ar": "ما اسم ملعب نادي ريال مدريد؟",
+        "en": "What is the name of Real Madrid's stadium?",
+        "ans_ar": "سانتياغو برنابيو",
+        "ans_en": "Santiago Bernabéu"
+    },
+    {
+        "id": 184,
+        "ar": "ماذا يسمى اللاعب الذي يقطع الكرات في الوسط؟",
+        "en": "What is the player who intercepts balls in the midfield called?",
+        "ans_ar": "لاعب ارتكاز",
+        "ans_en": "Defensive midfielder"
+    },
+    {
+        "id": 185,
+        "ar": "ما هو الفريق الأكثر فوزاً بالدوري الإنجليزي؟",
+        "en": "Which team has won the most Premier League titles?",
+        "ans_ar": "مانشستر يونايتد",
+        "ans_en": "Manchester United"
+    },
+    {
+        "id": 186,
+        "ar": "كم هدفاً سجل مارادونا في مسيرته الدولية؟",
+        "en": "How many goals did Maradona score in his international career?",
+        "ans_ar": "34 هدفاً",
+        "ans_en": "34 goals"
+    },
+    {
+        "id": 187,
+        "ar": "ما هو المنتخب الملقب بـ 'المانشافت'؟",
+        "en": "Which national team is nicknamed 'Die Mannschaft'?",
+        "ans_ar": "ألمانيا",
+        "ans_en": "Germany"
+    },
+    {
+        "id": 188,
+        "ar": "من هو اللاعب الملقب بـ 'زوزو' أو 'زيزو'؟",
+        "en": "Who is the player nicknamed 'Zizou'?",
+        "ans_ar": "زين الدين زيدان",
+        "ans_en": "Zinedine Zidane"
+    },
+    {
+        "id": 189,
+        "ar": "ما هي البطولة التي يشارك فيها الدوري الأوروبي؟",
+        "en": "What is the tournament the Europa League participates in?",
+        "ans_ar": "بطولات الأندية الأوروبية",
+        "ans_en": "European club competitions"
+    },
+    {
+        "id": 190,
+        "ar": "كم عدد الفرق في دوري أبطال أوروبا (نظام المجموعات القديم)؟",
+        "en": "How many teams in the Champions League (old group stage)?",
+        "ans_ar": "32 فريقاً",
+        "ans_en": "32 teams"
+    },
+    {
+        "id": 191,
+        "ar": "ما اسم الكرة المستخدمة في الدوري الإنجليزي؟",
+        "en": "What is the name of the ball used in the Premier League?",
+        "ans_ar": "نايكي (شركة)",
+        "ans_en": "Nike (brand)"
+    },
+    {
+        "id": 192,
+        "ar": "من هو النادي الإيطالي الذي يطلق عليه 'السيدة العجوز'؟",
+        "en": "Which Italian club is called 'The Old Lady'?",
+        "ans_ar": "يوفنتوس",
+        "ans_en": "Juventus"
+    },
+    {
+        "id": 193,
+        "ar": "ما اسم اللاعب الذي لقب بـ 'الأسطورة' بيليه؟",
+        "en": "What is the name of the player nicknamed 'The Legend' Pelé?",
+        "ans_ar": "إدسون أرانتس دو ناسيمنتو",
+        "ans_en": "Edson Arantes do Nascimento"
+    },
+    {
+        "id": 194,
+        "ar": "ما هو الفريق الذي فاز بأول نسخة من دوري أبطال أوروبا؟",
+        "en": "Which team won the first edition of the Champions League?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 195,
+        "ar": "ماذا تعني كلمة 'ديربي'؟",
+        "en": "What does the word 'derby' mean?",
+        "ans_ar": "مباراة بين غريمين محليين",
+        "ans_en": "Match between local rivals"
+    },
+    {
+        "id": 196,
+        "ar": "كم مرة فازت إسبانيا بكأس العالم؟",
+        "en": "How many times has Spain won the World Cup?",
+        "ans_ar": "مرة واحدة",
+        "ans_en": "1 time"
+    },
+    {
+        "id": 197,
+        "ar": "من هو اللاعب الملقب بـ 'الرسام'؟",
+        "en": "Which player is nicknamed 'The Painter'?",
+        "ans_ar": "أندريس إنييستا",
+        "ans_en": "Andrés Iniesta"
+    },
+    {
+        "id": 198,
+        "ar": "ما هي الدولة التي استضافت كأس العالم 1994؟",
+        "en": "Which country hosted the 1994 World Cup?",
+        "ans_ar": "الولايات المتحدة الأمريكية",
+        "ans_en": "USA"
+    },
+    {
+        "id": 199,
+        "ar": "ما اسم المدرب الذي فاز بكأس العالم 2022 مع الأرجنتين؟",
+        "en": "Who is the manager who won the 2022 World Cup with Argentina?",
+        "ans_ar": "ليونيل سكالوني",
+        "ans_en": "Lionel Scaloni"
+    },
+    {
+        "id": 200,
+        "ar": "هل كرة القدم رياضة ممتعة؟",
+        "en": "Is football an enjoyable sport?",
+        "ans_ar": "بالتأكيد نعم",
+        "ans_en": "Definitely yes"
+    }
+]

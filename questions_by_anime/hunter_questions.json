@@ -1,0 +1,960 @@
+{
+  "anime": "Hunter x Hunter",
+  "key": "hunter",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "من هو بطل القصة الرئيسي الذي يطمح للعثور على والده والصيرورة صياداً؟",
+      "questionText_en": "Who is the main protagonist aiming to find his father and become a Hunter?",
+      "options_ar": [
+        "غون فريكس",
+        "كيلوا زولديك",
+        "كورابيكا",
+        "ليوريو"
+      ],
+      "options_en": [
+        "Gon Freecss",
+        "Killua Zoldyck",
+        "Kurapika",
+        "Leorio"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "إلى أي عائلة مشهورة من القتلة المأجورين ينتمي كيلوا؟",
+      "questionText_en": "Which famous family of assassins does Killua belong to?",
+      "options_ar": [
+        "عائلة زولديك",
+        "عائلة فريكس",
+        "عائلة كورتا",
+        "عائلة لوسيلفر"
+      ],
+      "options_en": [
+        "Zoldyck Family",
+        "Freecss Family",
+        "Kurta Family",
+        "Lucilfer Family"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "ما هو الهدف الأساسي لكورابيكا طوال السلسلة؟",
+      "questionText_en": "What is Kurapika's primary objective throughout the series?",
+      "options_ar": [
+        "الانتقام لعشيرته من جماعة الشبح",
+        "أن يصبح طبيباً ثرياً",
+        "العثور على والده",
+        "الفوز في حلبة السماء"
+      ],
+      "options_en": [
+        "Avenging his clan from the Phantom Troupe",
+        "Becoming a wealthy doctor",
+        "Finding his father",
+        "Winning in Heavens Arena"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما هي المهنة أو الهدف الذي يسعى ليوريو لتحقيقه ليساعد الفقراء مجاناً؟",
+      "questionText_en": "What profession or goal does Leorio strive to achieve?",
+      "options_ar": [
+        "أن يصبح طبيباً",
+        "أن يصبح صائد جوائز",
+        "أن يصبح سياسياً",
+        "أن يصبح خبيراً في الآثار"
+      ],
+      "options_en": [
+        "To become a doctor",
+        "To become a bounty hunter",
+        "To become a politician",
+        "To become an archaeologist"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "ما اسم الطاقة الحيوية أو الهالة الروحية التي يرتكز عليها نظام القوة في الأنمي؟",
+      "questionText_en": "What is the name of the life energy or aura system in the series?",
+      "options_ar": [
+        "الرين (النين - Nen)",
+        "التشاكرا",
+        "الرياتسو",
+        "الهاكي"
+      ],
+      "options_en": [
+        "Nen",
+        "Chakra",
+        "Reiatu",
+        "Haki"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "ما هو نوع النين (Nen Type) الخاص بـ غون فريكس بناءً على اختبار تدفق الماء؟",
+      "questionText_en": "What is Gon Freecss's Nen type?",
+      "options_ar": [
+        "التعزيز (Enhancement)",
+        "التحويل (Transmutation)",
+        "التجسيد (Conjuration)",
+        "التخصص (Specialization)"
+      ],
+      "options_en": [
+        "Enhancement",
+        "Transmutation",
+        "Conjuration",
+        "Specialization"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "ما هي المادة أو الطاقة التي يحول كيلوا هالة النين الخاصة به إليها؟",
+      "questionText_en": "What substance or energy does Killua transmute his aura into?",
+      "options_ar": [
+        "الكهرباء",
+        "النار",
+        "الجليد",
+        "السم المتفجر"
+      ],
+      "options_en": [
+        "Electricity",
+        "Fire",
+        "Ice",
+        "Explosive poison"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "ما هو نوع النين الذي يتحول إليه كورابيكا عندما تصبح عيناه قرمزيتين؟",
+      "questionText_en": "What Nen type does Kurapika switch to when his eyes turn scarlet?",
+      "options_ar": [
+        "التخصص (Specialization)",
+        "البعث (Emission)",
+        "التحكم (Manipulation)",
+        "التعزيز"
+      ],
+      "options_en": [
+        "Specialization",
+        "Emission",
+        "Manipulation",
+        "Enhancement"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما هو رقم بطاقة غون كاملا في اختبار الصيادين الأول الذي خاضه؟",
+      "questionText_en": "What was Gon's examinee number in his first Hunter Exam?",
+      "options_ar": [
+        "405",
+        "99",
+        "44",
+        "404"
+      ],
+      "options_en": [
+        "405",
+        "99",
+        "44",
+        "404"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "ما هو رقم بطاقة كيلوا في اختبار الصيادين الأول (الذي رسب فيه لاحقاً)؟",
+      "questionText_en": "What was Killua's examinee number in his first Hunter Exam?",
+      "options_ar": [
+        "99",
+        "405",
+        "44",
+        "301"
+      ],
+      "options_en": [
+        "99",
+        "405",
+        "44",
+        "301"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "ما هو رقم بطاقة الساحر هيسوكا في اختبار الصيادين؟",
+      "questionText_en": "What was Hisoka's examinee number in the Hunter Exam?",
+      "options_ar": [
+        "44",
+        "99",
+        "405",
+        "100"
+      ],
+      "options_en": [
+        "44",
+        "99",
+        "405",
+        "100"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "من هو رئيس جمعية الصيادين الأسطوري الذي أدار اختبارات واجه نمل الكيميرا؟",
+      "questionText_en": "Who is the legendary Chairman of the Hunter Association?",
+      "options_ar": [
+        "إسحاق نيتيرو",
+        "جين فريكس",
+        "باريستون",
+        "سيلفيا زولديك"
+      ],
+      "options_en": [
+        "Isaac Netero",
+        "Ging Freecss",
+        "Pariston",
+        "Silva Zoldyck"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "ما اسم الجبل المخيف والمغلق الذي تقع فيه ملكية وعقارات عائلة زولديك؟",
+      "questionText_en": "What is the name of the mountain where the Zoldyck estate is located?",
+      "options_ar": [
+        "جبل كوكورو",
+        "جبل فوجي",
+        "جبل ناتاغومو",
+        "جبل الضباب الأكبر"
+      ],
+      "options_en": [
+        "Kukuroo Mountain",
+        "Mt. Fuji",
+        "Mt. Natagumo",
+        "Great Mist Mountain"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما اسم قدرة هيسوكا التي تمزج بين خصائص المطاط واللك؟",
+      "questionText_en": "What is the name of Hisoka's Nen ability that mimics rubber and gum?",
+      "options_ar": [
+        "بانجي غام (Bungee Gum)",
+        "نسيج الخداع",
+        "الأوراق القاتلة",
+        "الهالة الورودية"
+      ],
+      "options_en": [
+        "Bungee Gum",
+        "Texture Surprise",
+        "Deadly Cards",
+        "Pink Aura"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما اسم اللعبة النادرة والخطيرة على جهاز الكونسول التي دخلها غون وكيلوا؟",
+      "questionText_en": "What is the name of the dangerous console game Gon and Killua entered?",
+      "options_ar": [
+        "جزيرة الطمع (Greed Island)",
+        "العالم المظلم",
+        "متاهة الصيادين",
+        "مغامرة النين المطلقة"
+      ],
+      "options_en": [
+        "Greed Island",
+        "Dark World",
+        "Hunter Maze",
+        "Ultimate Nen Adventure"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "من هو المصمم والمنشئ الأساسي للعبة جزيرة الطمع ووالد غون؟",
+      "questionText_en": "Who is the main creator of Greed Island and Gon's father?",
+      "options_ar": [
+        "جين فريكس",
+        "دون فريكس",
+        "كايتو",
+        "رايزر"
+      ],
+      "options_en": [
+        "Ging Freecss",
+        "Don Freecss",
+        "Kite",
+        "Razor"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما اسم فصيلة الحشرات أو الكائنات المتحولة التي هددت البشرية بالالتهام والتطور؟",
+      "questionText_en": "What is the name of the mutated insect species that threatened humanity?",
+      "options_ar": [
+        "نمل الكيميرا (Chimera Ants)",
+        "شياطين الطفيليات",
+        "الوحوش الملعونة",
+        "جراد البعد المظلم"
+      ],
+      "options_en": [
+        "Chimera Ants",
+        "Cursed Beasts",
+        "Parasite Demons",
+        "Dark Dimension Locusts"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "ما اسم ملك نمل الكيميرا المطلق الذي امتلك قوة لا تقهر؟",
+      "questionText_en": "What is the name of the absolute Chimera Ant King?",
+      "options_ar": [
+        "ميرويم",
+        "نيفيربيتو",
+        "شايا بوف",
+        "منتوتويوبي"
+      ],
+      "options_en": [
+        "Meruem",
+        "Neferpitou",
+        "Shaiapouf",
+        "Menthuthuyoupi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "ما اسم الفتاة العمياء البارعة في لعبة الغونغي (Gungi) والتي غيرت قلب الملك ميرويم؟",
+      "questionText_en": "What is the name of the blind Gungi champion who moved King Meruem's heart?",
+      "options_ar": [
+        "كوموغي",
+        "بامو",
+        "اللوكا",
+        "بونزو"
+      ],
+      "options_en": [
+        "Komugi",
+        "Palm",
+        "Alluka",
+        "Ponzu"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "من هو زعيم وعقل جماعة الشبح (عصابة العنكبوت - Genei Ryodan)؟",
+      "questionText_en": "Who is the leader and mastermind of the Phantom Troupe?",
+      "options_ar": [
+        "كورولو لوسيلفر",
+        "يوفو_غين",
+        "فييتان",
+        "شالنارك"
+      ],
+      "options_en": [
+        "Chrollo Lucilfer",
+        "Uvogin",
+        "Feitan",
+        "Shalnark"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "من هو فرد عائلة زولديك الغامض الذي يحمل كياناً يحقق الأمنيات (نانيكا) وطلب كيلوا مساعدته؟",
+      "questionText_en": "Which Zoldyck family member holds a wish-granting entity (Nanika)?",
+      "options_ar": [
+        "اللوكا زولديك",
+        "إيلومي زولديك",
+        "ميلوكي زولديك",
+        "كالوتو زولديك"
+      ],
+      "options_en": [
+        "Alluka Zoldyck",
+        "Illumi Zoldyck",
+        "Milluki Zoldyck",
+        "Kalluto Zoldyck"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "ما اسم هجوم غون الشهير المرتكز على لعبة (حجر، ورقة، مقص)؟",
+      "questionText_en": "What is the name of Gon's signature attack based on Rock-Paper-Scissors?",
+      "options_ar": [
+        "جاجانكين (Jajanken)",
+        "تنفس الشمس",
+        "القبضة المتفجرة",
+        "الرين المدمر"
+      ],
+      "options_en": [
+        "Jajanken",
+        "Sun Breath",
+        "Explosive Fist",
+        "Destructive Ren"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما السلاح التقليدي الذي كان غون يستخدمه في بداية الأنمي واختبار الصيادين؟",
+      "questionText_en": "What traditional weapon did Gon use at the start of the series?",
+      "options_ar": [
+        "صنارة صيد السمك",
+        "خنجر مسموم",
+        "سيف خشبي",
+        "حبل طاقة"
+      ],
+      "options_en": [
+        "Fishing rod",
+        "Poisonous dagger",
+        "Wooden sword",
+        "Energy rope"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "ما هو الشيء أو السلاح المعدني الثقيل الذي استخدمه كيلوا لتوجيه ضرباته وصعقاته؟",
+      "questionText_en": "What heavy metal weapon did Killua use to deliver electricity and strikes?",
+      "options_ar": [
+        "اليويو (Yo-yos)",
+        "المخالب الحديدية",
+        "السكاكين الطائرة",
+        "سلاسل مستدعاة"
+      ],
+      "options_en": [
+        "Yo-yos",
+        "Iron claws",
+        "Throwing knives",
+        "Conjured chains"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "من هو الأستاذ النحيل بنظارات الذي علم غون وكيلوا المبادئ الأساسية الأربعة للنين في برج السماء؟",
+      "questionText_en": "Who trained Gon and Killua in the basics of Nen at Heavens Arena?",
+      "options_ar": [
+        "وينغ (Wing)",
+        "بسكويت كروغر",
+        "كايتو",
+        "ساتوتز"
+      ],
+      "options_en": [
+        "Wing",
+        "Biscuit Krueger",
+        "Kite",
+        "Satotz"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "من هي الخبيرة والصيادة المظهرها طفولي لكن قوتها مرعبة والتي دربت البطلين في جزيرة الطمع؟",
+      "questionText_en": "Who is the muscular pro-Hunter with a child-like form who trained them in Greed Island?",
+      "options_ar": [
+        "بسكويت كروغر (بيسكي)",
+        "بامو",
+        "شيزوكو",
+        "باكونودا"
+      ],
+      "options_en": [
+        "Biscuit Krueger (Bisky)",
+        "Palm",
+        "Shizuko",
+        "Pakunoda"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما اسم البرج الشهير المكون من مئات الطوابق المخصص للقتال وجني الأموال؟",
+      "questionText_en": "What is the name of the massive fighting tournament arena skyscraper?",
+      "options_ar": [
+        "برج أو حلبة السماء (Heavens Arena)",
+        "برج الخداع",
+        "برج الجحيم المالي",
+        "حلبة النين العالمية"
+      ],
+      "options_en": [
+        "Heavens Arena",
+        "Trick Tower",
+        "Financial Hell Tower",
+        "Global Nen Arena"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "من هي عضوة جماعة الشبح التي تمتلك قدرة على قراءة الذاكرة بمجرد اللمس؟",
+      "questionText_en": "Which Phantom Troupe member has the ability to read memories by touch?",
+      "options_ar": [
+        "باكونودا",
+        "ماتشي",
+        "شيزوكو",
+        "كورابيكا"
+      ],
+      "options_en": [
+        "Pakunoda",
+        "Machi",
+        "Shizuku",
+        "Pakunoda"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "من هي عضوة عصابة العنكبوت التي تستخدم خيوط النين الحادة والخفية للخياطة والقتل؟",
+      "questionText_en": "Which Phantom Troupe member uses razor-sharp Nen threads?",
+      "options_ar": [
+        "ماتشي",
+        "باكونودا",
+        "شيزوكو",
+        "بامو"
+      ],
+      "options_en": [
+        "Machi",
+        "Pakunoda",
+        "Shizuku",
+        "Palm"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "من هو أول حارس ملكي وُلد للملك ميرويم، ويمتلك مظهر قطة وقام بقطع ذراع غون وكايتو؟",
+      "questionText_en": "Who is the cat-like first Royal Guard who severed Kite's arm?",
+      "options_ar": [
+        "نيفيربيتو (بيتو)",
+        "شايا بوف",
+        "منتوتويوبي",
+        "زايزان"
+      ],
+      "options_en": [
+        "Neferpitou (Pitou)",
+        "Shaiapouf",
+        "Menthuthuyoupi",
+        "Zazan"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "أي حارس ملكي يتميز بالولاء المفرط والعزف على الكمان وقدرة التجزؤ لنسخ صغيرة؟",
+      "questionText_en": "Which Royal Guard plays a violin-like aura and can split into micro clones?",
+      "options_ar": [
+        "شايا بوف (بوف)",
+        "نيفيربيتو",
+        "منتوتويوبي",
+        "ميرويم"
+      ],
+      "options_en": [
+        "Shaiapouf (Pouf)",
+        "Neferpitou",
+        "Menthuthuyoupi",
+        "Meruem"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "من هو الحارس الملكي ذو البشرة الحمراء والضخم الذي يغير شكل جسده بناء على الغضب؟",
+      "questionText_en": "Who is the massive red-skinned Royal Guard who shapes his body from rage?",
+      "options_ar": [
+        "منتوتويوبي (يوبي)",
+        "شايا بوف",
+        "نيفيربيتو",
+        "رايزر"
+      ],
+      "options_en": [
+        "Menthuthuyoupi (Youpi)",
+        "Shaiapouf",
+        "Neferpitou",
+        "Razor"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "من هو الصياد تلميذ جين فريكس الذي التقى بـ غون في طفولته واستخدم سلاح السلوت المجنون؟",
+      "questionText_en": "Who is the Hunter and Ging's student who saved young Gon and wields Crazy Slots?",
+      "options_ar": [
+        "كايتو (Kite)",
+        "وينغ",
+        "موريل",
+        "نوفر"
+      ],
+      "options_en": [
+        "Kite",
+        "Wing",
+        "Morel",
+        "Knov"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما السلاح المخصص الذي جسده كورابيكا بالنين على يده اليمنى؟",
+      "questionText_en": "What specific weapon did Kurapika conjure on his right hand?",
+      "options_ar": [
+        "السلاسل (Chains)",
+        "السيوف المزدوجة",
+        "قنابل النين",
+        "كتاب التعاويذ"
+      ],
+      "options_en": [
+        "Chains",
+        "Dual Swords",
+        "Nen Bombs",
+        "Spell Book"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "ما هو الشرط الصارم والقاتل الذي وضعه كورابيكا لاستخدام قدرة 'سجن السلاسل'؟",
+      "questionText_en": "What extreme condition did Kurapika place on his 'Chain Jail' ability?",
+      "options_ar": [
+        "لا تستخدم إلا ضد أعضاء جماعة الشبح فقط",
+        "لا تستخدم إلا في الليل",
+        "تستهلك كل عمره في دقيقة",
+        "لا تستخدم إلا ضد مستخدمي التعزيز"
+      ],
+      "options_en": [
+        "Can only be used against Phantom Troupe members",
+        "Can only be used at night",
+        "Consumes his entire lifespan in a minute",
+        "Can only be used against Enhancers"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "ما هي العقوبة التي سيتلقاها كورابيكا فوراً إذا كسر شرط سلاسله واستخدمها ضد شخص عادي؟",
+      "questionText_en": "What penalty will Kurapika suffer if he breaks his chain rule?",
+      "options_ar": [
+        "الموت الفوري عبر نصل الحكم على قلبه",
+        "فقدان النين للأبد",
+        "العمى المطلق",
+        "التحول إلى وحش كيميرا"
+      ],
+      "options_en": [
+        "Instant death via Judgment Chain on his heart",
+        "Permanent loss of Nen",
+        "Absolute blindness",
+        "Turning into a Chimera ant"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "من هو شقيق كيلوا الأكبر الذي يتحكم بالآخرين عبر إبر النين ولديه علاقة عمل مع هيسوكا؟",
+      "questionText_en": "Who is Killua's older brother who manipulates people via Nen needles?",
+      "options_ar": [
+        "إيلومي زولديك",
+        "ميلوكي زولديك",
+        "سيلفا زولديك",
+        "زينو زولديك"
+      ],
+      "options_en": [
+        "Illumi Zoldyck",
+        "Milluki Zoldyck",
+        "Silva Zoldyck",
+        "Zeno Zoldyck"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "من هو جد كيلوا، العجوز القوي صاحب هالة التنين المدمرة (دراجون دايف)؟",
+      "questionText_en": "Who is Killua's grandfather, the master of the Dragon Dive technique?",
+      "options_ar": [
+        "زينو زولديك",
+        "سيلفا زولديك",
+        "ماها زولديك",
+        "إيلومي"
+      ],
+      "options_en": [
+        "Zeno Zoldyck",
+        "Silva Zoldyck",
+        "Maha Zoldyck",
+        "Illumi"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "من هو والد كيلوا، قائد العائلة الضخم الذي خاض مواجهات ضد كورولو؟",
+      "questionText_en": "Who is Killua's father, the imposing current head of the family?",
+      "options_ar": [
+        "سيلفا زولديك",
+        "زينو زولديك",
+        "إيلومي",
+        "جين"
+      ],
+      "options_en": [
+        "Silva Zoldyck",
+        "Zeno Zoldyck",
+        "Illumi",
+        "Ging"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "ما هي القاعدة الذهبية للمرحلة الأخيرة في اختبار الصيادين لـ غون؟",
+      "questionText_en": "What was the rule of the final phase tournament in Gon's Hunter Exam?",
+      "options_ar": [
+        "الفوز بإجبار الخصم على الاستسلام ويُمنع القتل",
+        "القتال حتى الموت",
+        "جمع شارات الخصوم",
+        "حل لغز البرج في ساعة"
+      ],
+      "options_en": [
+        "Win by making the opponent surrender; killing is banned",
+        "Fight to the death",
+        "Collect opponent badges",
+        "Solve the tower puzzle in an hour"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "ما اسم الهيئة الاستشارية المكونة من 12 صياداً نخبوياً اختارهم نيتيرو لإدارة الجمعية؟",
+      "questionText_en": "What is the name of the 12 elite Hunters chosen by Netero?",
+      "options_ar": [
+        "البروج (The Zodiacs)",
+        "مجلس الأقمار",
+        "منظمة العشرة العظام",
+        "قادة العنكبوت"
+      ],
+      "options_en": [
+        "The Zodiacs",
+        "The Moon Council",
+        "The Ten Dons",
+        "Spider Leaders"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "أي رمز من رموز البروج الـ 12 كان يمثله جين فريكس قبل استقالته؟",
+      "questionText_en": "Which Zodiac sign did Ging Freecss represent?",
+      "options_ar": [
+        "الخنزير (Boar)",
+        "الفأر",
+        "التنين",
+        "النمر"
+      ],
+      "options_en": [
+        "Boar",
+        "Rat",
+        "Dragon",
+        "Tiger"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم المدينة الضخمة الشهيرة التي أقيم فيها المزاد العلني السري واشتبكت فيها العصابات؟",
+      "questionText_en": "What is the name of the city where the underground auction took place?",
+      "options_ar": [
+        "مدينة يوركشين (Yorknew City)",
+        "مدينة الحلبة",
+        "جزيرة الحوت",
+        "جمهورية بادوكيا"
+      ],
+      "options_en": [
+        "Yorknew City",
+        "Arena City",
+        "Whale Island",
+        "Padokia Republic"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "ما هي تقنية النين الفرعية (Zetsu) المستخدمة لإخفاء الهالة بالكامل وتتبع الأهداف؟",
+      "questionText_en": "What Nen technique completely suppresses aura flow to hide one's presence?",
+      "options_ar": [
+        "زيتسو (Zetsu)",
+        "تين",
+        "رين",
+        "هاتسو"
+      ],
+      "options_en": [
+        "Zetsu",
+        "Ten",
+        "Ren",
+        "Hatsu"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما هي التقنية التي تركز النين في العينين لرؤية الأشياء المخفية بقدرة (In)؟",
+      "questionText_en": "What technique focuses Nen into the eyes to see concealed objects?",
+      "options_ar": [
+        "غيو (Gyo)",
+        "كو",
+        "كين",
+        "إين"
+      ],
+      "options_en": [
+        "Gyo",
+        "Ko",
+        "Ken",
+        "In"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "ما اسم قدرة كيلوا الفائقة والبرق السريع التي تجعل حركات جسده آلية وبسرعة فائقة؟",
+      "questionText_en": "What is Killua's ultimate lightning speed technique?",
+      "options_ar": [
+        "السرعة الإلهية (Godspeed / Kanmuru)",
+        "الرعد القاطع",
+        "تخطي الزمن",
+        "طور النمل الصاعق"
+      ],
+      "options_en": [
+        "Godspeed (Kanmuru)",
+        "Lightning Blade",
+        "Time Skip",
+        "Thunder Ant Mode"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "ما اسم قدرة رئيس الجمعية نيتيرو المطلقة والمدمرة ذات الأيدي الذهبية الوفيرة؟",
+      "questionText_en": "What is the name of Netero's ultimate multi-armed Nen ability?",
+      "options_ar": [
+        "بوداسف غوانين ذو الـ 100 نوع",
+        "تنين النين العظيم",
+        "القبضة الصفرية المتفجرة",
+        "ختم الروح الأبدي"
+      ],
+      "options_en": [
+        "100-Type Guanyin Bodhisattva",
+        "Great Nen Dragon",
+        "Zero Absolute Fist",
+        "Eternal Soul Seal"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "من هو اللاعب الملقب بـ 'المفجر' (The Bomber) الذي أرعب اللاعبين في جزيرة الطمع؟",
+      "questionText_en": "Who is the player known as 'The Bomber' in Greed Island?",
+      "options_ar": [
+        "غينثرو (Genthru)",
+        "رايزر",
+        "غورينو",
+        "تسيزجيرا"
+      ],
+      "options_en": [
+        "Genthru",
+        "Razor",
+        "Goreinu",
+        "Tsezguerra"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "كم عدد البطاقات المخصصة ذات الأرقام المحددة (Specified Slot Cards) المطلوبة للفوز باللعبة؟",
+      "questionText_en": "How many Specified Slot Cards are required to win Greed Island?",
+      "options_ar": [
+        "100",
+        "50",
+        "99",
+        "400"
+      ],
+      "options_en": [
+        "100",
+        "50",
+        "99",
+        "400"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "من أين جاءت ملكة نمل الكيميرا في الأصل قبل وصولها لشواطئ العالم البشري؟",
+      "questionText_en": "Where did the Chimera Ant Queen originate from?",
+      "options_ar": [
+        "القارة المظلمة (Dark Continent)",
+        "جزيرة الطمع",
+        "أعماق برج السماء",
+        "بحر غيدو الملعون"
+      ],
+      "options_en": [
+        "Dark Continent",
+        "Greed Island",
+        "Heavens Arena depths",
+        "Cursed Gido Sea"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

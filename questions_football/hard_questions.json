@@ -1,0 +1,702 @@
+[
+    {
+        "id": 201,
+        "ar": "ما هو الفريق الوحيد الذي فاز بدوري أبطال أوروبا في أول 5 نسخ متتالية؟",
+        "en": "Which is the only team to have won the European Cup in its first 5 consecutive editions?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 202,
+        "ar": "من هو اللاعب صاحب أكبر عدد من الأهداف في نسخة واحدة من كأس العالم؟",
+        "en": "Who holds the record for the most goals in a single World Cup tournament?",
+        "ans_ar": "جاست فونتين (13 هدفاً)",
+        "ans_en": "Just Fontaine (13 goals)"
+    },
+    {
+        "id": 203,
+        "ar": "ما هو المنتخب الذي خسر نهائي كأس العالم 3 مرات دون أن يفوز باللقب؟",
+        "en": "Which national team has lost the World Cup final 3 times without winning the title?",
+        "ans_ar": "هولندا",
+        "ans_en": "Netherlands"
+    },
+    {
+        "id": 204,
+        "ar": "من هو اللاعب الذي سجل في 4 نسخ مختلفة من كأس العالم؟",
+        "en": "Which player has scored in 4 different World Cup tournaments?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 205,
+        "ar": "ما هو النادي الذي فاز بـ 'الخماسية' في عام واحد تحت قيادة هانزي فليك؟",
+        "en": "Which club won the 'Sextuple' in one year under Hansi Flick?",
+        "ans_ar": "بايرن ميونخ",
+        "ans_en": "Bayern Munich"
+    },
+    {
+        "id": 206,
+        "ar": "من هو اللاعب الذي فاز بـ 'الكرة الذهبية' كلاعب في الدوري الإنجليزي آخر مرة قبل 2008؟",
+        "en": "Who was the last player to win the Ballon d'Or playing in the Premier League before 2008?",
+        "ans_ar": "مايكل أوين",
+        "ans_en": "Michael Owen"
+    },
+    {
+        "id": 207,
+        "ar": "ما هو المنتخب الذي فاز بلقب يورو 2004؟",
+        "en": "Which national team won the UEFA Euro 2004?",
+        "ans_ar": "اليونان",
+        "ans_en": "Greece"
+    },
+    {
+        "id": 208,
+        "ar": "من هو المدرب الذي قاد منتخب إيطاليا للفوز بكأس العالم 2006؟",
+        "en": "Which manager led Italy to win the 2006 World Cup?",
+        "ans_ar": "مارتشيلو ليبي",
+        "ans_en": "Marcello Lippi"
+    },
+    {
+        "id": 209,
+        "ar": "ما هو النادي الذي يطلق عليه لقب 'الروخي بلانكوس'؟",
+        "en": "Which club is nicknamed 'Los Rojiblancos'?",
+        "ans_ar": "أتلتيكو مدريد",
+        "ans_en": "Atlético Madrid"
+    },
+    {
+        "id": 210,
+        "ar": "من هو الهداف التاريخي لبطولة كأس أمم أوروبا؟",
+        "en": "Who is the all-time top scorer of the UEFA European Championship?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 211,
+        "ar": "ما هو المنتخب الذي فاز بأول بطولة كأس عالم للسيدات عام 1991؟",
+        "en": "Which national team won the first Women's World Cup in 1991?",
+        "ans_ar": "الولايات المتحدة",
+        "ans_en": "USA"
+    },
+    {
+        "id": 212,
+        "ar": "كم عدد المرات التي فاز فيها بيليه بكأس العالم؟",
+        "en": "How many times did Pelé win the World Cup?",
+        "ans_ar": "3 مرات",
+        "ans_en": "3 times"
+    },
+    {
+        "id": 213,
+        "ar": "من هو اللاعب الذي لعب لأندية برشلونة وريال مدريد وإنتر ميلان؟",
+        "en": "Which player played for Barcelona, Real Madrid, and Inter Milan?",
+        "ans_ar": "رونالدو نازاريو",
+        "ans_en": "Ronaldo Nazario"
+    },
+    {
+        "id": 214,
+        "ar": "ما اسم الملعب الذي استضاف نهائي كأس العالم 1950 (ماراكانا)؟",
+        "en": "What is the name of the stadium that hosted the 1950 World Cup final (Maracanã)?",
+        "ans_ar": "ماراكانا",
+        "ans_en": "Maracanã"
+    },
+    {
+        "id": 215,
+        "ar": "من هو النادي الإيطالي الذي لم يهبط أبداً إلى الدرجة الثانية؟",
+        "en": "Which Italian club has never been relegated to Serie B?",
+        "ans_ar": "إنتر ميلان",
+        "ans_en": "Inter Milan"
+    },
+    {
+        "id": 216,
+        "ar": "ما هو اللاعب الذي فاز بـ 3 دوري أبطال أوروبا مع 3 أندية مختلفة؟",
+        "en": "Which player won 3 Champions League titles with 3 different clubs?",
+        "ans_ar": "كلارنس سيدورف",
+        "ans_en": "Clarence Seedorf"
+    },
+    {
+        "id": 217,
+        "ar": "ما هو الفريق الذي يلقب بـ 'الذئاب' (Giallorossi) في إيطاليا؟",
+        "en": "Which team is nicknamed 'Giallorossi' in Italy?",
+        "ans_ar": "روما",
+        "ans_en": "Roma"
+    },
+    {
+        "id": 218,
+        "ar": "من هو اللاعب الذي سجل هدف الفوز في نهائي كأس العالم 1990؟",
+        "en": "Who scored the winning goal in the 1990 World Cup final?",
+        "ans_ar": "أندرياس بريمه",
+        "ans_en": "Andreas Brehme"
+    },
+    {
+        "id": 219,
+        "ar": "ما هو الرقم القياسي لعدد الأهداف في موسم واحد في الدوري الإسباني؟",
+        "en": "What is the record for the most goals in a single La Liga season?",
+        "ans_ar": "50 هدفاً (ليونيل ميسي)",
+        "ans_en": "50 goals (Lionel Messi)"
+    },
+    {
+        "id": 220,
+        "ar": "من هو الحارس الذي حافظ على نظافة شباكه لأطول فترة في الدوري الإنجليزي؟",
+        "en": "Which goalkeeper kept a clean sheet for the longest time in the Premier League?",
+        "ans_ar": "إدوين فان دير سار",
+        "ans_en": "Edwin van der Sar"
+    },
+    {
+        "id": 221,
+        "ar": "ما هو أول منتخب آسيوي يصل إلى نصف نهائي كأس العالم؟",
+        "en": "What is the first Asian national team to reach the World Cup semi-finals?",
+        "ans_ar": "كوريا الجنوبية",
+        "ans_en": "South Korea"
+    },
+    {
+        "id": 222,
+        "ar": "من هو اللاعب الذي فاز بأكبر عدد من الألقاب في التاريخ؟",
+        "en": "Which player has won the most titles in history?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 223,
+        "ar": "ما هو الفريق الذي خسر نهائي دوري أبطال أوروبا 2005 بعد التقدم 3-0؟",
+        "en": "Which team lost the 2005 Champions League final after leading 3-0?",
+        "ans_ar": "ميلان",
+        "ans_en": "AC Milan"
+    },
+    {
+        "id": 224,
+        "ar": "من هو المدرب الذي حقق لقب الدوري الإنجليزي مع ليستر سيتي؟",
+        "en": "Which manager won the Premier League title with Leicester City?",
+        "ans_ar": "كلاوديو رانييري",
+        "ans_en": "Claudio Ranieri"
+    },
+    {
+        "id": 225,
+        "ar": "ما هي الجنسية التي تمتلك أكبر عدد من الفائزين بالكرة الذهبية؟",
+        "en": "Which nationality has the most Ballon d'Or winners?",
+        "ans_ar": "الأرجنتين (ميسي)",
+        "ans_en": "Argentina (Messi)"
+    },
+    {
+        "id": 226,
+        "ar": "من هو الهداف التاريخي لدوري أبطال أوروبا دون احتساب التصفيات؟",
+        "en": "Who is the all-time top scorer of the Champions League excluding qualifying?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 227,
+        "ar": "كم مرة فاز فريق بايرن ميونخ بدوري أبطال أوروبا؟",
+        "en": "How many times has Bayern Munich won the Champions League?",
+        "ans_ar": "6 مرات",
+        "ans_en": "6 times"
+    },
+    {
+        "id": 228,
+        "ar": "ما هو اللاعب الذي فاز بالكرة الذهبية عام 1999؟",
+        "en": "Which player won the Ballon d'Or in 1999?",
+        "ans_ar": "ريفالدو",
+        "ans_en": "Rivaldo"
+    },
+    {
+        "id": 229,
+        "ar": "من هو اللاعب الذي سجل هدفين في نهائي كأس العالم 2002؟",
+        "en": "Which player scored two goals in the 2002 World Cup final?",
+        "ans_ar": "رونالدو نازاريو",
+        "ans_en": "Ronaldo Nazario"
+    },
+    {
+        "id": 230,
+        "ar": "ما اسم ملعب نادي بنفيكا البرتغالي؟",
+        "en": "What is the name of Benfica's stadium?",
+        "ans_ar": "استاد دا لوز",
+        "ans_en": "Estádio da Luz"
+    },
+    {
+        "id": 231,
+        "ar": "ما هو المنتخب الذي فاز بكأس العالم 1954؟",
+        "en": "Which national team won the 1954 World Cup?",
+        "ans_ar": "ألمانيا الغربية",
+        "ans_en": "West Germany"
+    },
+    {
+        "id": 232,
+        "ar": "من هو صاحب أسرع هاتريك في تاريخ الدوري الإنجليزي؟",
+        "en": "Who holds the record for the fastest hat-trick in Premier League history?",
+        "ans_ar": "ساديو ماني",
+        "ans_en": "Sadio Mané"
+    },
+    {
+        "id": 233,
+        "ar": "ماذا يعني مصطلح 'تريكو' (Trequartista)؟",
+        "en": "What does the term 'Trequartista' mean?",
+        "ans_ar": "صانع ألعاب متقدم",
+        "ans_en": "Advanced playmaker"
+    },
+    {
+        "id": 234,
+        "ar": "من هو النادي الأكثر فوزاً بكأس الاتحاد الإنجليزي (FA Cup)؟",
+        "en": "Which club has won the most FA Cups?",
+        "ans_ar": "أرسنال",
+        "ans_en": "Arsenal"
+    },
+    {
+        "id": 235,
+        "ar": "ما هو المنتخب الذي خسر نهائي كأس العالم 1974؟",
+        "en": "Which national team lost the 1974 World Cup final?",
+        "ans_ar": "هولندا",
+        "ans_en": "Netherlands"
+    },
+    {
+        "id": 236,
+        "ar": "من هو اللاعب الذي سجل هدفا في نهائي دوري أبطال أوروبا مع ناديين مختلفين؟",
+        "en": "Which player scored in a Champions League final with two different clubs?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 237,
+        "ar": "ما هي البطولة التي فاز بها منتخب البرتغال عام 2016؟",
+        "en": "What tournament did Portugal win in 2016?",
+        "ans_ar": "يورو 2016",
+        "ans_en": "Euro 2016"
+    },
+    {
+        "id": 238,
+        "ar": "من هو اللاعب الذي فاز بجائزة أفضل لاعب في كأس العالم 1998؟",
+        "en": "Who won the Best Player award in the 1998 World Cup?",
+        "ans_ar": "رونالدو نازاريو",
+        "ans_en": "Ronaldo Nazario"
+    },
+    {
+        "id": 239,
+        "ar": "ما هو النادي الذي يلقب بـ 'نيرازوري'؟",
+        "en": "Which club is nicknamed 'Nerazzurri'?",
+        "ans_ar": "إنتر ميلان",
+        "ans_en": "Inter Milan"
+    },
+    {
+        "id": 240,
+        "ar": "كم عدد بطولات كوبا أمريكا التي فازت بها الأوروغواي؟",
+        "en": "How many Copa América titles has Uruguay won?",
+        "ans_ar": "15 مرة",
+        "ans_en": "15 times"
+    },
+    {
+        "id": 241,
+        "ar": "من هو اللاعب صاحب الرقم القياسي في عدد المشاركات مع ريال مدريد؟",
+        "en": "Who holds the record for most appearances for Real Madrid?",
+        "ans_ar": "راؤول غونزاليس",
+        "ans_en": "Raúl González"
+    },
+    {
+        "id": 242,
+        "ar": "ما هو المنتخب الذي فاز بكأس العالم 1986؟",
+        "en": "Which national team won the 1986 World Cup?",
+        "ans_ar": "الأرجنتين",
+        "ans_en": "Argentina"
+    },
+    {
+        "id": 243,
+        "ar": "من هو المدرب الذي قاد اليونان للفوز بيورو 2004؟",
+        "en": "Which manager led Greece to win Euro 2004?",
+        "ans_ar": "أوتو ريهاجل",
+        "ans_en": "Otto Rehhagel"
+    },
+    {
+        "id": 244,
+        "ar": "ما اسم ملعب نادي ميلان وإنتر؟",
+        "en": "What is the name of the stadium shared by Milan and Inter?",
+        "ans_ar": "سان سيرو",
+        "ans_en": "San Siro"
+    },
+    {
+        "id": 245,
+        "ar": "ما هي الدولة التي استضافت كأس العالم 1974؟",
+        "en": "Which country hosted the 1974 World Cup?",
+        "ans_ar": "ألمانيا الغربية",
+        "ans_en": "West Germany"
+    },
+    {
+        "id": 246,
+        "ar": "من هو اللاعب الذي سجل هدفاً من ركلة حرة في نهائي كأس العالم 1970؟",
+        "en": "Which player scored a free-kick goal in the 1970 World Cup final?",
+        "ans_ar": "بيليه",
+        "ans_en": "Pelé"
+    },
+    {
+        "id": 247,
+        "ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (2016-2018)؟",
+        "en": "Which team won 3 consecutive Champions League titles (2016-2018)?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 248,
+        "ar": "من هو اللاعب صاحب أكبر عدد من 'الأسيست' (تمريرات حاسمة) في تاريخ دوري أبطال أوروبا؟",
+        "en": "Who has the most assists in Champions League history?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 249,
+        "ar": "ماذا تعني كلمة 'كلايسيكو' (El Clásico)؟",
+        "en": "What does the word 'El Clásico' mean?",
+        "ans_ar": "مباراة برشلونة وريال مدريد",
+        "ans_en": "Barcelona vs Real Madrid match"
+    },
+    {
+        "id": 250,
+        "ar": "من هو اللاعب الفائز بجائزة الكرة الذهبية عام 2007؟",
+        "en": "Who won the Ballon d'Or in 2007?",
+        "ans_ar": "كاكا",
+        "ans_en": "Kaká"
+    },
+    {
+        "id": 251,
+        "ar": "ما هو النادي الذي لقب بـ 'فريق القرن'؟",
+        "en": "Which club was named 'Club of the Century'?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 252,
+        "ar": "من هو اللاعب الذي سجل في نهائي كأس العالم 1994؟",
+        "en": "Which player scored in the 1994 World Cup final?",
+        "ans_ar": "لا أحد (انتهت بركلات الترجيح)",
+        "ans_en": "None (ended in a penalty shootout)"
+    },
+    {
+        "id": 253,
+        "ar": "ما هو المنتخب الذي فاز بكأس العالم 1966؟",
+        "en": "Which national team won the 1966 World Cup?",
+        "ans_ar": "إنجلترا",
+        "ans_en": "England"
+    },
+    {
+        "id": 254,
+        "ar": "من هو صاحب الرقم القياسي لأكبر عدد من الأهداف في الدوري الإنجليزي؟",
+        "en": "Who holds the record for the most goals in Premier League history?",
+        "ans_ar": "آلان شيرر",
+        "ans_en": "Alan Shearer"
+    },
+    {
+        "id": 255,
+        "ar": "ما هي المدة الزمنية للشوط الواحد في مباراة كرة قدم الصالات؟",
+        "en": "What is the duration of one half in Futsal?",
+        "ans_ar": "20 دقيقة",
+        "ans_en": "20 minutes"
+    },
+    {
+        "id": 256,
+        "ar": "من هو اللاعب الذي فاز بكأس العالم كلاعب ومدرب؟",
+        "en": "Which player won the World Cup as a player and as a manager?",
+        "ans_ar": "ديدييه ديشامب",
+        "ans_en": "Didier Deschamps"
+    },
+    {
+        "id": 257,
+        "ar": "ما هو النادي الذي يلعب في الدوري الفرنسي بـ 10 ألقاب؟",
+        "en": "Which club playing in Ligue 1 has 10 league titles?",
+        "ans_ar": "باريس سان جيرمان",
+        "ans_en": "Paris Saint-Germain"
+    },
+    {
+        "id": 258,
+        "ar": "من هو اللاعب الذي لقب بـ 'القيصر'؟",
+        "en": "Which player is nicknamed 'Der Kaiser'?",
+        "ans_ar": "فرانتس بيكنباور",
+        "ans_en": "Franz Beckenbauer"
+    },
+    {
+        "id": 259,
+        "ar": "ما اسم ملعب نادي مانشستر سيتي؟",
+        "en": "What is the name of Manchester City's stadium?",
+        "ans_ar": "الاتحاد",
+        "ans_en": "Etihad Stadium"
+    },
+    {
+        "id": 260,
+        "ar": "من هو اللاعب الذي سجل 5 أهداف في مباراة واحدة في دوري الأبطال؟",
+        "en": "Which player scored 5 goals in one Champions League match?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 261,
+        "ar": "ما هو المنتخب الذي فاز بأول كأس أمم آسيا؟",
+        "en": "Which national team won the first AFC Asian Cup?",
+        "ans_ar": "كوريا الجنوبية",
+        "ans_en": "South Korea"
+    },
+    {
+        "id": 262,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2018؟",
+        "en": "Who won the Ballon d'Or in 2018?",
+        "ans_ar": "لوكا مودريتش",
+        "ans_en": "Luka Modrić"
+    },
+    {
+        "id": 263,
+        "ar": "ما هو النادي الذي يلقب بـ 'فيولا'؟",
+        "en": "Which club is nicknamed 'La Viola'?",
+        "ans_ar": "فيورنتينا",
+        "ans_en": "Fiorentina"
+    },
+    {
+        "id": 264,
+        "ar": "من هو اللاعب صاحب أكبر عدد من الأهداف الدولية في التاريخ؟",
+        "en": "Who has the most international goals in history?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 265,
+        "ar": "ما هي الدولة التي استضافت كأس العالم 2002؟",
+        "en": "Which countries hosted the 2002 World Cup?",
+        "ans_ar": "كوريا الجنوبية واليابان",
+        "ans_en": "South Korea and Japan"
+    },
+    {
+        "id": 266,
+        "ar": "من هو اللاعب الفائز بجائزة 'الحذاء الذهبي' في كأس العالم 2014؟",
+        "en": "Who won the Golden Boot in the 2014 World Cup?",
+        "ans_ar": "خاميس رودريغيز",
+        "ans_en": "James Rodríguez"
+    },
+    {
+        "id": 267,
+        "ar": "ما اسم البطولة التي تضم أبطال الدوري في إنجلترا؟",
+        "en": "What is the tournament that features the league winners in England?",
+        "ans_ar": "الدوري الإنجليزي الممتاز",
+        "ans_en": "Premier League"
+    },
+    {
+        "id": 268,
+        "ar": "من هو الحارس الذي لقب بـ 'العنكبوت الأسود'؟",
+        "en": "Which goalkeeper was nicknamed 'The Black Spider'?",
+        "ans_ar": "ليف ياشين",
+        "ans_en": "Lev Yashin"
+    },
+    {
+        "id": 269,
+        "ar": "ما هو النادي الذي يلقب بـ 'الروخي بلانكوس'؟",
+        "en": "Which club is nicknamed 'Los Rojiblancos'?",
+        "ans_ar": "أتلتيكو مدريد",
+        "ans_en": "Atlético Madrid"
+    },
+    {
+        "id": 270,
+        "ar": "من هو اللاعب الفائز ببطولة أوروبا 2016 مع البرتغال؟",
+        "en": "Who won the Euro 2016 with Portugal?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 271,
+        "ar": "ما هو الفريق الذي فاز بكأس العالم 1934؟",
+        "en": "Which team won the 1934 World Cup?",
+        "ans_ar": "إيطاليا",
+        "ans_en": "Italy"
+    },
+    {
+        "id": 272,
+        "ar": "من هو المدرب الذي حقق السداسية التاريخية مع برشلونة؟",
+        "en": "Which manager achieved the historic sextuple with Barcelona?",
+        "ans_ar": "بيب غوارديولا",
+        "ans_en": "Pep Guardiola"
+    },
+    {
+        "id": 273,
+        "ar": "ما هو المنتخب الذي فاز بكأس العالم 1998؟",
+        "en": "Which national team won the 1998 World Cup?",
+        "ans_ar": "فرنسا",
+        "ans_en": "France"
+    },
+    {
+        "id": 274,
+        "ar": "من هو اللاعب صاحب أكبر عدد من الألقاب في دوري الأبطال؟",
+        "en": "Who holds the record for most Champions League titles as a player?",
+        "ans_ar": "فرانسيسكو خينتو",
+        "ans_en": "Francisco Gento"
+    },
+    {
+        "id": 275,
+        "ar": "ماذا تعني كلمة 'سيرية أ'؟",
+        "en": "What does 'Serie A' mean?",
+        "ans_ar": "الدوري الإيطالي الدرجة الأولى",
+        "ans_en": "Italian First Division"
+    },
+    {
+        "id": 276,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2005؟",
+        "en": "Who won the Ballon d'Or in 2005?",
+        "ans_ar": "رونالدينيو",
+        "ans_en": "Ronaldinho"
+    },
+    {
+        "id": 277,
+        "ar": "ما هو الفريق الذي يلقب بـ 'السمبدو'؟",
+        "en": "Which club is nicknamed 'Sampdoria'?",
+        "ans_ar": "سامبدوريا",
+        "ans_en": "Sampdoria"
+    },
+    {
+        "id": 278,
+        "ar": "من هو اللاعب الذي سجل هدف الفوز في نهائي كأس العالم 1958؟",
+        "en": "Who scored in the 1958 World Cup final?",
+        "ans_ar": "بيليه",
+        "ans_en": "Pelé"
+    },
+    {
+        "id": 279,
+        "ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (1974-1976)؟",
+        "en": "Which team won 3 consecutive Champions League titles (1974-1976)?",
+        "ans_ar": "بايرن ميونخ",
+        "ans_en": "Bayern Munich"
+    },
+    {
+        "id": 280,
+        "ar": "من هو اللاعب صاحب أكبر عدد من الأهداف في موسم واحد من دوري الأبطال؟",
+        "en": "Who holds the record for most goals in one Champions League season?",
+        "ans_ar": "كريستيانو رونالدو",
+        "ans_en": "Cristiano Ronaldo"
+    },
+    {
+        "id": 281,
+        "ar": "ما هي الجنسية التي فازت بأكبر عدد من كؤوس العالم؟",
+        "en": "Which nationality has the most World Cup wins?",
+        "ans_ar": "البرازيل",
+        "ans_en": "Brazil"
+    },
+    {
+        "id": 282,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 1996؟",
+        "en": "Who won the Ballon d'Or in 1996?",
+        "ans_ar": "ماتياس زامر",
+        "ans_en": "Matthias Sammer"
+    },
+    {
+        "id": 283,
+        "ar": "ما هو الفريق الذي يلقب بـ 'الأفاعي'؟",
+        "en": "Which club is nicknamed 'The Snakes'?",
+        "ans_ar": "إنتر ميلان",
+        "ans_en": "Inter Milan"
+    },
+    {
+        "id": 284,
+        "ar": "من هو اللاعب الذي سجل في 3 نهائيات كأس عالم؟",
+        "en": "Which player has scored in 3 World Cup finals?",
+        "ans_ar": "بيليه",
+        "ans_en": "Pelé"
+    },
+    {
+        "id": 285,
+        "ar": "ما هو الفريق الذي فاز بلقب الدوري الألماني 11 مرة متتالية؟",
+        "en": "Which team won 11 consecutive Bundesliga titles?",
+        "ans_ar": "بايرن ميونخ",
+        "ans_en": "Bayern Munich"
+    },
+    {
+        "id": 286,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2004؟",
+        "en": "Who won the Ballon d'Or in 2004?",
+        "ans_ar": "أندري شيفتشينكو",
+        "ans_en": "Andriy Shevchenko"
+    },
+    {
+        "id": 287,
+        "ar": "ما هو الفريق الذي يلقب بـ 'النيوكاسل'؟",
+        "en": "Which team is nicknamed 'Newcastle'?",
+        "ans_ar": "نيوكاسل يونايتد",
+        "ans_en": "Newcastle United"
+    },
+    {
+        "id": 288,
+        "ar": "من هو اللاعب صاحب أكبر عدد من المشاركات في تاريخ الدوري الإنجليزي؟",
+        "en": "Who has the most appearances in Premier League history?",
+        "ans_ar": "غاريث باري",
+        "ans_en": "Gareth Barry"
+    },
+    {
+        "id": 289,
+        "ar": "ما هو الفريق الذي فاز بكأس الاتحاد الأوروبي عام 2000؟",
+        "en": "Which team won the UEFA Cup in 2000?",
+        "ans_ar": "غلطة سراي",
+        "ans_en": "Galatasaray"
+    },
+    {
+        "id": 290,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2006؟",
+        "en": "Who won the Ballon d'Or in 2006?",
+        "ans_ar": "فابيو كانافارو",
+        "ans_en": "Fabio Cannavaro"
+    },
+    {
+        "id": 291,
+        "ar": "ما هو الفريق الذي يلقب بـ 'اللازيو'؟",
+        "en": "Which team is nicknamed 'Lazio'?",
+        "ans_ar": "لاتسيو",
+        "ans_en": "Lazio"
+    },
+    {
+        "id": 292,
+        "ar": "من هو اللاعب الذي سجل 1000 هدف في مسيرته؟",
+        "en": "Which player scored 1000 goals in his career?",
+        "ans_ar": "بيليه",
+        "ans_en": "Pelé"
+    },
+    {
+        "id": 293,
+        "ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (1971-1973)؟",
+        "en": "Which team won 3 consecutive Champions League titles (1971-1973)?",
+        "ans_ar": "أياكس",
+        "ans_en": "Ajax"
+    },
+    {
+        "id": 294,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 1997؟",
+        "en": "Who won the Ballon d'Or in 1997?",
+        "ans_ar": "رونالدو نازاريو",
+        "ans_en": "Ronaldo Nazario"
+    },
+    {
+        "id": 295,
+        "ar": "ما هو الفريق الذي يلقب بـ 'التورينو'؟",
+        "en": "Which team is nicknamed 'Torino'?",
+        "ans_ar": "تورينو",
+        "ans_en": "Torino"
+    },
+    {
+        "id": 296,
+        "ar": "من هو اللاعب صاحب أكبر عدد من الأهداف في تاريخ نادي برشلونة؟",
+        "en": "Who is the all-time top scorer for FC Barcelona?",
+        "ans_ar": "ليونيل ميسي",
+        "ans_en": "Lionel Messi"
+    },
+    {
+        "id": 297,
+        "ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (1956-1960)؟",
+        "en": "Which team won 5 consecutive Champions League titles (1956-1960)?",
+        "ans_ar": "ريال مدريد",
+        "ans_en": "Real Madrid"
+    },
+    {
+        "id": 298,
+        "ar": "من هو اللاعب الفائز بالكرة الذهبية عام 1998؟",
+        "en": "Who won the Ballon d'Or in 1998?",
+        "ans_ar": "زين الدين زيدان",
+        "ans_en": "Zinedine Zidane"
+    },
+    {
+        "id": 299,
+        "ar": "ما هو الفريق الذي يلقب بـ 'البارما'؟",
+        "en": "Which team is nicknamed 'Parma'?",
+        "ans_ar": "بارما",
+        "ans_en": "Parma"
+    },
+    {
+        "id": 300,
+        "ar": "من هو اللاعب صاحب الرقم القياسي لأسرع طرد في تاريخ كرة القدم؟",
+        "en": "Who holds the record for the fastest red card in football history?",
+        "ans_ar": "سيرج هيرفي (2 ثانية)",
+        "ans_en": "Serge Die (2 seconds)"
+    }
+]

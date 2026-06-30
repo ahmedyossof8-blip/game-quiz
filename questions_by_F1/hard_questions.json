@@ -1,0 +1,1104 @@
+{
+    "hard_questions": [
+        {
+            "id": 101,
+            "question": {
+                "ar": "من هو السائق صاحب الرقم القياسي في عدد الانتصارات المتتالية في موسم واحد؟",
+                "en": "Who holds the record for the most consecutive wins in a single season?"
+            },
+            "options": {
+                "ar": [
+                    "ماكس فيرستابن",
+                    "سيباستيان فيتيل",
+                    "ألبرتو أسكاري",
+                    "مايكل شوماخر"
+                ],
+                "en": [
+                    "Max Verstappen",
+                    "Sebastian Vettel",
+                    "Alberto Ascari",
+                    "Michael Schumacher"
+                ]
+            },
+            "answer": "Max Verstappen"
+        },
+        {
+            "id": 102,
+            "question": {
+                "ar": "ما هو الفريق الذي فاز بأول سباق للفورمولا 1 في التاريخ عام 1950؟",
+                "en": "Which team won the very first Formula 1 race in history in 1950?"
+            },
+            "options": {
+                "ar": [
+                    "ألفا روميو",
+                    "فيراري",
+                    "مازيراتي",
+                    "تالبوت-لاغو"
+                ],
+                "en": [
+                    "Alfa Romeo",
+                    "Ferrari",
+                    "Maserati",
+                    "Talbot-Lago"
+                ]
+            },
+            "answer": "Alfa Romeo"
+        },
+        {
+            "id": 103,
+            "question": {
+                "ar": "ما هي الحلبة التي شهدت أول سباق ليلي في تاريخ البطولة؟",
+                "en": "Which circuit hosted the first night race in championship history?"
+            },
+            "options": {
+                "ar": [
+                    "سنغافورة",
+                    "أبوظبي",
+                    "البحرين",
+                    "جدة"
+                ],
+                "en": [
+                    "Singapore",
+                    "Abu Dhabi",
+                    "Bahrain",
+                    "Jeddah"
+                ]
+            },
+            "answer": "Singapore"
+        },
+        {
+            "id": 104,
+            "question": {
+                "ar": "أي سائق هو الوحيد الذي فاز بلقب العالم مع فريقين مختلفين في عامين متتاليين؟",
+                "en": "Which driver is the only one to win the title with two different teams in consecutive years?"
+            },
+            "options": {
+                "ar": [
+                    "لويس هاميلتون",
+                    "مايكل شوماخر",
+                    "خوان مانويل فانجيو",
+                    "إيمرسون فيتيبالدي"
+                ],
+                "en": [
+                    "Lewis Hamilton",
+                    "Michael Schumacher",
+                    "Juan Manuel Fangio",
+                    "Emerson Fittipaldi"
+                ]
+            },
+            "answer": "Juan Manuel Fangio"
+        },
+        {
+            "id": 105,
+            "question": {
+                "ar": "ما هو أقل عدد من السيارات أنهى سباقاً في تاريخ الفورمولا 1؟",
+                "en": "What is the lowest number of cars to finish a race in F1 history?"
+            },
+            "options": {
+                "ar": [
+                    "4",
+                    "6",
+                    "8",
+                    "10"
+                ],
+                "en": [
+                    "4",
+                    "6",
+                    "8",
+                    "10"
+                ]
+            },
+            "answer": "6"
+        },
+        {
+            "id": 106,
+            "question": {
+                "ar": "من هو السائق الذي فاز بلقب العالم عام 1970 بعد وفاته؟",
+                "en": "Which driver won the world title in 1970 posthumously?"
+            },
+            "options": {
+                "ar": [
+                    "يوخن ريندت",
+                    "جيم كلارك",
+                    "جراهام هيل",
+                    "بروس ماكلارين"
+                ],
+                "en": [
+                    "Jochen Rindt",
+                    "Jim Clark",
+                    "Graham Hill",
+                    "Bruce McLaren"
+                ]
+            },
+            "answer": "Jochen Rindt"
+        },
+        {
+            "id": 107,
+            "question": {
+                "ar": "ما اسم تقنية 'Ground Effect' التي أحدثت ثورة في السبعينات؟",
+                "en": "What is the name of the 'Ground Effect' technology that revolutionized the 70s?"
+            },
+            "options": {
+                "ar": [
+                    "لوتس 78",
+                    "فيراري 312T",
+                    "ويليامز FW07",
+                    "تيريل P34"
+                ],
+                "en": [
+                    "Lotus 78",
+                    "Ferrari 312T",
+                    "Williams FW07",
+                    "Tyrrell P34"
+                ]
+            },
+            "answer": "Lotus 78"
+        },
+        {
+            "id": 108,
+            "question": {
+                "ar": "كم عدد الفرق التي تنافست في موسم 1989؟",
+                "en": "How many teams competed in the 1989 season?"
+            },
+            "options": {
+                "ar": [
+                    "18",
+                    "20",
+                    "22",
+                    "26"
+                ],
+                "en": [
+                    "18",
+                    "20",
+                    "22",
+                    "26"
+                ]
+            },
+            "answer": "20"
+        },
+        {
+            "id": 109,
+            "question": {
+                "ar": "ما هو الفريق الذي استخدم 6 عجلات في سيارته؟",
+                "en": "Which team used 6 wheels on its car?"
+            },
+            "options": {
+                "ar": [
+                    "تيريل",
+                    "ويليامز",
+                    "مارش",
+                    "فيراري"
+                ],
+                "en": [
+                    "Tyrrell",
+                    "Williams",
+                    "March",
+                    "Ferrari"
+                ]
+            },
+            "answer": "Tyrrell"
+        },
+        {
+            "id": 110,
+            "question": {
+                "ar": "من هو أصغر سائق في التاريخ يبدأ سباقاً؟",
+                "en": "Who is the youngest driver in history to start a race?"
+            },
+            "options": {
+                "ar": [
+                    "ماكس فيرستابن",
+                    "لانس سترول",
+                    "خايمي ألغوارسواري",
+                    "سباستيان فيتيل"
+                ],
+                "en": [
+                    "Max Verstappen",
+                    "Lance Stroll",
+                    "Jaime Alguersuari",
+                    "Sebastian Vettel"
+                ]
+            },
+            "answer": "Max Verstappen"
+        },
+        {
+            "id": 111,
+            "question": {
+                "ar": "ما هو محرك سيارة ماكلارين في عام 1988؟",
+                "en": "What was the McLaren car engine in 1988?"
+            },
+            "options": {
+                "ar": [
+                    "هوندا",
+                    "فورد",
+                    "فيراري",
+                    "بي إم دبليو"
+                ],
+                "en": [
+                    "Honda",
+                    "Ford",
+                    "Ferrari",
+                    "BMW"
+                ]
+            },
+            "answer": "Honda"
+        },
+        {
+            "id": 112,
+            "question": {
+                "ar": "أي سائق فاز بأول سباق 'جي بي' لفرنسا في لومان عام 1967؟",
+                "en": "Which driver won the first French GP at Le Mans in 1967?"
+            },
+            "options": {
+                "ar": [
+                    "جاك برابهام",
+                    "جيم كلارك",
+                    "جاكي ستيوارت",
+                    "دان جورني"
+                ],
+                "en": [
+                    "Jack Brabham",
+                    "Jim Clark",
+                    "Jackie Stewart",
+                    "Dan Gurney"
+                ]
+            },
+            "answer": "Jack Brabham"
+        },
+        {
+            "id": 113,
+            "question": {
+                "ar": "ما اسم الحلبة التي توفي فيها أيرتون سينا؟",
+                "en": "What is the name of the circuit where Ayrton Senna died?"
+            },
+            "options": {
+                "ar": [
+                    "إيمولا",
+                    "سبا",
+                    "مونزا",
+                    "إنترلاغوس"
+                ],
+                "en": [
+                    "Imola",
+                    "Spa",
+                    "Monza",
+                    "Interlagos"
+                ]
+            },
+            "answer": "Imola"
+        },
+        {
+            "id": 114,
+            "question": {
+                "ar": "من هو صاحب الرقم القياسي لأكثر عدد من الـ Pole Position؟",
+                "en": "Who holds the record for the most Pole Positions?"
+            },
+            "options": {
+                "ar": [
+                    "لويس هاميلتون",
+                    "مايكل شوماخر",
+                    "أيرتون سينا",
+                    "سيباستيان فيتيل"
+                ],
+                "en": [
+                    "Lewis Hamilton",
+                    "Michael Schumacher",
+                    "Ayrton Senna",
+                    "Sebastian Vettel"
+                ]
+            },
+            "answer": "Lewis Hamilton"
+        },
+        {
+            "id": 115,
+            "question": {
+                "ar": "أي سائق فاز بلقب العالم دون أن يفوز بأي سباق في ذلك الموسم؟",
+                "en": "Which driver won the world title without winning a single race that season?"
+            },
+            "options": {
+                "ar": [
+                    "مايك هاوثورن",
+                    "جوزيبي فارينا",
+                    "كيكي روزبيرغ",
+                    "فيل هيل"
+                ],
+                "en": [
+                    "Mike Hawthorn",
+                    "Giuseppe Farina",
+                    "Keke Rosberg",
+                    "Phil Hill"
+                ]
+            },
+            "answer": "Keke Rosberg"
+        },
+        {
+            "id": 116,
+            "question": {
+                "ar": "ما هو الفريق الذي صمم سيارة 'Fan Car' عام 1978؟",
+                "en": "Which team designed the 'Fan Car' in 1978?"
+            },
+            "options": {
+                "ar": [
+                    "برابهام",
+                    "لوتس",
+                    "تيريل",
+                    "ويليامز"
+                ],
+                "en": [
+                    "Brabham",
+                    "Lotus",
+                    "Tyrrell",
+                    "Williams"
+                ]
+            },
+            "answer": "Brabham"
+        },
+        {
+            "id": 117,
+            "question": {
+                "ar": "من هو السائق الذي شارك في أكبر عدد من السباقات دون فوز؟",
+                "en": "Who is the driver with the most race starts without a win?"
+            },
+            "options": {
+                "ar": [
+                    "نيكو هولكنبرغ",
+                    "مارك ويبر",
+                    "أدريان سوتيل",
+                    "رومان غروجان"
+                ],
+                "en": [
+                    "Nico Hulkenberg",
+                    "Mark Webber",
+                    "Adrian Sutil",
+                    "Romain Grosjean"
+                ]
+            },
+            "answer": "Nico Hulkenberg"
+        },
+        {
+            "id": 118,
+            "question": {
+                "ar": "ما اسم الجائزة التي كانت تُقام في حلبة براندز هاتش؟",
+                "en": "What is the name of the GP held at Brands Hatch?"
+            },
+            "options": {
+                "ar": [
+                    "جائزة بريطانيا",
+                    "جائزة أوروبا",
+                    "جائزة فرنسا",
+                    "جائزة ألمانيا"
+                ],
+                "en": [
+                    "British GP",
+                    "European GP",
+                    "French GP",
+                    "German GP"
+                ]
+            },
+            "answer": "British GP"
+        },
+        {
+            "id": 119,
+            "question": {
+                "ar": "أي سائق هو صاحب الرقم القياسي لأكثر عدد من اللفات في الصدارة؟",
+                "en": "Which driver holds the record for most laps led?"
+            },
+            "options": {
+                "ar": [
+                    "لويس هاميلتون",
+                    "مايكل شوماخر",
+                    "سيباستيان فيتيل",
+                    "أيرتون سينا"
+                ],
+                "en": [
+                    "Lewis Hamilton",
+                    "Michael Schumacher",
+                    "Sebastian Vettel",
+                    "Ayrton Senna"
+                ]
+            },
+            "answer": "Lewis Hamilton"
+        },
+        {
+            "id": 120,
+            "question": {
+                "ar": "كم عدد ألقاب الصانعين التي فاز بها فريق ويليامز؟",
+                "en": "How many Constructors' titles did Williams win?"
+            },
+            "options": {
+                "ar": [
+                    "7",
+                    "9",
+                    "11",
+                    "13"
+                ],
+                "en": [
+                    "7",
+                    "9",
+                    "11",
+                    "13"
+                ]
+            },
+            "answer": "9"
+        },
+        {
+            "id": 121,
+            "question": {
+                "ar": "ما هو الفريق الذي فاز بـ 15 سباقاً من أصل 16 في 1988؟",
+                "en": "Which team won 15 out of 16 races in 1988?"
+            },
+            "options": {
+                "ar": [
+                    "ماكلارين",
+                    "فيراري",
+                    "ويليامز",
+                    "لوتس"
+                ],
+                "en": [
+                    "McLaren",
+                    "Ferrari",
+                    "Williams",
+                    "Lotus"
+                ]
+            },
+            "answer": "McLaren"
+        },
+        {
+            "id": 122,
+            "question": {
+                "ar": "من هو صاحب أطول مسيرة في الفورمولا 1؟",
+                "en": "Who has the longest F1 career?"
+            },
+            "options": {
+                "ar": [
+                    "فرناندو ألونسو",
+                    "مايكل شوماخر",
+                    "روبنز باريكيلو",
+                    "كيمي رايكونن"
+                ],
+                "en": [
+                    "Fernando Alonso",
+                    "Michael Schumacher",
+                    "Rubens Barrichello",
+                    "Kimi Raikkonen"
+                ]
+            },
+            "answer": "Fernando Alonso"
+        },
+        {
+            "id": 123,
+            "question": {
+                "ar": "أي سائق هو الوحيد الذي فاز بسباق في أربع عقود مختلفة؟",
+                "en": "Which driver is the only one to win a race in four different decades?"
+            },
+            "options": {
+                "ar": [
+                    "فرناندو ألونسو",
+                    "مايكل شوماخر",
+                    "أيرتون سينا",
+                    "لويس هاميلتون"
+                ],
+                "en": [
+                    "Fernando Alonso",
+                    "Michael Schumacher",
+                    "Ayrton Senna",
+                    "Lewis Hamilton"
+                ]
+            },
+            "answer": "Fernando Alonso"
+        },
+        {
+            "id": 124,
+            "question": {
+                "ar": "ما اسم الحلبة التي تستضيف جائزة قطر الكبرى؟",
+                "en": "What is the name of the circuit hosting the Qatar GP?"
+            },
+            "options": {
+                "ar": [
+                    "لوسيل",
+                    "حلبة البحرين",
+                    "حلبة جدة",
+                    "حلبة دبي"
+                ],
+                "en": [
+                    "Lusail",
+                    "Bahrain Circuit",
+                    "Jeddah Circuit",
+                    "Dubai Circuit"
+                ]
+            },
+            "answer": "Lusail"
+        },
+        {
+            "id": 125,
+            "question": {
+                "ar": "من هو مدير فريق ريد بول الحالي؟",
+                "en": "Who is the current Red Bull Team Principal?"
+            },
+            "options": {
+                "ar": [
+                    "كريستيان هورنر",
+                    "توتو وولف",
+                    "زاك براون",
+                    "فريدريك فاسور"
+                ],
+                "en": [
+                    "Christian Horner",
+                    "Toto Wolff",
+                    "Zak Brown",
+                    "Frederic Vasseur"
+                ]
+            },
+            "answer": "Christian Horner"
+        },
+        {
+            "id": 126,
+            "question": {
+                "ar": "أي سائق فاز بلقب العالم 1996؟",
+                "en": "Which driver won the 1996 world title?"
+            },
+            "options": {
+                "ar": [
+                    "دامون هيل",
+                    "جاك فيلنوف",
+                    "مايكل شوماخر",
+                    "ميكا هاكينن"
+                ],
+                "en": [
+                    "Damon Hill",
+                    "Jacques Villeneuve",
+                    "Michael Schumacher",
+                    "Mika Hakkinen"
+                ]
+            },
+            "answer": "Damon Hill"
+        },
+        {
+            "id": 127,
+            "question": {
+                "ar": "كم عدد السباقات التي فاز بها جيم كلارك؟",
+                "en": "How many races did Jim Clark win?"
+            },
+            "options": {
+                "ar": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ],
+                "en": [
+                    "25",
+                    "30",
+                    "35",
+                    "40"
+                ]
+            },
+            "answer": "25"
+        },
+        {
+            "id": 128,
+            "question": {
+                "ar": "ما اسم المحرك الذي استخدمته ريد بول في 2010؟",
+                "en": "What is the name of the engine Red Bull used in 2010?"
+            },
+            "options": {
+                "ar": [
+                    "رينو",
+                    "فيراري",
+                    "مرسيدس",
+                    "كوزوورث"
+                ],
+                "en": [
+                    "Renault",
+                    "Ferrari",
+                    "Mercedes",
+                    "Cosworth"
+                ]
+            },
+            "answer": "Renault"
+        },
+        {
+            "id": 129,
+            "question": {
+                "ar": "أي حلبة تشتهر بمنعطف 'إيفروس'؟",
+                "en": "Which circuit is famous for the 'Eau Rouge' corner?"
+            },
+            "options": {
+                "ar": [
+                    "سبا",
+                    "مونزا",
+                    "إيمولا",
+                    "سيلفرستون"
+                ],
+                "en": [
+                    "Spa",
+                    "Monza",
+                    "Imola",
+                    "Silverstone"
+                ]
+            },
+            "answer": "Spa"
+        },
+        {
+            "id": 130,
+            "question": {
+                "ar": "من هو صاحب الرقم القياسي لأسرع توقف صيانة؟",
+                "en": "Who holds the record for the fastest pit stop?"
+            },
+            "options": {
+                "ar": [
+                    "ماكلارين",
+                    "ريد بول",
+                    "فيراري",
+                    "مرسيدس"
+                ],
+                "en": [
+                    "McLaren",
+                    "Red Bull",
+                    "Ferrari",
+                    "Mercedes"
+                ]
+            },
+            "answer": "McLaren"
+        },
+        {
+            "id": 131,
+            "question": {
+                "ar": "ما هو العام الذي دخلت فيه 'Halo'؟",
+                "en": "What year was the 'Halo' introduced?"
+            },
+            "options": {
+                "ar": [
+                    "2016",
+                    "2018",
+                    "2020",
+                    "2022"
+                ],
+                "en": [
+                    "2016",
+                    "2018",
+                    "2020",
+                    "2022"
+                ]
+            },
+            "answer": "2018"
+        },
+        {
+            "id": 132,
+            "question": {
+                "ar": "من هو السائق الذي فاز بسباق واحد فقط في مسيرته؟",
+                "en": "Which driver won only one race in his career?"
+            },
+            "options": {
+                "ar": [
+                    "بيار غاسلي",
+                    "استيبان أوكون",
+                    "جورج راسل",
+                    "جميع ما سبق"
+                ],
+                "en": [
+                    "Pierre Gasly",
+                    "Esteban Ocon",
+                    "George Russell",
+                    "All of the above"
+                ]
+            },
+            "answer": "All of the above"
+        },
+        {
+            "id": 133,
+            "question": {
+                "ar": "ما هي الحلبة الأكثر دموية في التاريخ؟",
+                "en": "Which circuit is the deadliest in history?"
+            },
+            "options": {
+                "ar": [
+                    "نوربورغرينغ",
+                    "سبا",
+                    "إيمولا",
+                    "مونزا"
+                ],
+                "en": [
+                    "Nurburgring",
+                    "Spa",
+                    "Imola",
+                    "Monza"
+                ]
+            },
+            "answer": "Nurburgring"
+        },
+        {
+            "id": 134,
+            "question": {
+                "ar": "أي محرك فاز بلقب 2009؟",
+                "en": "Which engine won the 2009 title?"
+            },
+            "options": {
+                "ar": [
+                    "مرسيدس",
+                    "رينو",
+                    "فيراري",
+                    "تويوتا"
+                ],
+                "en": [
+                    "Mercedes",
+                    "Renault",
+                    "Ferrari",
+                    "Toyota"
+                ]
+            },
+            "answer": "Mercedes"
+        },
+        {
+            "id": 135,
+            "question": {
+                "ar": "من هو السائق الذي لقب بـ 'الرجل الصاروخ'؟",
+                "en": "Who is nicknamed 'The Rocket Man'?"
+            },
+            "options": {
+                "ar": [
+                    "مايكل شوماخر",
+                    "لويس هاميلتون",
+                    "سيباستيان فيتيل",
+                    "أيرتون سينا"
+                ],
+                "en": [
+                    "Michael Schumacher",
+                    "Lewis Hamilton",
+                    "Sebastian Vettel",
+                    "Ayrton Senna"
+                ]
+            },
+            "answer": "Sebastian Vettel"
+        },
+        {
+            "id": 136,
+            "question": {
+                "ar": "ماذا تعني إشارة العلم المتعرج؟",
+                "en": "What does the waved flag mean?"
+            },
+            "options": {
+                "ar": [
+                    "تحذير",
+                    "خطر",
+                    "نهاية",
+                    "سرعة"
+                ],
+                "en": [
+                    "Warning",
+                    "Danger",
+                    "Finish",
+                    "Speed"
+                ]
+            },
+            "answer": "Warning"
+        },
+        {
+            "id": 137,
+            "question": {
+                "ar": "كم عدد الانتصارات التي حققها ألونسو؟",
+                "en": "How many wins did Alonso achieve?"
+            },
+            "options": {
+                "ar": [
+                    "30",
+                    "32",
+                    "35",
+                    "40"
+                ],
+                "en": [
+                    "30",
+                    "32",
+                    "35",
+                    "40"
+                ]
+            },
+            "answer": "32"
+        },
+        {
+            "id": 138,
+            "question": {
+                "ar": "ما هو الفريق الذي يمتلك سيارة 'الرصاصة الفضية'؟",
+                "en": "Which team has the 'Silver Arrow' car?"
+            },
+            "options": {
+                "ar": [
+                    "مرسيدس",
+                    "أودي",
+                    "بي إم دبليو",
+                    "فيراري"
+                ],
+                "en": [
+                    "Mercedes",
+                    "Audi",
+                    "BMW",
+                    "Ferrari"
+                ]
+            },
+            "answer": "Mercedes"
+        },
+        {
+            "id": 139,
+            "question": {
+                "ar": "من فاز ببطولة 1999؟",
+                "en": "Who won the 1999 championship?"
+            },
+            "options": {
+                "ar": [
+                    "ميكا هاكينن",
+                    "مايكل شوماخر",
+                    "إيدي إيرفين",
+                    "ديفيد كولتارد"
+                ],
+                "en": [
+                    "Mika Hakkinen",
+                    "Michael Schumacher",
+                    "Eddie Irvine",
+                    "David Coulthard"
+                ]
+            },
+            "answer": "Mika Hakkinen"
+        },
+        {
+            "id": 140,
+            "question": {
+                "ar": "ما اسم الحلبة في فرنسا؟",
+                "en": "What is the name of the circuit in France?"
+            },
+            "options": {
+                "ar": [
+                    "بول ريكارد",
+                    "ماغني-كور",
+                    "لو مان",
+                    "باريس"
+                ],
+                "en": [
+                    "Paul Ricard",
+                    "Magny-Cours",
+                    "Le Mans",
+                    "Paris"
+                ]
+            },
+            "answer": "Paul Ricard"
+        },
+        {
+            "id": 141,
+            "question": {
+                "ar": "من هو أسرع سائق في لفة واحدة في التاريخ؟",
+                "en": "Who is the fastest one-lap driver in history?"
+            },
+            "options": {
+                "ar": [
+                    "أيرتون سينا",
+                    "لويس هاميلتون",
+                    "مايكل شوماخر",
+                    "ماكس فيرستابن"
+                ],
+                "en": [
+                    "Ayrton Senna",
+                    "Lewis Hamilton",
+                    "Michael Schumacher",
+                    "Max Verstappen"
+                ]
+            },
+            "answer": "Ayrton Senna"
+        },
+        {
+            "id": 142,
+            "question": {
+                "ar": "أي محرك فاز بلقب 2014؟",
+                "en": "Which engine won the 2014 title?"
+            },
+            "options": {
+                "ar": [
+                    "مرسيدس",
+                    "رينو",
+                    "فيراري",
+                    "هوندا"
+                ],
+                "en": [
+                    "Mercedes",
+                    "Renault",
+                    "Ferrari",
+                    "Honda"
+                ]
+            },
+            "answer": "Mercedes"
+        },
+        {
+            "id": 143,
+            "question": {
+                "ar": "من هو السائق الذي فاز بـ 100 سباق؟",
+                "en": "Who is the driver who won 100 races?"
+            },
+            "options": {
+                "ar": [
+                    "لويس هاميلتون",
+                    "مايكل شوماخر",
+                    "سيباستيان فيتيل",
+                    "ماكس فيرستابن"
+                ],
+                "en": [
+                    "Lewis Hamilton",
+                    "Michael Schumacher",
+                    "Sebastian Vettel",
+                    "Max Verstappen"
+                ]
+            },
+            "answer": "Lewis Hamilton"
+        },
+        {
+            "id": 144,
+            "question": {
+                "ar": "ماذا يعني الـ 'Drift'؟",
+                "en": "What does 'Drift' mean?"
+            },
+            "options": {
+                "ar": [
+                    "انزلاق",
+                    "سرعة",
+                    "تماسك",
+                    "دوران"
+                ],
+                "en": [
+                    "Slide",
+                    "Speed",
+                    "Grip",
+                    "Spin"
+                ]
+            },
+            "answer": "Slide"
+        },
+        {
+            "id": 145,
+            "question": {
+                "ar": "من هو بطل العالم 1980؟",
+                "en": "Who is the 1980 World Champion?"
+            },
+            "options": {
+                "ar": [
+                    "آلان جونز",
+                    "نيلسون بيكيه",
+                    "نيكي لاودا",
+                    "ماريو أندريتي"
+                ],
+                "en": [
+                    "Alan Jones",
+                    "Nelson Piquet",
+                    "Niki Lauda",
+                    "Mario Andretti"
+                ]
+            },
+            "answer": "Alan Jones"
+        },
+        {
+            "id": 146,
+            "question": {
+                "ar": "ما هو الفريق الذي فاز بلقب 2005؟",
+                "en": "Which team won the 2005 title?"
+            },
+            "options": {
+                "ar": [
+                    "رينو",
+                    "مكلارين",
+                    "فيراري",
+                    "ريد بول"
+                ],
+                "en": [
+                    "Renault",
+                    "McLaren",
+                    "Ferrari",
+                    "Red Bull"
+                ]
+            },
+            "answer": "Renault"
+        },
+        {
+            "id": 147,
+            "question": {
+                "ar": "من هو السائق الذي لقب بـ 'البروفيسور'؟",
+                "en": "Who is nicknamed 'The Professor'?"
+            },
+            "options": {
+                "ar": [
+                    "ألان بروست",
+                    "نيكي لاودا",
+                    "جيم كلارك",
+                    "جاكي ستيوارت"
+                ],
+                "en": [
+                    "Alain Prost",
+                    "Niki Lauda",
+                    "Jim Clark",
+                    "Jackie Stewart"
+                ]
+            },
+            "answer": "Alain Prost"
+        },
+        {
+            "id": 148,
+            "question": {
+                "ar": "أين سباق النمسا؟",
+                "en": "Where is the Austrian GP?"
+            },
+            "options": {
+                "ar": [
+                    "ريد بول رينغ",
+                    "سبا",
+                    "مونزا",
+                    "إيمولا"
+                ],
+                "en": [
+                    "Red Bull Ring",
+                    "Spa",
+                    "Monza",
+                    "Imola"
+                ]
+            },
+            "answer": "Red Bull Ring"
+        },
+        {
+            "id": 149,
+            "question": {
+                "ar": "كم عدد ألقاب شوماخر؟",
+                "en": "How many titles did Schumacher win?"
+            },
+            "options": {
+                "ar": [
+                    "7",
+                    "6",
+                    "5",
+                    "8"
+                ],
+                "en": [
+                    "7",
+                    "6",
+                    "5",
+                    "8"
+                ]
+            },
+            "answer": "7"
+        },
+        {
+            "id": 150,
+            "question": {
+                "ar": "من هو أول سائق يفوز بسباق في ليلة؟",
+                "en": "Who is the first driver to win a night race?"
+            },
+            "options": {
+                "ar": [
+                    "فرناندو ألونسو",
+                    "لويس هاميلتون",
+                    "مايكل شوماخر",
+                    "سيباستيان فيتيل"
+                ],
+                "en": [
+                    "Fernando Alonso",
+                    "Lewis Hamilton",
+                    "Michael Schumacher",
+                    "Sebastian Vettel"
+                ]
+            },
+            "answer": "Fernando Alonso"
+        }
+    ]
+}

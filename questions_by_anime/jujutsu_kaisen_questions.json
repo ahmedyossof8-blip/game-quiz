@@ -1,0 +1,960 @@
+{
+  "anime": "Jujutsu Kaisen",
+  "key": "jujutsu_kaisen",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "ما هو الاسم الكامل لتقنية جوجو ساتورو الأكثر تدميراً والتي تدمج الأحمر والأزرق؟",
+      "questionText_en": "What is the name of Gojo Satoru's most destructive technique that combines Red and Blue?",
+      "options_ar": [
+        "البنفسجي المجوف",
+        "اللامتناهي",
+        "الفراغ اللانهائي",
+        "وميض الأسود"
+      ],
+      "options_en": [
+        "Hollow Purple",
+        "Limitless",
+        "Unlimited Void",
+        "Black Flash"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "كم عدد أصابع سوكونا التي يجب على يوجي إيتادوري ابتلاعها بالكامل؟",
+      "questionText_en": "How many of Sukuna's fingers must Yuji Itadori swallow in total?",
+      "options_ar": [
+        "20",
+        "10",
+        "15",
+        "12"
+      ],
+      "options_en": [
+        "20",
+        "10",
+        "15",
+        "12"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "ما هو اسم الشيجيكامي الأقوى الذي يستدعيه ميغومي فوشيغورو؟",
+      "questionText_en": "What is the name of the strongest Shikigami summoned by Megumi Fushiguro?",
+      "options_ar": [
+        "ماهوراجا",
+        "توتوغا",
+        "الكلب الإلهي",
+        "الفيل الوردي"
+      ],
+      "options_en": [
+        "Mahoraga",
+        "Totoga",
+        "Divine Dog",
+        "Max Elephant"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما هي الروح الملعونة التي تمتلك هوساً بتغيير أشكال البشر وصنع طفرات فيهم؟",
+      "questionText_en": "Which cursed spirit is obsessed with reshaping human souls?",
+      "options_ar": [
+        "ماهيتو",
+        "جوجو",
+        "هانامي",
+        "داغون"
+      ],
+      "options_en": [
+        "Mahito",
+        "Jogo",
+        "Hanami",
+        "Dagon"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "من هو الساحر الذي يستخدم تقنية التلاعب بالدم من مدرسة كيوتو؟",
+      "questionText_en": "Who is the sorcerer that uses Blood Manipulation from the Kyoto school?",
+      "options_ar": [
+        "تشوسو",
+        "نوريتوشي كامو",
+        "نانامي",
+        "ناوبيتو"
+      ],
+      "options_en": [
+        "Choso",
+        "Noritoshi Kamo",
+        "Nanami",
+        "Naobito"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "ما اسم الروح الملعونة ذات الدرجة الخاصة التي كانت تطارد يوتا أوكوتسو؟",
+      "questionText_en": "What is the name of the Special Grade Vengeful Cursed Spirit that haunted Yuta Okkotsu?",
+      "options_ar": [
+        "ريكا",
+        "توكا",
+        "ساكورا",
+        "مامي"
+      ],
+      "options_en": [
+        "Rika",
+        "Toka",
+        "Sakura",
+        "Mami"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "ما هي النسبة المئوية أو المعادلة التي يعتمد عليها كينتو نانامي في تقنية النسبة الخاصة به؟",
+      "questionText_en": "What is the ratio used by Kento Nanami for his Cursed Technique?",
+      "options_ar": [
+        "7:3",
+        "8:2",
+        "6:4",
+        "9:1"
+      ],
+      "options_en": [
+        "7:3",
+        "8:2",
+        "6:4",
+        "9:1"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "أي نوع من الكلمات يستخدمها توجي اينوماكي لتجنب لعن الآخرين بالخطأ؟",
+      "questionText_en": "What kind of words does Toge Inumaki use to avoid accidentally cursing people?",
+      "options_ar": [
+        "مكونات السوشي (أرز السلمون)",
+        "أرقام رياضية",
+        "أسماء حيوانات",
+        "ألوان"
+      ],
+      "options_en": [
+        "Sushi ingredients (Salmon roe)",
+        "Mathematical numbers",
+        "Animal names",
+        "Colors"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما هي الحركة الجسدية التي يجب على أوي تودو فعلها لتفعيل تقنية التبديل (Boogie Woogie)؟",
+      "questionText_en": "What physical action must Aoi Todo perform to trigger his Boogie Woogie technique?",
+      "options_ar": [
+        "التصفيق باليدين",
+        "الغمز بالعين",
+        "القفز",
+        "الفرقعة بالأصابع"
+      ],
+      "options_en": [
+        "Clapping his hands",
+        "Winking",
+        "Jumping",
+        "Snapping his fingers"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "لماذا لا يمتلك توجي فوشيغورو أي طاقة ملعونة على الإطلاق؟",
+      "questionText_en": "Why does Toji Fushiguro possess absolutely zero cursed energy?",
+      "options_ar": [
+        "بسبب القيد السماوي",
+        "بسبب لعنة أصابته",
+        "لأنه ولد في عائلة زينين",
+        "لأنه ختم طاقته بنفسه"
+      ],
+      "options_en": [
+        "Because of Heavenly Restriction",
+        "Because of a curse",
+        "Because he was born in the Zenin clan",
+        "Because he sealed it himself"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "من هو الأخ الأكبر بين الأرحام الملعونة الثلاثة والذي انضم ليوجي لاحقاً؟",
+      "questionText_en": "Who is the eldest brother among the Cursed Wombs who later joined Yuji?",
+      "options_ar": [
+        "تشوسو",
+        "إيسو",
+        "كيتشيزو",
+        "ماهيتو"
+      ],
+      "options_en": [
+        "Choso",
+        "Eso",
+        "Kechizu",
+        "Mahito"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "ما هو اسم تمدد المجال الخاص بجوجو ساتورو؟",
+      "questionText_en": "What is the name of Gojo Satoru's Domain Expansion?",
+      "options_ar": [
+        "الفراغ اللانهائي",
+        "الضريح الخبيث",
+        "حديقة الظل",
+        "تجسيد الكمال"
+      ],
+      "options_en": [
+        "Unlimited Void",
+        "Malevolent Shrine",
+        "Chimera Shadow Garden",
+        "Self-Embodiment of Perfection"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "ما هو اسم تمدد المجال الخاص بريو مين سوكونا؟",
+      "questionText_en": "What is the name of Ryomen Sukuna's Domain Expansion?",
+      "options_ar": [
+        "الضريح الخبيث",
+        "الفراغ اللانهائي",
+        "قصر الجحيم",
+        "مذبح الدماء"
+      ],
+      "options_en": [
+        "Malevolent Shrine",
+        "Unlimited Void",
+        "Hell Palace",
+        "Blood Altar"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما هو اسم تمدد المجال (غير المكتمل) الخاص بـ ميغومي؟",
+      "questionText_en": "What is the name of Megumi's incomplete Domain Expansion?",
+      "options_ar": [
+        "حديقة ظل الكيميرا",
+        "الفراغ اللانهائي",
+        "الضريح الخبيث",
+        "الأفق العريض"
+      ],
+      "options_en": [
+        "Chimera Shadow Garden",
+        "Unlimited Void",
+        "Malevolent Shrine",
+        "Horizon of the Captivating Ocean"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما اسم تمدد المجال الخاص بـ ماهيتو؟",
+      "questionText_en": "What is the name of Mahito's Domain Expansion?",
+      "options_ar": [
+        "تجسيد الكمال الذاتي",
+        "الضريح الخبيث",
+        "الفراغ اللانهائي",
+        "الحديد الأسود"
+      ],
+      "options_en": [
+        "Self-Embodiment of Perfection",
+        "Malevolent Shrine",
+        "Unlimited Void",
+        "Black Iron"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "ما اسم الحدث السنوي للتنافس بين مدرستي جوجوتسو في طوكيو وكيوتو؟",
+      "questionText_en": "What is the name of the annual competition event between Tokyo and Kyoto Jujutsu High?",
+      "options_ar": [
+        "حدث التبادل الشقيق",
+        "بطولة القوة",
+        "مهرجان الرياضة",
+        "قتالات النخبة"
+      ],
+      "options_en": [
+        "Kyoto Sister School Goodwill Event",
+        "Tournament of Power",
+        "Sports Festival",
+        "Elite Combat"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما هي الأداة الموسيقية التي يستخدمها مدير مدرسة كيوتو (غاكوغانجي) لإطلاق طاقته؟",
+      "questionText_en": "What musical instrument does Kyoto Principal Gakuganji use to launch cursed energy?",
+      "options_ar": [
+        "جيتار كهربائي",
+        "بيانو",
+        "طبلة",
+        "كمان"
+      ],
+      "options_en": [
+        "Electric Guitar",
+        "Piano",
+        "Drum",
+        "Violin"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "ما هي المرتبة أو الدرجة الرسمية لـ جوجو ساتورو في مجتمع الجوجوتسو؟",
+      "questionText_en": "What is the official Jujutsu rank of Gojo Satoru?",
+      "options_ar": [
+        "درجة خاصة",
+        "الدرجة الأولى",
+        "الدرجة الأولى الخاصة",
+        "الدرجة الثانية"
+      ],
+      "options_en": [
+        "Special Grade",
+        "Grade 1",
+        "Special Grade 1",
+        "Grade 2"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "من هو الشخص الذي استطاع قتل توجي فوشيغورو في الماضي؟",
+      "questionText_en": "Who managed to kill Toji Fushiguro in the past?",
+      "options_ar": [
+        "جوجو ساتورو",
+        "جيتو سوغورو",
+        "ميجومي فوشيجورو",
+        "ناوبيتو زينين"
+      ],
+      "options_en": [
+        "Gojo Satoru",
+        "Geto Suguru",
+        "Megumi Fushiguro",
+        "Naobito Zenin"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "ما اسم السلاح الملعون الذي استخدمه توجي لإبطال تقنية جوجو اللامتناهية؟",
+      "questionText_en": "What is the name of the cursed tool Toji used to negate Gojo's Limitless?",
+      "options_ar": [
+        "رمح السماء المقلوب",
+        "سحاب اللعب",
+        "نصل الأسد",
+        "سيف التصلب"
+      ],
+      "options_en": [
+        "Inverted Spear of Heaven",
+        "Playful Cloud",
+        "Lion Blade",
+        "Hardened Sword"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "ما اسم تقنية يوجي البدائية التي تتأخر فيها الطاقة الملعونة عن الضربة الجسدية؟",
+      "questionText_en": "What is Yuji's initial technique where cursed energy lags behind the physical hit?",
+      "options_ar": [
+        "القبضة المتشعبة",
+        "الوميض الأسود",
+        "قبضة التنين",
+        "الضربة المؤجلة"
+      ],
+      "options_en": [
+        "Divergent Fist",
+        "Black Flash",
+        "Dragon Fist",
+        "Delayed Strike"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "ما هي الظاهرة التي تحدث عندما تتدفق الطاقة الملعونة في غضون 0.000001 ثانية من الضربة الجسدية؟",
+      "questionText_en": "What is the phenomenon where cursed energy flashes within 0.000001 seconds of a physical hit?",
+      "options_ar": [
+        "الوميض الأسود",
+        "القبضة المتشعبة",
+        "التمدد المطلق",
+        "الانفجار الروحي"
+      ],
+      "options_en": [
+        "Black Flash",
+        "Divergent Fist",
+        "Domain Amplification",
+        "Soul Burst"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما هي التقنية الملعونة الأصلية الخاصة بـ جيتو سوغورو؟",
+      "questionText_en": "What is the original Cursed Technique of Geto Suguru?",
+      "options_ar": [
+        "التلاعب بالأرواح الملعونة",
+        "الدم الملعون",
+        "التحكم بالظل",
+        "تفكيك الأجسام"
+      ],
+      "options_en": [
+        "Cursed Spirit Manipulation",
+        "Cursed Blood",
+        "Shadow Control",
+        "Object Dismantling"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "ما اسم الأداة ذات الدرجة الخاصة التي استُخدمت لختم جوجو ساتورو في شيبويا؟",
+      "questionText_en": "What is the Special Grade object used to seal Gojo Satoru in Shibuya?",
+      "options_ar": [
+        "حدود السجن (Prison Realm)",
+        "مكعب الجحيم",
+        "صندوق الموتى",
+        "قفل الروح"
+      ],
+      "options_en": [
+        "Prison Realm",
+        "Hell Cube",
+        "Dead Box",
+        "Soul Lock"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "من هو الكيان الخالد المسؤول عن الحفاظ على الحواجز الأمنية لمدارس الجوجوتسو في اليابان؟",
+      "questionText_en": "Who is the immortal entity responsible for maintaining barriers in Japan?",
+      "options_ar": [
+        "ماستر تينغين",
+        "الرئيس ياغا",
+        "سوكونا",
+        "كينجاكو"
+      ],
+      "options_en": [
+        "Master Tengen",
+        "Principal Yaga",
+        "Sukuna",
+        "Kenjaku"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "كم عدد الأذرع التي كانت لـ سوكونا في شكله الحقيقي الأصلي في عصر هييان؟",
+      "questionText_en": "How many arms did Sukuna have in his original true Heian Era form?",
+      "options_ar": [
+        "4 أذرع",
+        "2 ذراعين",
+        "6 أذرع",
+        "8 أذرع"
+      ],
+      "options_en": [
+        "4 arms",
+        "2 arms",
+        "6 arms",
+        "8 arms"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما اسم التقنية الملعونة الخاصة بـ نوبارا كوغيساكي؟",
+      "questionText_en": "What is the name of Nobara Kugisaki's Cursed Technique?",
+      "options_ar": [
+        "تقنية دمية القش",
+        "تقنية المسامير السوداء",
+        "تقنية اللعنة التنازلية",
+        "تقنية الظل الممتد"
+      ],
+      "options_en": [
+        "Straw Doll Technique",
+        "Black Nails Technique",
+        "Decreasing Curse",
+        "Extended Shadow"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "ما هي الأدوات الأساسية التي تستخدمها نوبارا لتفعيل لعنتها؟",
+      "questionText_en": "What are the primary tools used by Nobara to trigger her curse?",
+      "options_ar": [
+        "مطرقة ومسامير ودمية قش",
+        "سيف قصير وخيوط",
+        "مسدس طاقة",
+        "أوراق تعويذات"
+      ],
+      "options_en": [
+        "Hammer, Nails, and Straw Doll",
+        "Dagger and Threads",
+        "Energy Pistol",
+        "Talisman Papers"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "ما هو اسم النمط أو القلب الثاني لـ باندا (الذي يشبه الوحش الضخم القوي)؟",
+      "questionText_en": "What is the name of Panda's second powerful beast-like core?",
+      "options_ar": [
+        "نواة الغوريلا",
+        "نواة التنين",
+        "نواة الديناصور",
+        "نواة الأسد"
+      ],
+      "options_en": [
+        "Gorilla Core",
+        "Dragon Core",
+        "Dinosaur Core",
+        "Lion Core"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "ما هي الحيوانات الملعونة التي تستخدمها مي مي في استطلاعها وتقنيتها القاتلة؟",
+      "questionText_en": "What animals does Mei Mei use for scouting and her deadly technique?",
+      "options_ar": [
+        "الغربان",
+        "الذئاب",
+        "الخفافيش",
+        "الأفاعي"
+      ],
+      "options_en": [
+        "Crows",
+        "Wolves",
+        "Bats",
+        "Snakes"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "على ماذا يحتوي رأس الروح الملعونة 'جوجو' (Jogo) كجزء من تصميمه؟",
+      "questionText_en": "What does the head of the cursed spirit Jogo resemble?",
+      "options_ar": [
+        "بركان",
+        "إعصار",
+        "موجة بحر",
+        "صخرة مكسورة"
+      ],
+      "options_en": [
+        "A Volcano",
+        "A Tornado",
+        "An Ocean Wave",
+        "A Broken Rock"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "ما هو العنصر الطبيعي الذي تتحكم فيه الروح الملعونة 'هانامي'؟",
+      "questionText_en": "What natural element does the cursed spirit Hanami control?",
+      "options_ar": [
+        "النباتات والأشجار",
+        "الماء والجليد",
+        "النار والحمم",
+        "البرق والرياح"
+      ],
+      "options_en": [
+        "Plants and Trees",
+        "Water and Ice",
+        "Fire and Lava",
+        "Lightning and Wind"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "ما هو الشكل الحيواني الملعون الذي يمثله داغون (Dagon) قبل تحوله الأخير؟",
+      "questionText_en": "What animal form does Dagon resemble before his final transformation?",
+      "options_ar": [
+        "أخطبوط / كائن بحري",
+        "حشرة طائرة",
+        "كلب ضخم",
+        "طائر جارح"
+      ],
+      "options_en": [
+        "An Octopus / Sea creature",
+        "A Flying Insect",
+        "A Huge Dog",
+        "A Prey Bird"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما اسم وعاء نجمة البلازما التي كان يجب على جوجو وجيتو حمايتها في الماضي؟",
+      "questionText_en": "What is the name of the Star Plasma Vessel that Gojo and Geto had to protect?",
+      "options_ar": [
+        "ريكو أماناي",
+        "ميساكي",
+        "تسوميكي",
+        "يوتاكا"
+      ],
+      "options_en": [
+        "Riko Amanai",
+        "Misaki",
+        "Tsumiki",
+        "Yutaka"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "ما اسم الجماعة الدينية التي استأجرت توجي لقتل وعاء نجمة البلازما؟",
+      "questionText_en": "What is the name of the group that hired Toji to kill the Star Plasma Vessel?",
+      "options_ar": [
+        "جمعية وعاء الوقت (Time Vessel Association)",
+        "طائفة اللعنة الأبدية",
+        "منظمة الظلال",
+        "حلف النخبة"
+      ],
+      "options_en": [
+        "Time Vessel Association",
+        "Eternal Curse Cult",
+        "Shadow Organization",
+        "Elite Alliance"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "من هو الشخص الذي أطلق النار وقتل ريكو أماناي أمام جيتو؟",
+      "questionText_en": "Who shot and killed Riko Amanai right in front of Geto?",
+      "options_ar": [
+        "توجي فوشيغورو",
+        "كينجاكو",
+        "ناويتو زينين",
+        "ساحر مجهول"
+      ],
+      "options_en": [
+        "Toji Fushiguro",
+        "Kenjaku",
+        "Naobito Zenin",
+        "An unknown sorcerer"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "ما هو نوع الفتيات المفضل لدى يوجي إيتادوري (والذي بسببه أصبح صديق تودو المقرب)؟",
+      "questionText_en": "What is Yuji Itadori's favorite type of girls?",
+      "options_ar": [
+        "طويلات القامة مثل جينيفر لورانس",
+        "قصيرات وهادئات",
+        "ذوات شعر أحمر",
+        "الساحرات القويات"
+      ],
+      "options_en": [
+        "Tall girls with a big ass like Jennifer Lawrence",
+        "Short and quiet",
+        "Red-haired girls",
+        "Strong sorcerers"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "ما اسم الآيدول / المغنية المفضلة لدى أوي تودو والتي يتخيلها دائماً؟",
+      "questionText_en": "What is the name of Aoi Todo's favorite pop idol?",
+      "options_ar": [
+        "تاكادا تشان",
+        "ساكورا تشان",
+        "رين تشان",
+        "ايومي تشان"
+      ],
+      "options_en": [
+        "Takada-chan",
+        "Sakura-chan",
+        "Rin-chan",
+        "Ayumi-chan"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "ما هو شكل الشيجيكامي الخاص بـ جونبي يوشينو (Junpei) وما هي قدرته؟",
+      "questionText_en": "What is the shape of Junpei Yoshino's Shikigami and its power?",
+      "options_ar": [
+        "قنديل بحر يفرز السموم",
+        "كلب يهاجم بالأنياب",
+        "طائر يطلق الريش",
+        "درع جليدي"
+      ],
+      "options_en": [
+        "A Jellyfish that secretes poison",
+        "A Dog with sharp fangs",
+        "A Bird shooting feathers",
+        "An Ice shield"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "من هو الشخص الذي قام بتحويل جونبي إلى مسخ ملعون ومات بسبب ذلك؟",
+      "questionText_en": "Who transformed Junpei into a transfigured human, causing his death?",
+      "options_ar": [
+        "ماهيتو",
+        "سوكونا",
+        "كينجاكو",
+        "جوجو"
+      ],
+      "options_en": [
+        "Mahito",
+        "Sukuna",
+        "Kenjaku",
+        "Jogo"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "كل كم سنة يجب على ماستر تينغين الاندماج مع وعاء جديد ليبقى بشرياً؟",
+      "questionText_en": "Every how many years must Master Tengen merge with a new vessel?",
+      "options_ar": [
+        "500 سنة",
+        "100 سنة",
+        "1000 سنة",
+        "200 سنة"
+      ],
+      "options_en": [
+        "500 years",
+        "100 years",
+        "1000 years",
+        "200 years"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "ما هو الشيء الذي تفعله يوتاهيمي إيوري لتفعيل وتضخيم طاقة السحرة من حولها؟",
+      "questionText_en": "What does Utahime Iori perform to amplify the cursed energy of nearby sorcerers?",
+      "options_ar": [
+        "الغناء والرقص الطقسي",
+        "شرب الشاي",
+        "رسم تعويذات على الأرض",
+        "العزف على الفلوت"
+      ],
+      "options_en": [
+        "Singing and Ritual Dancing",
+        "Drinking tea",
+        "Drawing talismans",
+        "Playing the flute"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم الأسلوب القتالي بالسيف الذي تستخدمه كاسومي ميوا (Miwa) لحماية نفسها؟",
+      "questionText_en": "What is the sword style used by Kasumi Miwa to protect herself?",
+      "options_ar": [
+        "أسلوب الظل الجديد (New Shadow Style)",
+        "أسلوب الكاتانا السري",
+        "نصل اللعنة الممتد",
+        "النمط الإلهي الثاني"
+      ],
+      "options_en": [
+        "New Shadow Style",
+        "Secret Katana Style",
+        "Extended Cursed Blade",
+        "Second Divine Style"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "ما هو الاسم الحقيقي للساحر الذي يتحكم في الدمية 'ميخامارو' عن بعد؟",
+      "questionText_en": "What is the real name of the sorcerer controlling Mechamaru?",
+      "options_ar": [
+        "كوكيتشي موتا",
+        "توجي زينين",
+        "أراتا نيتا",
+        "جينترا"
+      ],
+      "options_en": [
+        "Kokichi Muta",
+        "Toji Zenin",
+        "Arata Nitta",
+        "Gintra"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما الذي كان يعاني منه كوكيتشي موتا كقيد سماوي مقابل طاقته الضخمة ومداها؟",
+      "questionText_en": "What was Kokichi Muta's Heavenly Restriction in exchange for his massive energy range?",
+      "options_ar": [
+        "جسد هش وحساس جداً لدرجة الألم من الضوء",
+        "فقدان البصر والسمع",
+        "عدم القدرة على النوم",
+        "عمر قصير لا يتعدى 20 سنة"
+      ],
+      "options_en": [
+        "A fragile body extremely sensitive to light and skin pain",
+        "Loss of sight and hearing",
+        "Inability to sleep",
+        "Short lifespan of 20 years maximum"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "ماذا طلب ميخامارو (كوكيتشي) من ماهيتو وكينجاكو مقابل تزويدهم بالمعلومات؟",
+      "questionText_en": "What did Mechamaru ask Mahito for in exchange for information?",
+      "options_ar": [
+        "شفاء جسده بالكامل بتقنية التحول الخامل",
+        "قتل عائلة زينين",
+        "إعطائه روحاً ملعونة قوية",
+        "مساعدته ليكون درجة خاصة"
+      ],
+      "options_en": [
+        "Healing his body completely using Idle Transfiguration",
+        "Killing the Zenin clan",
+        "Giving him a strong cursed spirit",
+        "Helping him become a special grade"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "ما اسم تقنية المتفجرات الملعونة الفتاكة التي ابتكرها تشوسو بدمه؟",
+      "questionText_en": "What is the name of the deadly blood explosion technique created by Choso?",
+      "options_ar": [
+        "المستعر الأعظم (Supernova)",
+        "الدم الثاقب",
+        "النجم الساقط",
+        "قنبلة الوريد"
+      ],
+      "options_en": [
+        "Supernova",
+        "Piercing Blood",
+        "Falling Star",
+        "Vein Bomb"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "ما اسم تابع سوكونا المخلص من عصر هييان والذي يتحكم في الجليد؟",
+      "questionText_en": "What is the name of Sukuna's loyal follower from the Heian era who controls ice?",
+      "options_ar": [
+        "أورامي (Uraume)",
+        "كينجاكو",
+        "يوروزو",
+        "هانامي"
+      ],
+      "options_en": [
+        "Uraume",
+        "Kenjaku",
+        "Yorozu",
+        "Hanami"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "ما هو العصر التاريخي الذي عاش فيه سوكونا كبشري وكان العصر الذهبي للجوجوتسو؟",
+      "questionText_en": "What historical era was known as the Golden Age of Jujutsu where Sukuna lived as a human?",
+      "options_ar": [
+        "عصر هييان (Heian Era)",
+        "عصر إيدو",
+        "عصر ميجي",
+        "عصر كاماكورا"
+      ],
+      "options_en": [
+        "Heian Era",
+        "Edo Era",
+        "Meiji Era",
+        "Kamakura Era"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "ما اسم الأخت الكبرى لميغومي فوشيغورو التي وقعت تحت تأثير لعنة الغيبوبة؟",
+      "questionText_en": "What is the name of Megumi Fushiguro's older sister who fell into a cursed coma?",
+      "options_ar": [
+        "تسوميكي فوشيغورو",
+        "مكي زينين",
+        "ماي زينين",
+        "شوكو إيلييه"
+      ],
+      "options_en": [
+        "Tsumiki fushiguro",
+        "Maki Zenin",
+        "Mai Zenin",
+        "Shoko Ieiri"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

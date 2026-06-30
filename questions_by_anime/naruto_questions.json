@@ -1,0 +1,960 @@
+{
+  "anime": "Naruto",
+  "key": "naruto",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "مين هو النينجا الملقب بـ وميض كونوها الأصفر؟",
+      "questionText_en": "Who is the Yellow Flash of Konoha?",
+      "options_ar": [
+        "كاكاشي",
+        "جيرايا",
+        "ميناتو",
+        "إيتاشي"
+      ],
+      "options_en": [
+        "Kakashi",
+        "Jiraiya",
+        "Minato",
+        "Itachi"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "مين الشخص اللي قتل الهوكاجي الثالث في غزو كونوها؟",
+      "questionText_en": "Who killed the Third Hokage?",
+      "options_ar": [
+        "إيتاتشي",
+        "أوروتشيمارو",
+        "باين",
+        "مادارا"
+      ],
+      "options_en": [
+        "Itachi",
+        "Orochimaru",
+        "Pain",
+        "Madara"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "ما اسم الثعلب ذو الذيول التسعة المختوم داخل ناروتو؟",
+      "questionText_en": "What is the name of the Nine-Tails fox?",
+      "options_ar": [
+        "شوكاكو",
+        "كوراما",
+        "غيوكي",
+        "ماتاتابي"
+      ],
+      "options_en": [
+        "Shukaku",
+        "Kurama",
+        "Gyuki",
+        "Matatabi"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما العبارة الشهيرة لمادارا ضد الكاجي الخمسة بخصوص النسخ؟",
+      "questionText_en": "What is Madara's famous line against the 5 Kage?",
+      "options_ar": [
+        "هل تريد النسخ بالسوسانو؟",
+        "الخوف ليس خطيئة",
+        "العالم مليء بالألم",
+        "أنا الإله الجديد"
+      ],
+      "options_en": [
+        "Do you want clones to use Susanoo?",
+        "Fear is not sin",
+        "World is full of pain",
+        "I am the new God"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "من هو النينجا الطبي المسؤول عن تدريب ساكورا؟",
+      "questionText_en": "Who trained Sakura in medical ninjutsu?",
+      "options_ar": [
+        "تسونادي",
+        "شيزوني",
+        "كوروناي",
+        "كوشينا"
+      ],
+      "options_en": [
+        "Tsunade",
+        "Shizune",
+        "Kurenai",
+        "Kushina"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "ما اسم المنظمة التي أسسها ياهيكو لحماية السلام قديماً؟",
+      "questionText_en": "What organization was founded by Yahiko?",
+      "options_ar": [
+        "الأنبو",
+        "الأكاتسكي",
+        "التاكا",
+        "الساموراي"
+      ],
+      "options_en": [
+        "Anbu",
+        "Akatsuki",
+        "Taka",
+        "Samurai"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "أي عين يمتلكها كاكاشي هاتاكي وحصل عليها كهدية؟",
+      "questionText_en": "Which eye does Kakashi possess?",
+      "options_ar": [
+        "البياكوغان",
+        "الرينينغان",
+        "الشارينغان",
+        "التينسيغان"
+      ],
+      "options_en": [
+        "Byakugan",
+        "Rinnegan",
+        "Sharingan",
+        "Tenseigan"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "من أول شخص اعترف بناروتو وحماه في الحلقة الأولى؟",
+      "questionText_en": "Who first acknowledged Naruto?",
+      "options_ar": [
+        "كاكاشي",
+        "إيروكا",
+        "جيرايا",
+        "ساسكي"
+      ],
+      "options_en": [
+        "Kakashi",
+        "Iruka",
+        "Jiraiya",
+        "Sasuke"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "ما التقنية المحرمة لإعادة إحياء الموتى التي استخدمها كابوتو؟",
+      "questionText_en": "What is the forbidden reanimation jutsu?",
+      "options_ar": [
+        "الإيدو تينسي",
+        "الشينرا تينسي",
+        "البريدو تينسي",
+        "الكاموي"
+      ],
+      "options_en": [
+        "Edo Tensei",
+        "Shinra Tensei",
+        "Predu Tensei",
+        "Kamui"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "من هو الصديق المقرب الذي أعطى كاكاشي عين الشارينغان؟",
+      "questionText_en": "Who gave Kakashi his Sharingan?",
+      "options_ar": [
+        "أوبيتو",
+        "شيسوي",
+        "إيتاتشي",
+        "مادارا"
+      ],
+      "options_en": [
+        "Obito",
+        "Shisui",
+        "Itachi",
+        "Madara"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "ما اسم عشيرة ناروتو المتميزة بتشاكرا ضخمة وشعر أحمر غالباً؟",
+      "questionText_en": "What is Naruto's clan name?",
+      "options_ar": [
+        "أوزوماكي",
+        "أوتشيها",
+        "هيوغا",
+        "سينجو"
+      ],
+      "options_en": [
+        "Uzumaki",
+        "Uchiha",
+        "Hyuuga",
+        "Senju"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "من هو الهوكاجي السادس لقرية كونوها بعد تسونادي؟",
+      "questionText_en": "Who is the 6th Hokage?",
+      "options_ar": [
+        "دانزو",
+        "كاكاشي",
+        "ناروتو",
+        "ميندو"
+      ],
+      "options_en": [
+        "Danzo",
+        "Kakashi",
+        "Naruto",
+        "Mindo"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "ما العين الأقوى والأساسية التي تملكها عشيرة هيوغا؟",
+      "questionText_en": "Which eye belongs to the Hyuga clan?",
+      "options_ar": [
+        "البياكوغان",
+        "الشارينغان",
+        "الرينينغان",
+        "الرينشارينغان"
+      ],
+      "options_en": [
+        "Byakugan",
+        "Sharingan",
+        "Rinnegan",
+        "Rinnesharingan"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما اسم ابن ناروتو أوزوماكي وبطل الجيل الجديد؟",
+      "questionText_en": "What is Naruto's son's name?",
+      "options_ar": [
+        "بوروتو",
+        "كاواكي",
+        "ميتسوكي",
+        "شيكاداي"
+      ],
+      "options_en": [
+        "Boruto",
+        "Kawaki",
+        "Mitsuki",
+        "Shikadai"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "ما هي التقنية أو الطور الأقوى الذي تعلمه جيرايا في جبل ميوبوكو؟",
+      "questionText_en": "What is Jiraiya's strongest mode?",
+      "options_ar": [
+        "طور الناسك",
+        "الراسينغان الكبرى",
+        "السوسانو",
+        "الكيوبي الكلي"
+      ],
+      "options_en": [
+        "Sage Mode",
+        "Giant Rasengan",
+        "Susanoo",
+        "Full Kyuubi"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "من هو النينجا الأسطوري الذي أباد عشيرة الأوتشيها بالكامل؟",
+      "questionText_en": "Who massacred the Uchiha clan?",
+      "options_ar": [
+        "إيتاشي",
+        "ساسكي",
+        "مادارا",
+        "أوبيتو"
+      ],
+      "options_en": [
+        "Itachi",
+        "Sasuke",
+        "Madara",
+        "Obito"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما هو اسم الوحش ذو الذيل الواحد (الخاص بغارا)؟",
+      "questionText_en": "What is the One-Tail beast name?",
+      "options_ar": [
+        "شوكاكو",
+        "ماتاتابي",
+        "إيسوبو",
+        "كوراما"
+      ],
+      "options_en": [
+        "Shukaku",
+        "Matatabi",
+        "Isobu",
+        "Kurama"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "من هو المعلم الأول لناروتو وساسكي وساكورا (الفريق 7)؟",
+      "questionText_en": "Who was the leader of Team 7?",
+      "options_ar": [
+        "كاكاشي هاتاكي",
+        "جيرايا",
+        "أسوما",
+        "غاي"
+      ],
+      "options_en": [
+        "Kakashi Hatake",
+        "Jiraiya",
+        "Asuma",
+        "Guy"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "ما هي القوة البصرية الخاصة التي تفعلت لدى ساسكي بعد موت إيتاشي؟",
+      "questionText_en": "What eye did Sasuke unlock after Itachi's death?",
+      "options_ar": [
+        "المانجيكيو شارينغان الابدية",
+        "الرينينغان",
+        "البياكوغان",
+        "الرينشارينغان"
+      ],
+      "options_en": [
+        "Eternal Mangekyo",
+        "Rinnegan",
+        "Byakugan",
+        "Rinnesharingan"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "من هو مبتكر تقنية الراسينغان (Rasengan)؟",
+      "questionText_en": "Who created the Rasengan?",
+      "options_ar": [
+        "ميناتو ناميكازي",
+        "ناروتو",
+        "جيرايا",
+        "كاكاشي"
+      ],
+      "options_en": [
+        "Minato Namikaze",
+        "Naruto",
+        "Jiraiya",
+        "Kakashi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "ما اسم القرية التي ينتمي إليها غارا؟",
+      "questionText_en": "What is Gaara's village called?",
+      "options_ar": [
+        "قرية الرمل المخفية",
+        "قرية الصوت",
+        "قرية الضباب",
+        "قرية المطر"
+      ],
+      "options_en": [
+        "Hidden Sand",
+        "Hidden Sound",
+        "Hidden Mist",
+        "Hidden Rain"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "من هو النينجا الذي يعتبر مستخدم تقنية ثماني بوابات دموية ضد مادارا؟",
+      "questionText_en": "Who opened the 8 Gates against Madara?",
+      "options_ar": [
+        "مايت غاي",
+        "روك لي",
+        "نيجي",
+        "كاكاشي"
+      ],
+      "options_en": [
+        "Might Guy",
+        "Rock Lee",
+        "Neji",
+        "Kakashi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما هو اسم السيف الشهير والخاص بـ كيسامي الحوت؟",
+      "questionText_en": "What is Kisame's main sword name?",
+      "options_ar": [
+        "ساميهادا",
+        "كوساناغي",
+        "توتسوكا",
+        "كيبا"
+      ],
+      "options_en": [
+        "Samehada",
+        "Kusanagi",
+        "Totsuka",
+        "Kiba"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "من هو الشخص الحقيقي الذي كان يتحكم في باين (Pain) من الخلف؟",
+      "questionText_en": "Who was the real person controlling Pain?",
+      "options_ar": [
+        "ناغاتو",
+        "ياهيكو",
+        "أوبيتو",
+        "مادارا"
+      ],
+      "options_en": [
+        "Nagato",
+        "Yahiko",
+        "Obito",
+        "Madara"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "ما اسم التقنية البصرية الخاصة بـ أوبيتو التي تجعله غير ملموس؟",
+      "questionText_en": "What is Obito's space-time jutsu name?",
+      "options_ar": [
+        "كاموي",
+        "اماتيراسو",
+        "تسوكيومي",
+        "إيزانامي"
+      ],
+      "options_en": [
+        "Kamui",
+        "Amaterasu",
+        "Tsukuyomi",
+        "Izanami"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "من هو الهوكاجي الأول ومؤسس قرية كونوها؟",
+      "questionText_en": "Who was the First Hokage?",
+      "options_ar": [
+        "هاشيراما سينجو",
+        "توبيراما",
+        "ميناتو",
+        "ساروتوبي"
+      ],
+      "options_en": [
+        "Hashirama Senju",
+        "Tobirama",
+        "Minato",
+        "Sarutobi"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "ما اسم النيران السوداء التي لا تنطفئ وتملكها عشيرة الأوتشيها؟",
+      "questionText_en": "What is the unquenchable black fire?",
+      "options_ar": [
+        "اماتيراسو",
+        "تسوكيومي",
+        "شينرا تينسي",
+        "سوسانو"
+      ],
+      "options_en": [
+        "Amaterasu",
+        "Tsukuyomi",
+        "Shinra Tensei",
+        "Susanoo"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "من هو الجينشوريكي الخاص بالوحش ذو الثمانية ذيول (غيوكي)؟",
+      "questionText_en": "Who is the Eight-Tails Jinchuriki?",
+      "options_ar": [
+        "كيلر بي",
+        "غارا",
+        "يوجيتو",
+        "ناروتو"
+      ],
+      "options_en": [
+        "Killer Bee",
+        "Gaara",
+        "Yugito",
+        "Naruto"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "ما اسم الأخت الكبرى لـ غارا وتستعمل المروحة العملاقة؟",
+      "questionText_en": "Who is Gaara's older sister?",
+      "options_ar": [
+        "تيماري",
+        "تنتن",
+        "إينو",
+        "هيناتا"
+      ],
+      "options_en": [
+        "Temari",
+        "Tenten",
+        "Ino",
+        "Hinata"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "من هو النينجا الذي يعتبر ابن الهوكاجي الثالث ومعلم الفريق 10؟",
+      "questionText_en": "Who was the leader of Team 10 and 3rd Hokage's son?",
+      "options_ar": [
+        "أسوما ساروتوبي",
+        "كوناهامارو",
+        "دانزو",
+        "أوروتشيمارو"
+      ],
+      "options_en": [
+        "Asuma Sarutobi",
+        "Konohamaru",
+        "Danzo",
+        "Orochimaru"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "ما هي التقنية المفضلة والأكثر استخداماً لناروتو لنسخ نفسه؟",
+      "questionText_en": "What is Naruto's signature clone jutsu?",
+      "options_ar": [
+        "تعدد نسخ الظل",
+        "نسخ الماء",
+        "الاستبدال",
+        "التحول"
+      ],
+      "options_en": [
+        "Shadow Clone",
+        "Water Clone",
+        "Substitution",
+        "Transformation"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "مين الشخص اللي قتل الهوكاجي الثالث؟ (#32)",
+      "questionText_en": "Who killed the Third Hokage? (#32)",
+      "options_ar": [
+        "إيتاتشي",
+        "أوروتشيمارو",
+        "باين",
+        "مادارا"
+      ],
+      "options_en": [
+        "Itachi",
+        "Orochimaru",
+        "Pain",
+        "Madara"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "ما اسم الثعلب ذو الذيول التسعة؟ (#33)",
+      "questionText_en": "What is the name of the Nine-Tails fox? (#33)",
+      "options_ar": [
+        "شوكاكو",
+        "كوراما",
+        "غيوكي",
+        "ماتاتابي"
+      ],
+      "options_en": [
+        "Shukaku",
+        "Kurama",
+        "Gyuki",
+        "Matatabi"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما العبارة الشهيرة لمادارا ضد الكاجي؟ (#34)",
+      "questionText_en": "What is Madara's famous line against the 5 Kage? (#34)",
+      "options_ar": [
+        "هل تريد النسخ بالسوسانو؟",
+        "الخوف ليس خطيئة",
+        "العالم مليء بالألم",
+        "أنا الإله الجديد"
+      ],
+      "options_en": [
+        "Do you want clones to use Susanoo?",
+        "Fear is not sin",
+        "World is full of pain",
+        "I am the new God"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "من هو النينجا الطبي المسؤول عن تدريب ساكورا؟ (#35)",
+      "questionText_en": "Who is the medical ninja that trained Sakura? (#35)",
+      "options_ar": [
+        "تسونادي",
+        "شيزوني",
+        "كوروناي",
+        "كوشينا"
+      ],
+      "options_en": [
+        "Tsunade",
+        "Shizune",
+        "Kurenai",
+        "Kushina"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "ما اسم المنظمة التي أسسها ياهيكو؟ (#36)",
+      "questionText_en": "What is the name of the organization founded by Yahiko? (#36)",
+      "options_ar": [
+        "الأنبو",
+        "الأكاتسكي",
+        "التاكا",
+        "الساموراي"
+      ],
+      "options_en": [
+        "Anbu",
+        "Akatsuki",
+        "Taka",
+        "Samurai"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "أي عين يمتلكها كاكاشي؟ (#37)",
+      "questionText_en": "Which eye does Kakashi possess? (#37)",
+      "options_ar": [
+        "البياكوغان",
+        "الرينينغان",
+        "الشارينغان",
+        "التينسيغان"
+      ],
+      "options_en": [
+        "Byakugan",
+        "Rinnegan",
+        "Sharingan",
+        "Tenseigan"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "من أول شخص اعترف بناروتو في طفولته؟ (#38)",
+      "questionText_en": "Who was the first person to acknowledge Naruto? (#38)",
+      "options_ar": [
+        "كاكاشي",
+        "إيروكا",
+        "جيرايا",
+        "ساسكي"
+      ],
+      "options_en": [
+        "Kakashi",
+        "Iruka",
+        "Jiraiya",
+        "Sasuke"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "ما التقنية المحرمة لإعادة إحياء الموتى؟ (#39)",
+      "questionText_en": "What is the forbidden jutsu to reanimate the dead? (#39)",
+      "options_ar": [
+        "الإيدو تينسي",
+        "الشينرا تينسي",
+        "البريدو تينسي",
+        "الكاموي"
+      ],
+      "options_en": [
+        "Edo Tensei",
+        "Shinra Tensei",
+        "Predu Tensei",
+        "Kamui"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "من هو الصديق الذي أعطى كاكاشي الشارينغان؟ (#40)",
+      "questionText_en": "Who is the friend who gave Kakashi his Sharingan? (#40)",
+      "options_ar": [
+        "أوبيتو",
+        "شيسوي",
+        "إيتاتشي",
+        "مادارا"
+      ],
+      "options_en": [
+        "Obito",
+        "Shisui",
+        "Itachi",
+        "Madara"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "مين هو النينجا الملقب بـ وميض كونوها الأصفر؟ (#41)",
+      "questionText_en": "Who is known as the Yellow Flash of Konoha? (#41)",
+      "options_ar": [
+        "كاكاشي",
+        "جيرايا",
+        "ميناتو",
+        "إيتاشي"
+      ],
+      "options_en": [
+        "Kakashi",
+        "Jiraiya",
+        "Minato",
+        "Itachi"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "مين الشخص اللي قتل الهوكاجي الثالث؟ (#42)",
+      "questionText_en": "Who killed the Third Hokage? (#42)",
+      "options_ar": [
+        "إيتاتشي",
+        "أوروتشيمارو",
+        "باين",
+        "مادارا"
+      ],
+      "options_en": [
+        "Itachi",
+        "Orochimaru",
+        "Pain",
+        "Madara"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما اسم الثعلب ذو الذيول التسعة؟ (#43)",
+      "questionText_en": "What is the name of the Nine-Tails fox? (#43)",
+      "options_ar": [
+        "شوكاكو",
+        "كوراما",
+        "غيوكي",
+        "ماتاتابي"
+      ],
+      "options_en": [
+        "Shukaku",
+        "Kurama",
+        "Gyuki",
+        "Matatabi"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "ما العبارة الشهيرة لمادارا ضد الكاجي؟ (#44)",
+      "questionText_en": "What is Madara's famous line against the 5 Kage? (#44)",
+      "options_ar": [
+        "هل تريد النسخ بالسوسانو؟",
+        "الخوف ليس خطيئة",
+        "العالم مليء بالألم",
+        "أنا الإله الجديد"
+      ],
+      "options_en": [
+        "Do you want clones to use Susanoo?",
+        "Fear is not sin",
+        "World is full of pain",
+        "I am the new God"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "من هو النينجا الطبي المسؤول عن تدريب ساكورا؟ (#45)",
+      "questionText_en": "Who is the medical ninja that trained Sakura? (#45)",
+      "options_ar": [
+        "تسونادي",
+        "شيزوني",
+        "كوروناي",
+        "كوشينا"
+      ],
+      "options_en": [
+        "Tsunade",
+        "Shizune",
+        "Kurenai",
+        "Kushina"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "ما اسم المنظمة التي أسسها ياهيكو؟ (#46)",
+      "questionText_en": "What is the name of the organization founded by Yahiko? (#46)",
+      "options_ar": [
+        "الأنبو",
+        "الأكاتسكي",
+        "التاكا",
+        "الساموراي"
+      ],
+      "options_en": [
+        "Anbu",
+        "Akatsuki",
+        "Taka",
+        "Samurai"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "أي عين يمتلكها كاكاشي؟ (#47)",
+      "questionText_en": "Which eye does Kakashi possess? (#47)",
+      "options_ar": [
+        "البياكوغان",
+        "الرينينغان",
+        "الشارينغان",
+        "التينسيغان"
+      ],
+      "options_en": [
+        "Byakugan",
+        "Rinnegan",
+        "Sharingan",
+        "Tenseigan"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "من أول شخص اعترف بناروتو في طفولته؟ (#48)",
+      "questionText_en": "Who was the first person to acknowledge Naruto? (#48)",
+      "options_ar": [
+        "كاكاشي",
+        "إيروكا",
+        "جيرايا",
+        "ساسكي"
+      ],
+      "options_en": [
+        "Kakashi",
+        "Iruka",
+        "Jiraiya",
+        "Sasuke"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "ما التقنية المحرمة لإعادة إحياء الموتى؟ (#49)",
+      "questionText_en": "What is the forbidden jutsu to reanimate the dead? (#49)",
+      "options_ar": [
+        "الإيدو تينسي",
+        "الشينرا تينسي",
+        "البريدو تينسي",
+        "الكاموي"
+      ],
+      "options_en": [
+        "Edo Tensei",
+        "Shinra Tensei",
+        "Predu Tensei",
+        "Kamui"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "من هو الصديق الذي أعطى كاكاشي الشارينغان؟ (#50)",
+      "questionText_en": "Who is the friend who gave Kakashi his Sharingan? (#50)",
+      "options_ar": [
+        "أوبيتو",
+        "شيسوي",
+        "إيتاتشي",
+        "مادارا"
+      ],
+      "options_en": [
+        "Obito",
+        "Shisui",
+        "Itachi",
+        "Madara"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}

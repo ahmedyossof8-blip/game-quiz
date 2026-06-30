@@ -1,0 +1,5708 @@
+{
+  "easy": [
+    {
+      "id": 1,
+      "questionText_en": "Which team won the first World Cup?",
+      "questionText_ar": "ما هو الفريق الذي فاز بأول كأس عالم؟",
+      "options_en": [
+        "Andreas Brehme",
+        "Uruguay",
+        "Lionel Scaloni",
+        "Ronaldinho Gaúcho"
+      ],
+      "options_ar": [
+        "أندرياس بريمه",
+        "الأوروغواي",
+        "ليونيل سكالوني",
+        "رونالدينيو غاوتشو"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "questionText_en": "How many players are on a football team on the pitch?",
+      "questionText_ar": "كم عدد اللاعبين في فريق كرة القدم على أرض الملعب؟",
+      "options_en": [
+        "Barcelona vs Real Madrid match",
+        "Penalty kick",
+        "11 players",
+        "Inter Milan"
+      ],
+      "options_ar": [
+        "مباراة برشلونة وريال مدريد",
+        "ركلة جزاء",
+        "11 لاعباً",
+        "إنتر ميلان"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 3,
+      "questionText_en": "Which player is nicknamed 'La Pulga'?",
+      "questionText_ar": "من هو اللاعب الملقب بـ 'البرغوث'؟",
+      "options_en": [
+        "Changing clubs",
+        "Rivaldo",
+        "Lionel Messi",
+        "Juventus"
+      ],
+      "options_ar": [
+        "تغيير النادي",
+        "ريفالدو",
+        "ليونيل ميسي",
+        "يوفنتوس"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 4,
+      "questionText_en": "What is the place where football is played called?",
+      "questionText_ar": "ماذا يسمى المكان الذي تلعب فيه كرة القدم؟",
+      "options_en": [
+        "32 teams",
+        "Stadium/Pitch",
+        "15 minutes",
+        "Premier League"
+      ],
+      "options_ar": [
+        "32 فريقاً",
+        "ملعب",
+        "15 دقيقة",
+        "الدوري الإنجليزي الممتاز"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 5,
+      "questionText_en": "How long is a standard football match?",
+      "questionText_ar": "كم مدة المباراة الرسمية في كرة القدم؟",
+      "options_en": [
+        "90 minutes",
+        "5 players",
+        "20 minutes",
+        "Changing clubs"
+      ],
+      "options_ar": [
+        "90 دقيقة",
+        "5 لاعبين",
+        "20 دقيقة",
+        "تغيير النادي"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 6,
+      "questionText_en": "What color card means a red card?",
+      "questionText_ar": "ما هو لون البطاقة التي تعني الطرد؟",
+      "options_en": [
+        "Preventing the opponent from scoring",
+        "No, except the goalkeeper",
+        "Red",
+        "Own goal"
+      ],
+      "options_ar": [
+        "منع الخصم من التسجيل",
+        "لا، إلا حارس المرمى",
+        "الأحمر",
+        "هدف عكسي"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 7,
+      "questionText_en": "What does a goalkeeper do?",
+      "questionText_ar": "ماذا يفعل حارس المرمى؟",
+      "options_en": [
+        "Hakan Şükür",
+        "Prevents the ball from entering the goal",
+        "Al Rihla",
+        "50 goals (Lionel Messi)"
+      ],
+      "options_ar": [
+        "هاكان شوكور",
+        "يمنع الكرة من دخول المرمى",
+        "الرحلة",
+        "50 هدفاً (ليونيل ميسي)"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 8,
+      "questionText_en": "In which country was the 2022 World Cup held?",
+      "questionText_ar": "في أي بلد أقيمت كأس العالم 2022؟",
+      "options_en": [
+        "Santiago Bernabéu",
+        "Qatar",
+        "Viewers",
+        "Real Madrid"
+      ],
+      "options_ar": [
+        "سانتياغو برنابيو",
+        "قطر",
+        "مشاهدون",
+        "ريال مدريد"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 9,
+      "questionText_en": "How many goals does the winning team have in a 0-0 draw?",
+      "questionText_ar": "كم عدد أهداف الفريق الفائز في تعادل 0-0؟",
+      "options_en": [
+        "Pep Guardiola",
+        "Atlético Madrid",
+        "Football",
+        "Zero"
+      ],
+      "options_ar": [
+        "بيب غوارديولا",
+        "أتلتيكو مدريد",
+        "كرة القدم",
+        "صفر"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 10,
+      "questionText_en": "What is the name of the most important club tournament in Europe?",
+      "questionText_ar": "ما اسم البطولة الأهم للأندية في أوروبا؟",
+      "options_en": [
+        "Added time at the end of a half",
+        "Changing clubs",
+        "20 teams",
+        "UEFA Champions League"
+      ],
+      "options_ar": [
+        "وقت إضافي لنهاية الشوط",
+        "تغيير النادي",
+        "20 فريقاً",
+        "دوري أبطال أوروبا"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 11,
+      "questionText_en": "Which player wears gloves?",
+      "questionText_ar": "من هو اللاعب الذي يرتدي القفازات؟",
+      "options_en": [
+        "Defensive midfielder",
+        "Lionel Messi",
+        "50 goals (Lionel Messi)",
+        "Goalkeeper"
+      ],
+      "options_ar": [
+        "لاعب ارتكاز",
+        "ليونيل ميسي",
+        "50 هدفاً (ليونيل ميسي)",
+        "حارس المرمى"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 12,
+      "questionText_en": "What does a 'hat-trick' mean?",
+      "questionText_ar": "ماذا يعني 'هاتريك'؟",
+      "options_en": [
+        "11 players",
+        "Netherlands",
+        "Scoring 3 goals in one match",
+        "Franz Beckenbauer"
+      ],
+      "options_ar": [
+        "11 لاعباً",
+        "هولندا",
+        "تسجيل 3 أهداف في مباراة واحدة",
+        "فرانتس بيكنباور"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 13,
+      "questionText_en": "Who is Cristiano Ronaldo?",
+      "questionText_ar": "من هو كريستيانو رونالدو؟",
+      "options_en": [
+        "Throw-in",
+        "Portuguese football player",
+        "Yes",
+        "Advanced playmaker"
+      ],
+      "options_ar": [
+        "رمية تماس",
+        "لاعب كرة قدم برتغالي",
+        "نعم",
+        "صانع ألعاب متقدم"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 14,
+      "questionText_en": "Which team wears black and white stripes?",
+      "questionText_ar": "ما هو الفريق الذي يرتدي القميص الأبيض والأسود؟",
+      "options_en": [
+        "Juventus",
+        "Cristiano Ronaldo",
+        "Francisco Gento",
+        "Extra time then penalty shootouts"
+      ],
+      "options_ar": [
+        "يوفنتوس",
+        "كريستيانو رونالدو",
+        "فرانسيسكو خينتو",
+        "وقت إضافي ثم ركلات ترجيح"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 15,
+      "questionText_en": "What happens when the ball is kicked out of the side of the field?",
+      "questionText_ar": "ماذا يحدث عند ركل الكرة خارج الملعب من الجانب؟",
+      "options_en": [
+        "Emirates Stadium",
+        "Trying to score goals",
+        "6 times",
+        "Throw-in"
+      ],
+      "options_ar": [
+        "استاد الإمارات",
+        "محاولة تسجيل أهداف",
+        "6 مرات",
+        "رمية تماس"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 16,
+      "questionText_en": "Are players allowed to touch the ball with their hands?",
+      "questionText_ar": "هل يُسمح للاعبين بلمس الكرة باليد؟",
+      "options_en": [
+        "Zinedine Zidane",
+        "Definitely yes",
+        "Just Fontaine (13 goals)",
+        "No, except the goalkeeper"
+      ],
+      "options_ar": [
+        "زين الدين زيدان",
+        "بالتأكيد نعم",
+        "جاست فونتين (13 هدفاً)",
+        "لا، إلا حارس المرمى"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 17,
+      "questionText_en": "How many teams participate in a match?",
+      "questionText_ar": "كم عدد الفرق التي تشارك في المباراة؟",
+      "options_en": [
+        "Copa América",
+        "Two teams",
+        "Football",
+        "Marcello Lippi"
+      ],
+      "options_ar": [
+        "كوبا أمريكا",
+        "فريقان",
+        "كرة القدم",
+        "مارتشيلو ليبي"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 18,
+      "questionText_en": "What is the ball we play with called?",
+      "questionText_ar": "ما اسم الكرة التي نلعب بها؟",
+      "options_en": [
+        "3 times",
+        "Ajax",
+        "Football",
+        "Definitely yes"
+      ],
+      "options_ar": [
+        "3 مرات",
+        "أياكس",
+        "كرة القدم",
+        "بالتأكيد نعم"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 19,
+      "questionText_en": "Who is the coach?",
+      "questionText_ar": "من هو المدرب؟",
+      "options_en": [
+        "Real Madrid",
+        "The person managing the team",
+        "Raúl González",
+        "5 players"
+      ],
+      "options_ar": [
+        "ريال مدريد",
+        "الشخص الذي يدير الفريق",
+        "راؤول غونزاليس",
+        "5 لاعبين"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 20,
+      "questionText_en": "What does winning mean?",
+      "questionText_ar": "ما معنى الفوز؟",
+      "options_en": [
+        "Premier League",
+        "Scoring more goals than the opponent",
+        "Clarence Seedorf",
+        "Euro 2016"
+      ],
+      "options_ar": [
+        "الدوري الإنجليزي الممتاز",
+        "تسجيل أهداف أكثر من الخصم",
+        "كلارنس سيدورف",
+        "يورو 2016"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 21,
+      "questionText_en": "What is the biggest international tournament in the world?",
+      "questionText_ar": "ما هي أكبر بطولة دولية في العالم؟",
+      "options_en": [
+        "Referee's whistle to end the match",
+        "Fans/Supporters",
+        "World Cup",
+        "Ronaldinho Gaúcho"
+      ],
+      "options_ar": [
+        "صافرة الحكم لإنهاء المباراة",
+        "جمهور/مشجعون",
+        "كأس العالم",
+        "رونالدينيو غاوتشو"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 22,
+      "questionText_en": "What do players wear on their feet?",
+      "questionText_ar": "ماذا يلبس اللاعبون في أقدامهم؟",
+      "options_en": [
+        "Inter Milan",
+        "Answers vary (e.g., Mbappé)",
+        "15 times",
+        "Football boots"
+      ],
+      "options_ar": [
+        "إنتر ميلان",
+        "تتغير الإجابة (مبابي مثلاً)",
+        "15 مرة",
+        "حذاء كرة قدم"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 23,
+      "questionText_en": "What does 'offside' mean?",
+      "questionText_ar": "ما معنى كلمة 'تسلل'؟",
+      "options_en": [
+        "A player being behind the last defender",
+        "Video Assistant Referee",
+        "Definitely yes",
+        "Fabio Cannavaro"
+      ],
+      "options_ar": [
+        "وجود لاعب خلف آخر مدافع",
+        "حكم الفيديو المساعد",
+        "بالتأكيد نعم",
+        "فابيو كانافارو"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 24,
+      "questionText_en": "How many referees are there usually in a match?",
+      "questionText_ar": "كم عدد الحكام في المباراة عادة؟",
+      "options_en": [
+        "Camp Nou",
+        "Confederations Cup",
+        "Brazil",
+        "Main referee and two assistants"
+      ],
+      "options_ar": [
+        "كامب نو",
+        "كأس القارات",
+        "البرازيل",
+        "حكم ساحة ومساعدان"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 25,
+      "questionText_en": "What does the winner of a tournament get?",
+      "questionText_ar": "ماذا يحصل الفائز في البطولة؟",
+      "options_en": [
+        "Kick taken from the goal area",
+        "Yellow",
+        "Stadium/Pitch",
+        "Trophy/Medal"
+      ],
+      "options_ar": [
+        "ركلة تُنفذ من منطقة المرمى",
+        "الأصفر",
+        "ملعب",
+        "كأس/ميدالية"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 26,
+      "questionText_en": "What is the name of a penalty kick?",
+      "questionText_ar": "ما اسم ضربة الجزاء؟",
+      "options_en": [
+        "Penalty kick",
+        "Edwin van der Sar",
+        "Parma",
+        "50 goals (Lionel Messi)"
+      ],
+      "options_ar": [
+        "ركلة جزاء",
+        "إدوين فان دير سار",
+        "بارما",
+        "50 هدفاً (ليونيل ميسي)"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 27,
+      "questionText_en": "Is football a team sport?",
+      "questionText_ar": "هل كرة القدم رياضة جماعية؟",
+      "options_en": [
+        "Yes",
+        "Advanced playmaker",
+        "Lionel Messi",
+        "Sports team"
+      ],
+      "options_ar": [
+        "نعم",
+        "صانع ألعاب متقدم",
+        "ليونيل ميسي",
+        "فريق رياضي"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 28,
+      "questionText_en": "Where does the player put the ball for a goal kick?",
+      "questionText_ar": "أين يضع اللاعب الكرة عند تنفيذ ضربة المرمى؟",
+      "options_en": [
+        "Kaká",
+        "Italian First Division",
+        "Heavy defense",
+        "Inside the 6-yard box"
+      ],
+      "options_ar": [
+        "كاكا",
+        "الدوري الإيطالي الدرجة الأولى",
+        "دفاع مكثف",
+        "داخل منطقة الـ 6 ياردة"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 29,
+      "questionText_en": "What color card means a warning?",
+      "questionText_ar": "ما لون البطاقة التي تعني التحذير؟",
+      "options_en": [
+        "Otto Rehhagel",
+        "Advanced playmaker",
+        "Yellow",
+        "Gareth Barry"
+      ],
+      "options_ar": [
+        "أوتو ريهاجل",
+        "صانع ألعاب متقدم",
+        "الأصفر",
+        "غاريث باري"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 30,
+      "questionText_en": "Which player is nicknamed 'The King'?",
+      "questionText_ar": "من هو اللاعب الملقب بالملك؟",
+      "options_en": [
+        "Italian First Division",
+        "Stadium/Pitch",
+        "Pelé",
+        "Marcello Lippi"
+      ],
+      "options_ar": [
+        "الدوري الإيطالي الدرجة الأولى",
+        "ملعب",
+        "بيليه",
+        "مارتشيلو ليبي"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 31,
+      "questionText_en": "What is a 'goal'?",
+      "questionText_ar": "ما معنى 'هدف'؟",
+      "options_en": [
+        "Nike (brand)",
+        "Ball entering the goal",
+        "The top league in England",
+        "Premier League"
+      ],
+      "options_ar": [
+        "نايكي (شركة)",
+        "دخول الكرة المرمى",
+        "أقوى دوري في إنجلترا",
+        "الدوري الإنجليزي الممتاز"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 32,
+      "questionText_en": "Who makes the rules of the game?",
+      "questionText_ar": "من يحدد قواعد اللعبة؟",
+      "options_en": [
+        "FIFA",
+        "Answers vary (e.g., Mbappé)",
+        "Mostly with the feet",
+        "Camp Nou"
+      ],
+      "options_ar": [
+        "الفيفا",
+        "تتغير الإجابة (مبابي مثلاً)",
+        "معظم الوقت بالقدم",
+        "كامب نو"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 33,
+      "questionText_en": "Which national team has won the most World Cups?",
+      "questionText_ar": "ما هو المنتخب الأكثر فوزاً بكأس العالم؟",
+      "options_en": [
+        "Pep Guardiola",
+        "Brazil",
+        "Added time at the end of a half",
+        "Kaká"
+      ],
+      "options_ar": [
+        "بيب غوارديولا",
+        "البرازيل",
+        "وقت إضافي لنهاية الشوط",
+        "كاكا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 34,
+      "questionText_en": "What are the fans called?",
+      "questionText_ar": "ماذا يسمى المشجعون؟",
+      "options_en": [
+        "Uruguay",
+        "Fans/Supporters",
+        "Camp Nou",
+        "20 teams"
+      ],
+      "options_ar": [
+        "الأوروغواي",
+        "جمهور/مشجعون",
+        "كامب نو",
+        "20 فريقاً"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 35,
+      "questionText_en": "Can a match end in a draw?",
+      "questionText_ar": "هل يمكن للتعادل أن ينهي المباراة؟",
+      "options_en": [
+        "Luka Modrić",
+        "Official uniform",
+        "Michael Owen",
+        "Yes"
+      ],
+      "options_ar": [
+        "لوكا مودريتش",
+        "قميص ملون/زي رسمي",
+        "مايكل أوين",
+        "نعم"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 36,
+      "questionText_en": "What does 'stoppage time' mean?",
+      "questionText_ar": "ماذا يعني 'الوقت الضائع'؟",
+      "options_en": [
+        "Added time at the end of a half",
+        "Same number of goals for both teams",
+        "Scoring more goals than the opponent",
+        "Rungrado 1st of May Stadium"
+      ],
+      "options_ar": [
+        "وقت إضافي لنهاية الشوط",
+        "نفس عدد الأهداف للفريقين",
+        "تسجيل أهداف أكثر من الخصم",
+        "ملعب رونغرادو ماي دي"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 37,
+      "questionText_en": "What does a player substitution mean?",
+      "questionText_ar": "ما معنى تبديل لاعب؟",
+      "options_en": [
+        "A player leaving and another entering",
+        "Violation of the rules",
+        "Keeping a clean sheet (no goals conceded)",
+        "Barcelona vs Real Madrid match"
+      ],
+      "options_ar": [
+        "خروج لاعب ودخول آخر",
+        "مخالفة لقوانين اللعبة",
+        "عدم تلقي أهداف",
+        "مباراة برشلونة وريال مدريد"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 38,
+      "questionText_en": "What is the role of the team captain?",
+      "questionText_ar": "ما هو دور قائد الفريق؟",
+      "options_en": [
+        "Leading the team",
+        "5 players",
+        "Arsenal",
+        "Spanish League"
+      ],
+      "options_ar": [
+        "قيادة الفريق",
+        "5 لاعبين",
+        "أرسنال",
+        "الدوري الإسباني"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 39,
+      "questionText_en": "What happens after the first half ends?",
+      "questionText_ar": "ماذا يحدث بعد انتهاء الشوط الأول؟",
+      "options_en": [
+        "Break/Halftime",
+        "Just Fontaine (13 goals)",
+        "Seleção",
+        "Real Madrid"
+      ],
+      "options_ar": [
+        "استراحة",
+        "جاست فونتين (13 هدفاً)",
+        "السيليساو",
+        "ريال مدريد"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 40,
+      "questionText_en": "What does a 'derby' mean?",
+      "questionText_ar": "ما معنى 'ديربي'؟",
+      "options_en": [
+        "Allianz Arena",
+        "11 players",
+        "Match between teams from the same city",
+        "Defensive midfielder"
+      ],
+      "options_ar": [
+        "أليانز أرينا",
+        "11 لاعباً",
+        "مباراة بين فريقين من نفس المدينة",
+        "لاعب ارتكاز"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 41,
+      "questionText_en": "Is football popular worldwide?",
+      "questionText_ar": "هل كرة القدم شائعة في العالم؟",
+      "options_en": [
+        "Maracanã",
+        "Yes, very much",
+        "Bayern Munich",
+        "A talented and famous player"
+      ],
+      "options_ar": [
+        "ماراكانا",
+        "نعم، جداً",
+        "بايرن ميونخ",
+        "لاعب موهوب ومشهور"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 42,
+      "questionText_en": "What is scoring in your own goal called?",
+      "questionText_ar": "ماذا يسمى تسجيل الكرة في مرماك؟",
+      "options_en": [
+        "Jude Bellingham",
+        "Temporary transfer to another team",
+        "Own goal",
+        "Variable (usually 3-5 years)"
+      ],
+      "options_ar": [
+        "جود بيلينجهام",
+        "انتقال مؤقت لفريق آخر",
+        "هدف عكسي",
+        "متغير (عادة 3-5 سنوات)"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 43,
+      "questionText_en": "What is a 'shot'?",
+      "questionText_ar": "ما معنى 'تسديدة'؟",
+      "options_en": [
+        "Hossam Hassan",
+        "Kicking the ball towards the goal",
+        "Alan Shearer",
+        "Portuguese football player"
+      ],
+      "options_ar": [
+        "حسام حسن",
+        "ركل الكرة نحو المرمى",
+        "آلان شيرر",
+        "لاعب كرة قدم برتغالي"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 44,
+      "questionText_en": "What is a 'corner kick'?",
+      "questionText_ar": "ما معنى 'ركنية'؟",
+      "options_en": [
+        "15 times",
+        "Inter Milan",
+        "Kick from the field corner",
+        "Rivaldo"
+      ],
+      "options_ar": [
+        "15 مرة",
+        "إنتر ميلان",
+        "ركلة من زاوية الملعب",
+        "ريفالدو"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 45,
+      "questionText_en": "What is the name of the club Mohamed Salah plays for?",
+      "questionText_ar": "ما هو اسم النادي الذي يلعب فيه محمد صلاح؟",
+      "options_en": [
+        "Sent off the pitch",
+        "Kick taken from the goal area",
+        "Coordination between defense and attack",
+        "Liverpool"
+      ],
+      "options_ar": [
+        "طرد من الملعب",
+        "ركلة تُنفذ من منطقة المرمى",
+        "التنسيق بين الدفاع والهجوم",
+        "ليفربول"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 46,
+      "questionText_en": "Can the referee cancel a goal?",
+      "questionText_ar": "هل يمكن للحكم أن يلغي هدفاً؟",
+      "options_en": [
+        "Yes",
+        "Copa América",
+        "Andriy Shevchenko",
+        "20 minutes"
+      ],
+      "options_ar": [
+        "نعم",
+        "كوبا أمريكا",
+        "أندري شيفتشينكو",
+        "20 دقيقة"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 47,
+      "questionText_en": "What is 'defense'?",
+      "questionText_ar": "ما معنى 'الدفاع'؟",
+      "options_en": [
+        "Preventing the opponent from scoring",
+        "Defender/Midfielder",
+        "Trophy/Medal",
+        "Temporary transfer to another team"
+      ],
+      "options_ar": [
+        "منع الخصم من التسجيل",
+        "مدافع/محور",
+        "كأس/ميدالية",
+        "انتقال مؤقت لفريق آخر"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 48,
+      "questionText_en": "What is 'attack'?",
+      "questionText_ar": "ما معنى 'الهجوم'؟",
+      "options_en": [
+        "Scoring more goals than the opponent",
+        "Hossam Hassan",
+        "Trying to score goals",
+        "Edwin van der Sar"
+      ],
+      "options_ar": [
+        "تسجيل أهداف أكثر من الخصم",
+        "حسام حسن",
+        "محاولة تسجيل أهداف",
+        "إدوين فان دير سار"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 49,
+      "questionText_en": "What is the official time for one half?",
+      "questionText_ar": "ما هو الوقت الرسمي للشوط الواحد؟",
+      "options_en": [
+        "45 minutes",
+        "The person managing the team",
+        "Match between teams from the same city",
+        "Yes"
+      ],
+      "options_ar": [
+        "45 دقيقة",
+        "الشخص الذي يدير الفريق",
+        "مباراة بين فريقين من نفس المدينة",
+        "نعم"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 50,
+      "questionText_en": "What does the referee wear?",
+      "questionText_ar": "ماذا يرتدي الحكم؟",
+      "options_en": [
+        "Official uniform",
+        "Pep Guardiola",
+        "Sent off the pitch",
+        "Heavy defense"
+      ],
+      "options_ar": [
+        "قميص ملون/زي رسمي",
+        "بيب غوارديولا",
+        "طرد من الملعب",
+        "دفاع مكثف"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 51,
+      "questionText_en": "What is the Premier League?",
+      "questionText_ar": "ما هو الدوري الإنجليزي الممتاز؟",
+      "options_en": [
+        "Greece",
+        "The top league in England",
+        "Coordination between defense and attack",
+        "Neymar"
+      ],
+      "options_ar": [
+        "اليونان",
+        "أقوى دوري في إنجلترا",
+        "التنسيق بين الدفاع والهجوم",
+        "نيمار"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 52,
+      "questionText_en": "Is there extra time?",
+      "questionText_ar": "هل يوجد وقت إضافي؟",
+      "options_en": [
+        "South Korea and Japan",
+        "Innate ability",
+        "Style of quick short passes",
+        "Yes, in some matches"
+      ],
+      "options_ar": [
+        "كوريا الجنوبية واليابان",
+        "قدرة فطرية",
+        "أسلوب تمريرات قصيرة سريع",
+        "نعم في بعض المباريات"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 53,
+      "questionText_en": "What does 'VAR' mean?",
+      "questionText_ar": "ماذا يعني 'الفار' (VAR)؟",
+      "options_en": [
+        "Andrés Iniesta",
+        "3 times",
+        "The person managing the team",
+        "Video Assistant Referee"
+      ],
+      "options_ar": [
+        "أندريس إنييستا",
+        "3 مرات",
+        "الشخص الذي يدير الفريق",
+        "حكم الفيديو المساعد"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 54,
+      "questionText_en": "How does the match start?",
+      "questionText_ar": "كيف تبدأ المباراة؟",
+      "options_en": [
+        "Sent off the pitch",
+        "Spot of the foul",
+        "Yes",
+        "Kick-off"
+      ],
+      "options_ar": [
+        "طرد من الملعب",
+        "مكان حدوث الخطأ",
+        "نعم",
+        "بركلة البداية (السنتر)"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 55,
+      "questionText_en": "What is a 'tactic'?",
+      "questionText_ar": "ما معنى 'تكتيك'؟",
+      "options_en": [
+        "Substitution board",
+        "Newcastle United",
+        "Game plan",
+        "Definitely yes"
+      ],
+      "options_ar": [
+        "لوحة التبديل",
+        "نيوكاسل يونايتد",
+        "خطة اللعب",
+        "بالتأكيد نعم"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 56,
+      "questionText_en": "How many substitutes can a team use?",
+      "questionText_ar": "كم لاعب احتياط يمكن للفريق استخدامه؟",
+      "options_en": [
+        "Two",
+        "A player being behind the last defender",
+        "Definitely yes",
+        "5 players"
+      ],
+      "options_ar": [
+        "اثنان",
+        "وجود لاعب خلف آخر مدافع",
+        "بالتأكيد نعم",
+        "5 لاعبين"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 57,
+      "questionText_en": "What is the nickname of the Brazilian national team?",
+      "questionText_ar": "ما هو لقب منتخب البرازيل؟",
+      "options_en": [
+        "Seleção",
+        "Preventing the opponent from scoring",
+        "Miroslav Klose",
+        "Greece"
+      ],
+      "options_ar": [
+        "السيليساو",
+        "منع الخصم من التسجيل",
+        "ميروسلاف كلوزه",
+        "اليونان"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 58,
+      "questionText_en": "Is the pitch rectangular?",
+      "questionText_ar": "هل الملعب مستطيل؟",
+      "options_en": [
+        "England",
+        "World Cup",
+        "Lev Yashin",
+        "Yes"
+      ],
+      "options_ar": [
+        "إنجلترا",
+        "كأس العالم",
+        "ليف ياشين",
+        "نعم"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 59,
+      "questionText_en": "What does 'possession' mean?",
+      "questionText_ar": "ما معنى 'الاستحواذ'؟",
+      "options_en": [
+        "Extra time then penalty shootouts",
+        "Santiago Bernabéu",
+        "Control of the ball",
+        "José Mourinho"
+      ],
+      "options_ar": [
+        "وقت إضافي ثم ركلات ترجيح",
+        "سانتياغو برنابيو",
+        "السيطرة على الكرة",
+        "جوزيه مورينيو"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 60,
+      "questionText_en": "Who scored the 'Hand of God' goal?",
+      "questionText_ar": "من سجل هدف 'يد الله'؟",
+      "options_en": [
+        "Leading the team",
+        "Maradona",
+        "No, except the goalkeeper",
+        "Stadium/Pitch"
+      ],
+      "options_ar": [
+        "قيادة الفريق",
+        "مارادونا",
+        "لا، إلا حارس المرمى",
+        "ملعب"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 61,
+      "questionText_en": "What is the fastest goal in World Cup history?",
+      "questionText_ar": "ما هو أسرع هدف في تاريخ كأس العالم؟",
+      "options_en": [
+        "Hakan Şükür",
+        "Just Fontaine (13 goals)",
+        "Player's technical ability",
+        "4 times"
+      ],
+      "options_ar": [
+        "هاكان شوكور",
+        "جاست فونتين (13 هدفاً)",
+        "قدرة اللاعب الفنية",
+        "4 مرات"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 62,
+      "questionText_en": "Can the ball be played with the head?",
+      "questionText_ar": "هل يمكن لعب الكرة بالرأس؟",
+      "options_en": [
+        "Luka Modrić",
+        "Red card (sent off)",
+        "Yes",
+        "Kaká"
+      ],
+      "options_ar": [
+        "لوكا مودريتش",
+        "بطاقة حمراء (طرد)",
+        "نعم",
+        "كاكا"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 63,
+      "questionText_en": "What is a 'tournament'?",
+      "questionText_ar": "ما معنى 'بطولة'؟",
+      "options_en": [
+        "Confederations Cup",
+        "Hakan Şükür",
+        "10-1 (Hungary vs El Salvador)",
+        "A series of matches to win a trophy"
+      ],
+      "options_ar": [
+        "كأس القارات",
+        "هاكان شوكور",
+        "10-1 (المجر ضد السلفادور)",
+        "سلسلة مباريات للفوز بالكأس"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 64,
+      "questionText_en": "Is football played only with the feet?",
+      "questionText_ar": "هل تُلعب كرة القدم بالقدم فقط؟",
+      "options_en": [
+        "Match between teams from the same city",
+        "Mostly with the feet",
+        "Gareth Barry",
+        "Game plan"
+      ],
+      "options_ar": [
+        "مباراة بين فريقين من نفس المدينة",
+        "معظم الوقت بالقدم",
+        "غاريث باري",
+        "خطة اللعب"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 65,
+      "questionText_en": "What does 'qualify' mean?",
+      "questionText_ar": "ماذا يعني 'تأهل'؟",
+      "options_en": [
+        "Reaching the next stage",
+        "1992",
+        "90 minutes",
+        "Parma"
+      ],
+      "options_ar": [
+        "الوصول للمرحلة التالية",
+        "1992",
+        "90 دقيقة",
+        "بارما"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 66,
+      "questionText_en": "What is the largest stadium in the world?",
+      "questionText_ar": "ما هو أكبر ملعب في العالم؟",
+      "options_en": [
+        "Premier League",
+        "Hakan Şükür",
+        "Player is behind the last defender when the ball is played",
+        "Rungrado 1st of May Stadium"
+      ],
+      "options_ar": [
+        "الدوري الإنجليزي الممتاز",
+        "هاكان شوكور",
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة",
+        "ملعب رونغرادو ماي دي"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 67,
+      "questionText_en": "What does 'club' mean?",
+      "questionText_ar": "ماذا يعني 'نادي'؟",
+      "options_en": [
+        "Al Rihla",
+        "Sports team",
+        "Argentina (Messi)",
+        "Standing in the right place"
+      ],
+      "options_ar": [
+        "الرحلة",
+        "فريق رياضي",
+        "الأرجنتين (ميسي)",
+        "وقوف اللاعب في المكان الصحيح"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 68,
+      "questionText_en": "Is there women's football?",
+      "questionText_ar": "هل هناك كرة قدم للسيدات؟",
+      "options_en": [
+        "Kick taken from the goal area",
+        "Yes",
+        "4 times",
+        "Europe"
+      ],
+      "options_ar": [
+        "ركلة تُنفذ من منطقة المرمى",
+        "نعم",
+        "4 مرات",
+        "أوروبا"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 69,
+      "questionText_en": "How many assistant referees are there?",
+      "questionText_ar": "كم عدد الحكام المساعدين؟",
+      "options_en": [
+        "A series of matches to win a trophy",
+        "Two",
+        "Red",
+        "Main referee and two assistants"
+      ],
+      "options_ar": [
+        "سلسلة مباريات للفوز بالكأس",
+        "اثنان",
+        "الأحمر",
+        "حكم ساحة ومساعدان"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 70,
+      "questionText_en": "What is a 'goal kick'?",
+      "questionText_ar": "ما معنى 'ضربة مرمى'؟",
+      "options_en": [
+        "Standing in the right place",
+        "San Siro",
+        "6 times",
+        "Kick taken from the goal area"
+      ],
+      "options_ar": [
+        "وقوف اللاعب في المكان الصحيح",
+        "سان سيرو",
+        "6 مرات",
+        "ركلة تُنفذ من منطقة المرمى"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 71,
+      "questionText_en": "What is a 'foul'?",
+      "questionText_ar": "ما معنى 'خطأ'؟",
+      "options_en": [
+        "France",
+        "Violation of the rules",
+        "Football",
+        "Yes, very much"
+      ],
+      "options_ar": [
+        "فرنسا",
+        "مخالفة لقوانين اللعبة",
+        "كرة القدم",
+        "نعم، جداً"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 72,
+      "questionText_en": "What does 'professionalism' mean?",
+      "questionText_ar": "ما معنى 'احتراف'؟",
+      "options_en": [
+        "11 players",
+        "Red card (sent off)",
+        "Ball entering the goal",
+        "Playing as a job"
+      ],
+      "options_ar": [
+        "11 لاعباً",
+        "بطاقة حمراء (طرد)",
+        "دخول الكرة المرمى",
+        "اللعب كمهنة"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 73,
+      "questionText_en": "What is the name of the international football federation?",
+      "questionText_ar": "ما اسم الاتحاد الدولي لكرة القدم؟",
+      "options_en": [
+        "Varies by tournament",
+        "Advanced playmaker",
+        "England",
+        "FIFA"
+      ],
+      "options_ar": [
+        "يختلف حسب البطولة",
+        "صانع ألعاب متقدم",
+        "إنجلترا",
+        "فيفا"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 74,
+      "questionText_en": "What does 'final whistle' mean?",
+      "questionText_ar": "ما معنى 'نهاية المباراة'؟",
+      "options_en": [
+        "José Mourinho",
+        "Yes, in some matches",
+        "Diego Maradona",
+        "Referee's whistle to end the match"
+      ],
+      "options_ar": [
+        "جوزيه مورينيو",
+        "نعم في بعض المباريات",
+        "دييغو مارادونا",
+        "صافرة الحكم لإنهاء المباراة"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 75,
+      "questionText_en": "Is football a popular sport?",
+      "questionText_ar": "هل كرة القدم رياضة شعبية؟",
+      "options_en": [
+        "Uruguay",
+        "The most popular",
+        "20 minutes",
+        "Improving team skills"
+      ],
+      "options_ar": [
+        "الأوروغواي",
+        "الأكثر شعبية",
+        "20 دقيقة",
+        "تحسين مهارات الفريق"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 76,
+      "questionText_en": "What does a 'loan' mean?",
+      "questionText_ar": "ماذا يعني 'إعارة'؟",
+      "options_en": [
+        "Edwin van der Sar",
+        "3 times",
+        "Football boots",
+        "Temporary transfer to another team"
+      ],
+      "options_ar": [
+        "إدوين فان دير سار",
+        "3 مرات",
+        "حذاء كرة قدم",
+        "انتقال مؤقت لفريق آخر"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 77,
+      "questionText_en": "What does a 'transfer' mean?",
+      "questionText_ar": "ما معنى 'انتقال'؟",
+      "options_en": [
+        "Lionel Messi",
+        "Header",
+        "Changing clubs",
+        "Liverpool"
+      ],
+      "options_ar": [
+        "ليونيل ميسي",
+        "ضربة رأسية",
+        "تغيير النادي",
+        "ليفربول"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 78,
+      "questionText_en": "Are there penalty shootouts?",
+      "questionText_ar": "هل هناك ضربات ترجيح؟",
+      "options_en": [
+        "Yes, to resolve a draw",
+        "Copa América",
+        "Penalty kick",
+        "Qatar"
+      ],
+      "options_ar": [
+        "نعم لحسم التعادل",
+        "كوبا أمريكا",
+        "ركلة جزاء",
+        "قطر"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 79,
+      "questionText_en": "What is a 'star' player?",
+      "questionText_ar": "ما معنى 'نجم'؟",
+      "options_en": [
+        "15 minutes",
+        "South Korea and Japan",
+        "A talented and famous player",
+        "Same number of goals for both teams"
+      ],
+      "options_ar": [
+        "15 دقيقة",
+        "كوريا الجنوبية واليابان",
+        "لاعب موهوب ومشهور",
+        "نفس عدد الأهداف للفريقين"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 80,
+      "questionText_en": "What is a 'header'?",
+      "questionText_ar": "ماذا يسمى تسجيل الكرة بالرأس؟",
+      "options_en": [
+        "Header",
+        "Game plan",
+        "Spanish League",
+        "Hossam Hassan"
+      ],
+      "options_ar": [
+        "ضربة رأسية",
+        "خطة اللعب",
+        "الدوري الإسباني",
+        "حسام حسن"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 81,
+      "questionText_en": "Do you like football?",
+      "questionText_ar": "هل تعجبك كرة القدم؟",
+      "options_en": [
+        "West Germany",
+        "Raúl González",
+        "Yes, it's fun",
+        "Allianz Arena"
+      ],
+      "options_ar": [
+        "ألمانيا الغربية",
+        "راؤول غونزاليس",
+        "نعم، إنها ممتعة",
+        "أليانز أرينا"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 82,
+      "questionText_en": "What is 'development'?",
+      "questionText_ar": "ما معنى 'تطوير'؟",
+      "options_en": [
+        "Improving team skills",
+        "Video Assistant Referee",
+        "Lev Yashin",
+        "Game plan"
+      ],
+      "options_ar": [
+        "تحسين مهارات الفريق",
+        "حكم الفيديو المساعد",
+        "ليف ياشين",
+        "خطة اللعب"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 83,
+      "questionText_en": "Who is the fastest player?",
+      "questionText_ar": "من هو أسرع لاعب؟",
+      "options_en": [
+        "Sports team",
+        "Answers vary (e.g., Mbappé)",
+        "The person managing the team",
+        "Santiago Bernabéu"
+      ],
+      "options_ar": [
+        "فريق رياضي",
+        "تتغير الإجابة (مبابي مثلاً)",
+        "الشخص الذي يدير الفريق",
+        "سانتياغو برنابيو"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 84,
+      "questionText_en": "What does 'park the bus' mean?",
+      "questionText_ar": "ما معنى 'تكتل دفاعي'؟",
+      "options_en": [
+        "Real Madrid",
+        "Estádio da Luz",
+        "Heavy defense",
+        "Argentina (Messi)"
+      ],
+      "options_ar": [
+        "ريال مدريد",
+        "استاد دا لوز",
+        "دفاع مكثف",
+        "الأرجنتين (ميسي)"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 85,
+      "questionText_en": "What are 'spectators'?",
+      "questionText_ar": "ما معنى 'جمهور'؟",
+      "options_en": [
+        "France",
+        "Red card (sent off)",
+        "Viewers",
+        "A talented and famous player"
+      ],
+      "options_ar": [
+        "فرنسا",
+        "بطاقة حمراء (طرد)",
+        "مشاهدون",
+        "لاعب موهوب ومشهور"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 86,
+      "questionText_en": "Is there a women's league in Egypt?",
+      "questionText_ar": "هل يوجد دوري للسيدات في مصر؟",
+      "options_en": [
+        "Rabah Madjer",
+        "Break/Halftime",
+        "Yes",
+        "Varies by tournament"
+      ],
+      "options_ar": [
+        "رابح ماجر",
+        "استراحة",
+        "نعم",
+        "يختلف حسب البطولة"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 87,
+      "questionText_en": "What does 'positioning' mean?",
+      "questionText_ar": "ما معنى 'تمركز'؟",
+      "options_en": [
+        "The most popular",
+        "Standing in the right place",
+        "Estádio da Luz",
+        "Temporary transfer to another team"
+      ],
+      "options_ar": [
+        "الأكثر شعبية",
+        "وقوف اللاعب في المكان الصحيح",
+        "استاد دا لوز",
+        "انتقال مؤقت لفريق آخر"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 88,
+      "questionText_en": "What is a 'skill'?",
+      "questionText_ar": "ما معنى 'مهارة'؟",
+      "options_en": [
+        "Player's technical ability",
+        "Kick from the field corner",
+        "Anfield",
+        "Torino"
+      ],
+      "options_ar": [
+        "قدرة اللاعب الفنية",
+        "ركلة من زاوية الملعب",
+        "أنفيلد",
+        "تورينو"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 89,
+      "questionText_en": "What does the referee carry to signal a substitution?",
+      "questionText_ar": "ماذا يحمل الحكم ليعلن التبديل؟",
+      "options_en": [
+        "Throw-in",
+        "Greece",
+        "Substitution board",
+        "Improving team skills"
+      ],
+      "options_ar": [
+        "رمية تماس",
+        "اليونان",
+        "لوحة التبديل",
+        "تحسين مهارات الفريق"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 90,
+      "questionText_en": "How long is one extra time half?",
+      "questionText_ar": "كم مدة الشوط الإضافي الواحد؟",
+      "options_en": [
+        "5 players",
+        "15 minutes",
+        "Sampdoria",
+        "James Rodríguez"
+      ],
+      "options_ar": [
+        "5 لاعبين",
+        "15 دقيقة",
+        "سامبدوريا",
+        "خاميس رودريغيز"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 91,
+      "questionText_en": "Does football require fitness?",
+      "questionText_ar": "هل كرة القدم تحتاج لياقة؟",
+      "options_en": [
+        "Spain",
+        "Yes, very much",
+        "Violation of the rules",
+        "Torino"
+      ],
+      "options_ar": [
+        "إسبانيا",
+        "نعم جداً",
+        "مخالفة لقوانين اللعبة",
+        "تورينو"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 92,
+      "questionText_en": "What is 'balance'?",
+      "questionText_ar": "ما معنى 'توازن'؟",
+      "options_en": [
+        "Coordination between defense and attack",
+        "1904",
+        "Anfield",
+        "Matthias Sammer"
+      ],
+      "options_ar": [
+        "التنسيق بين الدفاع والهجوم",
+        "1904",
+        "أنفيلد",
+        "ماتياس زامر"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 93,
+      "questionText_en": "Where is a free kick taken from?",
+      "questionText_ar": "من أين تُلعب الركلة الحرة؟",
+      "options_en": [
+        "Fiorentina",
+        "Spot of the foul",
+        "José Mourinho",
+        "Varies by tournament"
+      ],
+      "options_ar": [
+        "فيورنتينا",
+        "مكان حدوث الخطأ",
+        "جوزيه مورينيو",
+        "يختلف حسب البطولة"
+      ],
+      "correct": 1,
+      "difficulty": "easy"
+    },
+    {
+      "id": 94,
+      "questionText_en": "What is a 'talent'?",
+      "questionText_ar": "ما معنى 'موهبة'؟",
+      "options_en": [
+        "Innate ability",
+        "Violation of the rules",
+        "32 teams",
+        "Diego Maradona"
+      ],
+      "options_ar": [
+        "قدرة فطرية",
+        "مخالفة لقوانين اللعبة",
+        "32 فريقاً",
+        "دييغو مارادونا"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": 95,
+      "questionText_en": "Can the goalkeeper score a goal?",
+      "questionText_ar": "هل يمكن للحارس تسجيل هدف؟",
+      "options_en": [
+        "San Siro",
+        "Referee's whistle to end the match",
+        "Zero",
+        "Yes"
+      ],
+      "options_ar": [
+        "سان سيرو",
+        "صافرة الحكم لإنهاء المباراة",
+        "صفر",
+        "نعم"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 96,
+      "questionText_en": "What does 'draw' mean?",
+      "questionText_ar": "ما معنى 'تعادل'؟",
+      "options_en": [
+        "West Germany",
+        "James Rodríguez",
+        "Same number of goals for both teams",
+        "Reaching the next stage"
+      ],
+      "options_ar": [
+        "ألمانيا الغربية",
+        "خاميس رودريغيز",
+        "نفس عدد الأهداف للفريقين",
+        "الوصول للمرحلة التالية"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 97,
+      "questionText_en": "How many players in a match (both teams together)?",
+      "questionText_ar": "كم لاعب في المباراة (الفريقين معاً)؟",
+      "options_en": [
+        "3 times",
+        "Juventus",
+        "22 players",
+        "Lionel Scaloni"
+      ],
+      "options_ar": [
+        "3 مرات",
+        "يوفنتوس",
+        "22 لاعباً",
+        "ليونيل سكالوني"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 98,
+      "questionText_en": "What is a player who intercepts balls called?",
+      "questionText_ar": "ماذا يسمى اللاعب الذي يقطع الكرات؟",
+      "options_en": [
+        "Qatar",
+        "15 minutes",
+        "Defender/Midfielder",
+        "10-1 (Hungary vs El Salvador)"
+      ],
+      "options_ar": [
+        "قطر",
+        "15 دقيقة",
+        "مدافع/محور",
+        "10-1 (المجر ضد السلفادور)"
+      ],
+      "correct": 2,
+      "difficulty": "easy"
+    },
+    {
+      "id": 99,
+      "questionText_en": "What does 'exclusion' mean?",
+      "questionText_ar": "ما معنى 'استبعاد'؟",
+      "options_en": [
+        "FIFA",
+        "Portuguese football player",
+        "Brazil",
+        "Sent off the pitch"
+      ],
+      "options_ar": [
+        "الفيفا",
+        "لاعب كرة قدم برتغالي",
+        "البرازيل",
+        "طرد من الملعب"
+      ],
+      "correct": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 100,
+      "questionText_en": "Is football a global game?",
+      "questionText_ar": "هل كرة القدم لعبة عالمية؟",
+      "options_en": [
+        "Yes",
+        "Juventus",
+        "Jude Bellingham",
+        "Two teams"
+      ],
+      "options_ar": [
+        "نعم",
+        "يوفنتوس",
+        "جود بيلينجهام",
+        "فريقان"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": 101,
+      "questionText_en": "Which national team has won the most World Cup titles?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بأكبر عدد من ألقاب كأس العالم؟",
+      "options_en": [
+        "Alan Shearer",
+        "Lazio",
+        "Brazil",
+        "Red card (sent off)"
+      ],
+      "options_ar": [
+        "آلان شيرر",
+        "لاتسيو",
+        "البرازيل",
+        "بطاقة حمراء (طرد)"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 102,
+      "questionText_en": "Who is the all-time top scorer of the UEFA Champions League?",
+      "questionText_ar": "من هو الهداف التاريخي لبطولة دوري أبطال أوروبا؟",
+      "options_en": [
+        "José Mourinho",
+        "Cristiano Ronaldo",
+        "Germany",
+        "Edwin van der Sar"
+      ],
+      "options_ar": [
+        "جوزيه مورينيو",
+        "كريستيانو رونالدو",
+        "ألمانيا",
+        "إدوين فان دير سار"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 103,
+      "questionText_en": "Which team is nicknamed 'The Red Devils' in England?",
+      "questionText_ar": "ما هو الفريق الملقب بـ 'الشياطين الحمر' في إنجلترا؟",
+      "options_en": [
+        "Standing in the right place",
+        "FIFA World Cup Trophy",
+        "UEFA Champions League",
+        "Manchester United"
+      ],
+      "options_ar": [
+        "وقوف اللاعب في المكان الصحيح",
+        "كأس الفيفا للعالم",
+        "دوري أبطال أوروبا",
+        "مانشستر يونايتد"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 104,
+      "questionText_en": "In what year was FIFA founded?",
+      "questionText_ar": "في أي عام تم تأسيس الاتحاد الدولي لكرة القدم (FIFA)؟",
+      "options_en": [
+        "Argentina (Messi)",
+        "Sampdoria",
+        "1904",
+        "Real Madrid"
+      ],
+      "options_ar": [
+        "الأرجنتين (ميسي)",
+        "سامبدوريا",
+        "1904",
+        "ريال مدريد"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 105,
+      "questionText_en": "Who is the only player to have won 8 Ballon d'Or awards?",
+      "questionText_ar": "من هو اللاعب الوحيد الذي فاز بـ 8 كرات ذهبية؟",
+      "options_en": [
+        "Manchester",
+        "11 players",
+        "Lionel Messi",
+        "Fiorentina"
+      ],
+      "options_ar": [
+        "مانشستر",
+        "11 لاعباً",
+        "ليونيل ميسي",
+        "فيورنتينا"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 106,
+      "questionText_en": "Which country hosted the first World Cup in 1930?",
+      "questionText_ar": "ما هي الدولة التي استضافت أول بطولة كأس عالم عام 1930؟",
+      "options_en": [
+        "Uruguay",
+        "Kicking the ball towards the goal",
+        "Neymar",
+        "Lazio"
+      ],
+      "options_ar": [
+        "الأوروغواي",
+        "ركل الكرة نحو المرمى",
+        "نيمار",
+        "لاتسيو"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 107,
+      "questionText_en": "Which Spanish club is nicknamed 'Los Blancos' (The Royal)?",
+      "questionText_ar": "ما هو النادي الإسباني الملقب بـ 'الملكي'؟",
+      "options_en": [
+        "Game plan",
+        "20 minutes",
+        "Real Madrid",
+        "Playing as a job"
+      ],
+      "options_ar": [
+        "خطة اللعب",
+        "20 دقيقة",
+        "ريال مدريد",
+        "اللعب كمهنة"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 108,
+      "questionText_en": "Which manager won the historic treble with Barcelona, Bayern Munich, and Manchester City?",
+      "questionText_ar": "من هو المدرب الذي حقق الثلاثية التاريخية مع برشلونة وبايرن ميونخ ومانشستر سيتي؟",
+      "options_en": [
+        "Pep Guardiola",
+        "Match between local rivals",
+        "Match between teams from the same city",
+        "Gareth Barry"
+      ],
+      "options_ar": [
+        "بيب غوارديولا",
+        "مباراة بين غريمين محليين",
+        "مباراة بين فريقين من نفس المدينة",
+        "غاريث باري"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 109,
+      "questionText_en": "Which league is known as 'La Liga'?",
+      "questionText_ar": "ما هو الدوري الذي يُعرف بـ 'الليغا'؟",
+      "options_en": [
+        "A talented and famous player",
+        "Break/Halftime",
+        "Spanish League",
+        "Neymar"
+      ],
+      "options_ar": [
+        "لاعب موهوب ومشهور",
+        "استراحة",
+        "الدوري الإسباني",
+        "نيمار"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 110,
+      "questionText_en": "How many times has Italy won the World Cup?",
+      "questionText_ar": "كم مرة فازت إيطاليا بكأس العالم؟",
+      "options_en": [
+        "Emirates Stadium",
+        "4 times",
+        "Red",
+        "Inside the 6-yard box"
+      ],
+      "options_ar": [
+        "استاد الإمارات",
+        "4 مرات",
+        "الأحمر",
+        "داخل منطقة الـ 6 ياردة"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 111,
+      "questionText_en": "Who scored the fastest goal in World Cup history?",
+      "questionText_ar": "من هو اللاعب الذي سجل أسرع هدف في تاريخ كأس العالم؟",
+      "options_en": [
+        "Rivaldo",
+        "Fourth official",
+        "Stadium/Pitch",
+        "Hakan Şükür"
+      ],
+      "options_ar": [
+        "ريفالدو",
+        "الحكم الرابع",
+        "ملعب",
+        "هاكان شوكور"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 112,
+      "questionText_en": "What is the name of Arsenal's stadium?",
+      "questionText_ar": "ما اسم ملعب نادي أرسنال الإنجليزي؟",
+      "options_en": [
+        "Andrés Iniesta",
+        "Santiago Bernabéu",
+        "A talented and famous player",
+        "Emirates Stadium"
+      ],
+      "options_ar": [
+        "أندريس إنييستا",
+        "سانتياغو برنابيو",
+        "لاعب موهوب ومشهور",
+        "استاد الإمارات"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 113,
+      "questionText_en": "Which African team reached the 2022 World Cup semi-finals?",
+      "questionText_ar": "ما هو المنتخب الأفريقي الذي وصل لنصف نهائي كأس العالم 2022؟",
+      "options_en": [
+        "Rungrado 1st of May Stadium",
+        "None (ended in a penalty shootout)",
+        "Marcello Lippi",
+        "Morocco"
+      ],
+      "options_ar": [
+        "ملعب رونغرادو ماي دي",
+        "لا أحد (انتهت بركلات الترجيح)",
+        "مارتشيلو ليبي",
+        "المغرب"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 114,
+      "questionText_en": "Who is the only goalkeeper to have won the Ballon d'Or?",
+      "questionText_ar": "من هو حارس المرمى الوحيد الذي فاز بالكرة الذهبية؟",
+      "options_en": [
+        "Sampdoria",
+        "Break/Halftime",
+        "USA",
+        "Lev Yashin"
+      ],
+      "options_ar": [
+        "سامبدوريا",
+        "استراحة",
+        "الولايات المتحدة الأمريكية",
+        "ليف ياشين"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 115,
+      "questionText_en": "How many teams participate in the World Cup currently (2022 system)?",
+      "questionText_ar": "كم عدد الفرق التي تشارك في كأس العالم حالياً (نظام 2022)؟",
+      "options_en": [
+        "5 players",
+        "32 teams",
+        "Standing in the right place",
+        "San Siro"
+      ],
+      "options_ar": [
+        "5 لاعبين",
+        "32 فريقاً",
+        "وقوف اللاعب في المكان الصحيح",
+        "سان سيرو"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 116,
+      "questionText_en": "What is the name of the continental tournament for national teams in South America?",
+      "questionText_ar": "ما اسم البطولة القارية للمنتخبات في أمريكا الجنوبية؟",
+      "options_en": [
+        "Yes, very much",
+        "Inside the 6-yard box",
+        "Copa América",
+        "Manchester City"
+      ],
+      "options_ar": [
+        "نعم، جداً",
+        "داخل منطقة الـ 6 ياردة",
+        "كوبا أمريكا",
+        "مانشستر سيتي"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 117,
+      "questionText_en": "Which club is nicknamed 'The Old Lady'?",
+      "questionText_ar": "ما هو النادي الذي يطلق عليه لقب 'السيدة العجوز'؟",
+      "options_en": [
+        "Kicking the ball towards the goal",
+        "Kick taken from the goal area",
+        "No, except the goalkeeper",
+        "Juventus"
+      ],
+      "options_ar": [
+        "ركل الكرة نحو المرمى",
+        "ركلة تُنفذ من منطقة المرمى",
+        "لا، إلا حارس المرمى",
+        "يوفنتوس"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 118,
+      "questionText_en": "Who scored the famous 'Hand of God' goal?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدف 'يد الله' الشهير؟",
+      "options_en": [
+        "Diego Maradona",
+        "Matthias Sammer",
+        "Confederations Cup",
+        "Inside the 6-yard box"
+      ],
+      "options_ar": [
+        "دييغو مارادونا",
+        "ماتياس زامر",
+        "كأس القارات",
+        "داخل منطقة الـ 6 ياردة"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 119,
+      "questionText_en": "What is the name of the tournament between the league champion and the FA Cup winner in England?",
+      "questionText_ar": "ما اسم البطولة التي تجمع بطل الدوري وبطل الكأس في إنجلترا؟",
+      "options_en": [
+        "Franz Beckenbauer",
+        "Community Shield",
+        "Referee's whistle to end the match",
+        "Yes, it's fun"
+      ],
+      "options_ar": [
+        "فرانتس بيكنباور",
+        "درع المجتمع",
+        "صافرة الحكم لإنهاء المباراة",
+        "نعم، إنها ممتعة"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 120,
+      "questionText_en": "Who is the all-time top scorer for the Brazilian national team?",
+      "questionText_ar": "من هو الهداف التاريخي للمنتخب البرازيلي؟",
+      "options_en": [
+        "Santiago Bernabéu",
+        "Neymar",
+        "Allianz Arena",
+        "Ball entering the goal"
+      ],
+      "options_ar": [
+        "سانتياغو برنابيو",
+        "نيمار",
+        "أليانز أرينا",
+        "دخول الكرة المرمى"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 121,
+      "questionText_en": "Which club has won the most UEFA Champions League titles?",
+      "questionText_ar": "ما هو النادي الأكثر فوزاً بدوري أبطال أوروبا؟",
+      "options_en": [
+        "Lionel Scaloni",
+        "Penalty kick",
+        "Innate ability",
+        "Real Madrid"
+      ],
+      "options_ar": [
+        "ليونيل سكالوني",
+        "ركلة جزاء",
+        "قدرة فطرية",
+        "ريال مدريد"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 122,
+      "questionText_en": "Which player is nicknamed 'El Fenomeno'?",
+      "questionText_ar": "من هو اللاعب الملقب بـ 'الظاهرة'؟",
+      "options_en": [
+        "Improving team skills",
+        "Ronaldo Nazario",
+        "Santiago Bernabéu",
+        "Main referee and two assistants"
+      ],
+      "options_ar": [
+        "تحسين مهارات الفريق",
+        "رونالدو نازاريو",
+        "سانتياغو برنابيو",
+        "حكم ساحة ومساعدان"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 123,
+      "questionText_en": "Which country won the 2010 World Cup?",
+      "questionText_ar": "ما اسم الدولة التي فازت بكأس العالم 2010؟",
+      "options_en": [
+        "Uruguay",
+        "10-1 (Hungary vs El Salvador)",
+        "Spain",
+        "AC Milan"
+      ],
+      "options_ar": [
+        "الأوروغواي",
+        "10-1 (المجر ضد السلفادور)",
+        "إسبانيا",
+        "ميلان"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 124,
+      "questionText_en": "What is the usual duration of player contracts?",
+      "questionText_ar": "ما هي مدة عقد اللاعبين غالباً؟",
+      "options_en": [
+        "Innate ability",
+        "Variable (usually 3-5 years)",
+        "Manchester",
+        "Yellow"
+      ],
+      "options_ar": [
+        "قدرة فطرية",
+        "متغير (عادة 3-5 سنوات)",
+        "مانشستر",
+        "الأصفر"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 125,
+      "questionText_en": "Which team is nicknamed 'The Reds'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'الريدز'؟",
+      "options_en": [
+        "Brazil",
+        "Liverpool",
+        "Community Shield",
+        "None (ended in a penalty shootout)"
+      ],
+      "options_ar": [
+        "البرازيل",
+        "ليفربول",
+        "درع المجتمع",
+        "لا أحد (انتهت بركلات الترجيح)"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 126,
+      "questionText_en": "How many substitutions are allowed in regular time?",
+      "questionText_ar": "كم عدد التبديلات المسموح بها في الوقت الأصلي للمباراة؟",
+      "options_en": [
+        "Answers vary (e.g., Mbappé)",
+        "Improving team skills",
+        "5 substitutions",
+        "15 times"
+      ],
+      "options_ar": [
+        "تتغير الإجابة (مبابي مثلاً)",
+        "تحسين مهارات الفريق",
+        "5 تبديلات",
+        "15 مرة"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 127,
+      "questionText_en": "What is the name of FC Barcelona's stadium?",
+      "questionText_ar": "ما هو ملعب نادي برشلونة؟",
+      "options_en": [
+        "Euro 2016",
+        "Camp Nou",
+        "Spanish League",
+        "Playing as a job"
+      ],
+      "options_ar": [
+        "يورو 2016",
+        "كامب نو",
+        "الدوري الإسباني",
+        "اللعب كمهنة"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 128,
+      "questionText_en": "Which country won the first Africa Cup of Nations?",
+      "questionText_ar": "ما هي الدولة التي فازت بأول كأس أمم أفريقية؟",
+      "options_en": [
+        "Egypt",
+        "15 minutes",
+        "Fabio Cannavaro",
+        "No, except the goalkeeper"
+      ],
+      "options_ar": [
+        "مصر",
+        "15 دقيقة",
+        "فابيو كانافارو",
+        "لا، إلا حارس المرمى"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 129,
+      "questionText_en": "Who scored the winning goal in the 2010 World Cup final?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدف الفوز في نهائي كأس العالم 2010؟",
+      "options_en": [
+        "Andrés Iniesta",
+        "Jude Bellingham",
+        "Estádio da Luz",
+        "Kick-off"
+      ],
+      "options_ar": [
+        "أندريس إنييستا",
+        "جود بيلينجهام",
+        "استاد دا لوز",
+        "بركلة البداية (السنتر)"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 130,
+      "questionText_en": "What does the term 'Clean Sheet' mean?",
+      "questionText_ar": "ماذا يعني مصطلح 'كلين شيت' (Clean Sheet)؟",
+      "options_en": [
+        "Confederations Cup",
+        "Lazio",
+        "Clarence Seedorf",
+        "Keeping a clean sheet (no goals conceded)"
+      ],
+      "options_ar": [
+        "كأس القارات",
+        "لاتسيو",
+        "كلارنس سيدورف",
+        "عدم تلقي أهداف"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 131,
+      "questionText_en": "How many World Cups has Germany won (including West Germany)?",
+      "questionText_ar": "كم عدد البطولات التي فازت بها ألمانيا (بما فيها ألمانيا الغربية)؟",
+      "options_en": [
+        "Throw-in",
+        "4 times",
+        "Premier League",
+        "Copa América"
+      ],
+      "options_ar": [
+        "رمية تماس",
+        "4 مرات",
+        "الدوري الإنجليزي الممتاز",
+        "كوبا أمريكا"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 132,
+      "questionText_en": "Which manager is known as 'The Special One'?",
+      "questionText_ar": "من هو المدرب صاحب لقب 'السبيشال وان'؟",
+      "options_en": [
+        "Rivaldo",
+        "Clarence Seedorf",
+        "Improving team skills",
+        "José Mourinho"
+      ],
+      "options_ar": [
+        "ريفالدو",
+        "كلارنس سيدورف",
+        "تحسين مهارات الفريق",
+        "جوزيه مورينيو"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 133,
+      "questionText_en": "What was the name of the 2022 World Cup ball?",
+      "questionText_ar": "ما اسم الكرة المستخدمة في كأس العالم 2022؟",
+      "options_en": [
+        "Kick-off",
+        "Uruguay",
+        "FIFA World Cup Trophy",
+        "Al Rihla"
+      ],
+      "options_ar": [
+        "بركلة البداية (السنتر)",
+        "الأوروغواي",
+        "كأس الفيفا للعالم",
+        "الرحلة"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 134,
+      "questionText_en": "Which continent has won the most World Cups?",
+      "questionText_ar": "ما هي القارة الأكثر فوزاً بكأس العالم؟",
+      "options_en": [
+        "Player is behind the last defender when the ball is played",
+        "Claudio Ranieri",
+        "Europe",
+        "1904"
+      ],
+      "options_ar": [
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة",
+        "كلاوديو رانييري",
+        "أوروبا",
+        "1904"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 135,
+      "questionText_en": "Which team won the Premier League without losing any match (2003-2004)?",
+      "questionText_ar": "من هو الفريق الذي فاز بالدوري الإنجليزي دون أي خسارة (2003-2004)؟",
+      "options_en": [
+        "Maracanã",
+        "Scoring more goals than the opponent",
+        "Emirates Stadium",
+        "Arsenal"
+      ],
+      "options_ar": [
+        "ماراكانا",
+        "تسجيل أهداف أكثر من الخصم",
+        "استاد الإمارات",
+        "أرسنال"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 136,
+      "questionText_en": "Which country hosted the 2016 European Championship?",
+      "questionText_ar": "ما هي الدولة التي استضافت كأس أمم أوروبا 2016؟",
+      "options_en": [
+        "France",
+        "A player leaving and another entering",
+        "The most popular",
+        "Atlético Madrid"
+      ],
+      "options_ar": [
+        "فرنسا",
+        "خروج لاعب ودخول آخر",
+        "الأكثر شعبية",
+        "أتلتيكو مدريد"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 137,
+      "questionText_en": "What is the kick taken from the penalty spot called?",
+      "questionText_ar": "ماذا يسمى الركلة التي تُنفذ من نقطة الجزاء؟",
+      "options_en": [
+        "Maracanã",
+        "Heavy defense",
+        "6 times",
+        "Penalty kick"
+      ],
+      "options_ar": [
+        "ماراكانا",
+        "دفاع مكثف",
+        "6 مرات",
+        "ركلة جزاء"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 138,
+      "questionText_en": "Which French player scored 4 goals in World Cup finals?",
+      "questionText_ar": "من هو اللاعب الفرنسي الذي سجل 4 أهداف في نهائي كأس العالم؟",
+      "options_en": [
+        "Yes",
+        "90 minutes",
+        "Kylian Mbappé",
+        "Player is behind the last defender when the ball is played"
+      ],
+      "options_ar": [
+        "نعم",
+        "90 دقيقة",
+        "كيليان مبابي",
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 139,
+      "questionText_en": "Which team plays at the 'Santiago Bernabéu'?",
+      "questionText_ar": "ما اسم الفريق الذي يلعب في ملعب 'سانتياغو برنابيو'؟",
+      "options_en": [
+        "Manchester United",
+        "Real Madrid",
+        "Playing as a job",
+        "A player leaving and another entering"
+      ],
+      "options_ar": [
+        "مانشستر يونايتد",
+        "ريال مدريد",
+        "اللعب كمهنة",
+        "خروج لاعب ودخول آخر"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 140,
+      "questionText_en": "What punishment does a player receive for collecting two yellow cards?",
+      "questionText_ar": "ما هي العقوبة التي يتلقاها اللاعب عند جمع بطاقتين صفراوين؟",
+      "options_en": [
+        "Break/Halftime",
+        "Red card (sent off)",
+        "Ball entering the goal",
+        "Fabio Cannavaro"
+      ],
+      "options_ar": [
+        "استراحة",
+        "بطاقة حمراء (طرد)",
+        "دخول الكرة المرمى",
+        "فابيو كانافارو"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 141,
+      "questionText_en": "Who wears the number 10 for the Argentina national team?",
+      "questionText_ar": "من هو اللاعب الذي يحمل الرقم 10 في منتخب الأرجنتين؟",
+      "options_en": [
+        "Lionel Messi",
+        "Alan Shearer",
+        "Morocco",
+        "1904"
+      ],
+      "options_ar": [
+        "ليونيل ميسي",
+        "آلان شيرر",
+        "المغرب",
+        "1904"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 142,
+      "questionText_en": "What is the biggest scoreline in World Cup history?",
+      "questionText_ar": "ما هي أكبر نتيجة في تاريخ كأس العالم؟",
+      "options_en": [
+        "Cristiano Ronaldo",
+        "10-1 (Hungary vs El Salvador)",
+        "1992",
+        "England"
+      ],
+      "options_ar": [
+        "كريستيانو رونالدو",
+        "10-1 (المجر ضد السلفادور)",
+        "1992",
+        "إنجلترا"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 143,
+      "questionText_en": "How many times has France won the World Cup?",
+      "questionText_ar": "كم مرة فازت فرنسا بكأس العالم؟",
+      "options_en": [
+        "José Mourinho",
+        "Raúl González",
+        "Diego Maradona",
+        "2 times"
+      ],
+      "options_ar": [
+        "جوزيه مورينيو",
+        "راؤول غونزاليس",
+        "دييغو مارادونا",
+        "مرتين"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 144,
+      "questionText_en": "What is the name of Bayern Munich's stadium?",
+      "questionText_ar": "ما اسم ملعب نادي بايرن ميونخ؟",
+      "options_en": [
+        "FIFA World Cup Trophy",
+        "Same number of goals for both teams",
+        "Allianz Arena",
+        "Matthias Sammer"
+      ],
+      "options_ar": [
+        "كأس الفيفا للعالم",
+        "نفس عدد الأهداف للفريقين",
+        "أليانز أرينا",
+        "ماتياس زامر"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 145,
+      "questionText_en": "Which team is nicknamed 'The Blues'?",
+      "questionText_ar": "ما هو الفريق الملقب بـ 'البلوز'؟",
+      "options_en": [
+        "Chelsea",
+        "Keeping a clean sheet (no goals conceded)",
+        "Penalty kick",
+        "Parma"
+      ],
+      "options_ar": [
+        "تشيلسي",
+        "عدم تلقي أهداف",
+        "ركلة جزاء",
+        "بارما"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 146,
+      "questionText_en": "Who is the first Arab player to win the Champions League?",
+      "questionText_ar": "من هو أول لاعب عربي يفوز بدوري أبطال أوروبا؟",
+      "options_en": [
+        "Player's technical ability",
+        "Barcelona vs Real Madrid match",
+        "90 minutes",
+        "Rabah Madjer"
+      ],
+      "options_ar": [
+        "قدرة اللاعب الفنية",
+        "مباراة برشلونة وريال مدريد",
+        "90 دقيقة",
+        "رابح ماجر"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 147,
+      "questionText_en": "How long is the half-time break?",
+      "questionText_ar": "ما هي مدة الاستراحة بين الشوطين؟",
+      "options_en": [
+        "15 minutes",
+        "None (ended in a penalty shootout)",
+        "Kicking the ball towards the goal",
+        "Argentina (Messi)"
+      ],
+      "options_ar": [
+        "15 دقيقة",
+        "لا أحد (انتهت بركلات الترجيح)",
+        "ركل الكرة نحو المرمى",
+        "الأرجنتين (ميسي)"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 148,
+      "questionText_en": "Which Italian team has red and black colors?",
+      "questionText_ar": "ما هو الفريق الإيطالي الذي ألوانه أحمر وأسود؟",
+      "options_en": [
+        "Raúl González",
+        "AC Milan",
+        "Franz Beckenbauer",
+        "Ronaldinho"
+      ],
+      "options_ar": [
+        "راؤول غونزاليس",
+        "ميلان",
+        "فرانتس بيكنباور",
+        "رونالدينيو"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 149,
+      "questionText_en": "What does 'hat-trick' mean?",
+      "questionText_ar": "ما معنى 'هاتريك'؟",
+      "options_en": [
+        "Two teams",
+        "Ronaldinho",
+        "Scoring 3 goals in one match",
+        "6 times"
+      ],
+      "options_ar": [
+        "فريقان",
+        "رونالدينيو",
+        "تسجيل 3 أهداف في مباراة واحدة",
+        "6 مرات"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 150,
+      "questionText_en": "In which country is Borussia Dortmund located?",
+      "questionText_ar": "في أي بلد يقع نادي بوروسيا دورتموند؟",
+      "options_en": [
+        "Violation of the rules",
+        "Euro 2016",
+        "Germany",
+        "Trying to score goals"
+      ],
+      "options_ar": [
+        "مخالفة لقوانين اللعبة",
+        "يورو 2016",
+        "ألمانيا",
+        "محاولة تسجيل أهداف"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 151,
+      "questionText_en": "Who is the all-time top scorer in the World Cup?",
+      "questionText_ar": "من هو الهداف التاريخي لكأس العالم؟",
+      "options_en": [
+        "Two teams",
+        "32 teams",
+        "Yes, to resolve a draw",
+        "Miroslav Klose"
+      ],
+      "options_ar": [
+        "فريقان",
+        "32 فريقاً",
+        "نعم لحسم التعادل",
+        "ميروسلاف كلوزه"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 152,
+      "questionText_en": "What is the tournament that includes South and North American national teams?",
+      "questionText_ar": "ما اسم البطولة التي تضم منتخبات أمريكا الجنوبية والشمالية؟",
+      "options_en": [
+        "Manchester City",
+        "FIFA World Cup Trophy",
+        "Copa América",
+        "Nike (brand)"
+      ],
+      "options_ar": [
+        "مانشستر سيتي",
+        "كأس الفيفا للعالم",
+        "كوبا أمريكا",
+        "نايكي (شركة)"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 153,
+      "questionText_en": "Which team is nicknamed 'The Citizens'?",
+      "questionText_ar": "ما هو الفريق الملقب بـ 'السيتيزين'؟",
+      "options_en": [
+        "Manchester City",
+        "Two halves",
+        "Own goal",
+        "West Germany"
+      ],
+      "options_ar": [
+        "مانشستر سيتي",
+        "شوطان",
+        "هدف عكسي",
+        "ألمانيا الغربية"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 154,
+      "questionText_en": "Who is the player nicknamed 'The Magician' Ronaldinho?",
+      "questionText_ar": "من هو اللاعب الذي لقب بـ 'الساحر' رونالدينيو؟",
+      "options_en": [
+        "Germany",
+        "European club competitions",
+        "Andrés Iniesta",
+        "Ronaldinho Gaúcho"
+      ],
+      "options_ar": [
+        "ألمانيا",
+        "بطولات الأندية الأوروبية",
+        "أندريس إنييستا",
+        "رونالدينيو غاوتشو"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 155,
+      "questionText_en": "How many teams are in the Premier League?",
+      "questionText_ar": "كم عدد الفرق في الدوري الإنجليزي الممتاز؟",
+      "options_en": [
+        "Gareth Barry",
+        "20 teams",
+        "Neymar",
+        "South Korea and Japan"
+      ],
+      "options_ar": [
+        "غاريث باري",
+        "20 فريقاً",
+        "نيمار",
+        "كوريا الجنوبية واليابان"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 156,
+      "questionText_en": "What is the name of the trophy given to the World Cup winner?",
+      "questionText_ar": "ما اسم الكأس الذي يقدم للفائز بكأس العالم؟",
+      "options_en": [
+        "Hossam Hassan",
+        "FIFA World Cup Trophy",
+        "Italian First Division",
+        "Innate ability"
+      ],
+      "options_ar": [
+        "حسام حسن",
+        "كأس الفيفا للعالم",
+        "الدوري الإيطالي الدرجة الأولى",
+        "قدرة فطرية"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 157,
+      "questionText_en": "In which city is 'Old Trafford' located?",
+      "questionText_ar": "في أي مدينة يقع ملعب 'أولد ترافورد'؟",
+      "options_en": [
+        "Prevents the ball from entering the goal",
+        "Two teams",
+        "Violation of the rules",
+        "Manchester"
+      ],
+      "options_ar": [
+        "يمنع الكرة من دخول المرمى",
+        "فريقان",
+        "مخالفة لقوانين اللعبة",
+        "مانشستر"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 158,
+      "questionText_en": "What does offside mean?",
+      "questionText_ar": "ماذا يعني التسلل (Offside)؟",
+      "options_en": [
+        "Player is behind the last defender when the ball is played",
+        "No, except the goalkeeper",
+        "Confederations Cup",
+        "Germany"
+      ],
+      "options_ar": [
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة",
+        "لا، إلا حارس المرمى",
+        "كأس القارات",
+        "ألمانيا"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 159,
+      "questionText_en": "Which English club is nicknamed 'The Gunners'?",
+      "questionText_ar": "من هو النادي الإنجليزي صاحب لقب 'المدفعجية'؟",
+      "options_en": [
+        "Paris Saint-Germain",
+        "Arsenal",
+        "90 minutes",
+        "Manchester City"
+      ],
+      "options_ar": [
+        "باريس سان جيرمان",
+        "أرسنال",
+        "90 دقيقة",
+        "مانشستر سيتي"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 160,
+      "questionText_en": "Which country has won the most AFC Asian Cups?",
+      "questionText_ar": "ما هي الدولة الأكثر فوزاً بكأس أمم آسيا؟",
+      "options_en": [
+        "Cristiano Ronaldo",
+        "Clarence Seedorf",
+        "Japan",
+        "No, except the goalkeeper"
+      ],
+      "options_ar": [
+        "كريستيانو رونالدو",
+        "كلارنس سيدورف",
+        "اليابان",
+        "لا، إلا حارس المرمى"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 161,
+      "questionText_en": "Which team won the 2023-2024 La Liga title?",
+      "questionText_ar": "ما هو الفريق الذي فاز بلقب الدوري الإسباني 2023-2024؟",
+      "options_en": [
+        "Real Madrid",
+        "A player being behind the last defender",
+        "A talented and famous player",
+        "Edwin van der Sar"
+      ],
+      "options_ar": [
+        "ريال مدريد",
+        "وجود لاعب خلف آخر مدافع",
+        "لاعب موهوب ومشهور",
+        "إدوين فان دير سار"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 162,
+      "questionText_en": "Who is the Portuguese player nicknamed 'CR7'?",
+      "questionText_ar": "من هو اللاعب البرتغالي الملقب بـ 'الدون'؟",
+      "options_en": [
+        "Lev Yashin",
+        "Cristiano Ronaldo",
+        "Andreas Brehme",
+        "Lionel Messi"
+      ],
+      "options_ar": [
+        "ليف ياشين",
+        "كريستيانو رونالدو",
+        "أندرياس بريمه",
+        "ليونيل ميسي"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 163,
+      "questionText_en": "How many halves in a football match?",
+      "questionText_ar": "كم عدد الأشواط في مباراة كرة القدم؟",
+      "options_en": [
+        "A series of matches to win a trophy",
+        "Greece",
+        "Galatasaray",
+        "Two halves"
+      ],
+      "options_ar": [
+        "سلسلة مباريات للفوز بالكأس",
+        "اليونان",
+        "غلطة سراي",
+        "شوطان"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 164,
+      "questionText_en": "What is the referee who stands outside the pitch called?",
+      "questionText_ar": "ماذا يسمى الحكم الذي يقف خارج الملعب؟",
+      "options_en": [
+        "Sports team",
+        "Two",
+        "Ajax",
+        "Fourth official"
+      ],
+      "options_ar": [
+        "فريق رياضي",
+        "اثنان",
+        "أياكس",
+        "الحكم الرابع"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 165,
+      "questionText_en": "What is the name of Liverpool's stadium?",
+      "questionText_ar": "ما اسم ملعب نادي ليفربول؟",
+      "options_en": [
+        "Spot of the foul",
+        "Header",
+        "45 minutes",
+        "Anfield"
+      ],
+      "options_ar": [
+        "مكان حدوث الخطأ",
+        "ضربة رأسية",
+        "45 دقيقة",
+        "أنفيلد"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 166,
+      "questionText_en": "Which German team is nicknamed 'The Bavarians'?",
+      "questionText_ar": "ما هو الفريق الألماني الملقب بـ 'البافاري'؟",
+      "options_en": [
+        "Anfield",
+        "Argentina",
+        "The top league in England",
+        "Bayern Munich"
+      ],
+      "options_ar": [
+        "أنفيلد",
+        "الأرجنتين",
+        "أقوى دوري في إنجلترا",
+        "بايرن ميونخ"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 167,
+      "questionText_en": "Who recently won the 'Golden Boy' award?",
+      "questionText_ar": "من هو اللاعب الذي فاز بجائزة 'الفتى الذهبي' مؤخراً؟",
+      "options_en": [
+        "Spot of the foul",
+        "Jude Bellingham",
+        "4 times",
+        "Manchester"
+      ],
+      "options_ar": [
+        "مكان حدوث الخطأ",
+        "جود بيلينجهام",
+        "4 مرات",
+        "مانشستر"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 168,
+      "questionText_en": "What is the tournament where continental champions participate?",
+      "questionText_ar": "ما هي البطولة التي يشارك فيها أبطال القارات؟",
+      "options_en": [
+        "Confederations Cup",
+        "Newcastle United",
+        "Standing in the right place",
+        "Morocco"
+      ],
+      "options_ar": [
+        "كأس القارات",
+        "نيوكاسل يونايتد",
+        "وقوف اللاعب في المكان الصحيح",
+        "المغرب"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 169,
+      "questionText_en": "What happens if both teams draw in a knockout match?",
+      "questionText_ar": "ماذا يحدث إذا تعادل الفريقان في مباراة إقصائية؟",
+      "options_en": [
+        "South Korea and Japan",
+        "FIFA",
+        "Extra time then penalty shootouts",
+        "Trying to score goals"
+      ],
+      "options_ar": [
+        "كوريا الجنوبية واليابان",
+        "الفيفا",
+        "وقت إضافي ثم ركلات ترجيح",
+        "محاولة تسجيل أهداف"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 170,
+      "questionText_en": "How many World Cups has Argentina won?",
+      "questionText_ar": "كم عدد البطولات التي فازت بها الأرجنتين بكأس العالم؟",
+      "options_en": [
+        "45 minutes",
+        "Spot of the foul",
+        "1904",
+        "3 times"
+      ],
+      "options_ar": [
+        "45 دقيقة",
+        "مكان حدوث الخطأ",
+        "1904",
+        "3 مرات"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 171,
+      "questionText_en": "Who is the current coach of the Egypt national team?",
+      "questionText_ar": "ما اسم مدرب منتخب مصر الحالي؟",
+      "options_en": [
+        "Kick-off",
+        "Hossam Hassan",
+        "Control of the ball",
+        "Style of quick short passes"
+      ],
+      "options_ar": [
+        "بركلة البداية (السنتر)",
+        "حسام حسن",
+        "السيطرة على الكرة",
+        "أسلوب تمريرات قصيرة سريع"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 172,
+      "questionText_en": "Which club is known as 'PSG'?",
+      "questionText_ar": "ما هو النادي الذي يطلق عليه 'البي إس جي'؟",
+      "options_en": [
+        "Paris Saint-Germain",
+        "Yes, to resolve a draw",
+        "Football boots",
+        "Argentina"
+      ],
+      "options_ar": [
+        "باريس سان جيرمان",
+        "نعم لحسم التعادل",
+        "حذاء كرة قدم",
+        "الأرجنتين"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 173,
+      "questionText_en": "In what year did the Premier League start with its new name?",
+      "questionText_ar": "في أي سنة بدأت بطولة الدوري الإنجليزي بمسماها الجديد (Premier League)؟",
+      "options_en": [
+        "1992",
+        "Header",
+        "Ball entering the goal",
+        "Roma"
+      ],
+      "options_ar": [
+        "1992",
+        "ضربة رأسية",
+        "دخول الكرة المرمى",
+        "روما"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 174,
+      "questionText_en": "Which player wore number 7 at Manchester United?",
+      "questionText_ar": "من هو اللاعب الذي ارتدى الرقم 7 في مانشستر يونايتد؟",
+      "options_en": [
+        "Cristiano Ronaldo",
+        "Stadium/Pitch",
+        "Kylian Mbappé",
+        "Player is behind the last defender when the ball is played"
+      ],
+      "options_ar": [
+        "كريستيانو رونالدو",
+        "ملعب",
+        "كيليان مبابي",
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 175,
+      "questionText_en": "Which team won the 2023-2024 Serie A title?",
+      "questionText_ar": "ما هو الفريق الذي فاز بلقب الدوري الإيطالي 2023-2024؟",
+      "options_en": [
+        "20 minutes",
+        "3 times",
+        "Changing clubs",
+        "Inter Milan"
+      ],
+      "options_ar": [
+        "20 دقيقة",
+        "3 مرات",
+        "تغيير النادي",
+        "إنتر ميلان"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 176,
+      "questionText_en": "What does the term 'tiki-taka' mean?",
+      "questionText_ar": "ما معنى مصطلح 'تيكي تاكا'؟",
+      "options_en": [
+        "15 times",
+        "Variable (usually 3-5 years)",
+        "Style of quick short passes",
+        "1904"
+      ],
+      "options_ar": [
+        "15 مرة",
+        "متغير (عادة 3-5 سنوات)",
+        "أسلوب تمريرات قصيرة سريع",
+        "1904"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 177,
+      "questionText_en": "Which footballer has the most followers on Instagram?",
+      "questionText_ar": "من هو لاعب كرة القدم الذي يمتلك أكبر عدد من المتابعين على إنستغرام؟",
+      "options_en": [
+        "Italian First Division",
+        "Allianz Arena",
+        "Cristiano Ronaldo",
+        "Community Shield"
+      ],
+      "options_ar": [
+        "الدوري الإيطالي الدرجة الأولى",
+        "أليانز أرينا",
+        "كريستيانو رونالدو",
+        "درع المجتمع"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 178,
+      "questionText_en": "What is the tournament that gathers European champions annually?",
+      "questionText_ar": "ما اسم البطولة التي تجمع أبطال أوروبا سنوياً؟",
+      "options_en": [
+        "Manchester United",
+        "A player being behind the last defender",
+        "UEFA Champions League",
+        "Two halves"
+      ],
+      "options_ar": [
+        "مانشستر يونايتد",
+        "وجود لاعب خلف آخر مدافع",
+        "دوري أبطال أوروبا",
+        "شوطان"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 179,
+      "questionText_en": "Which team is nicknamed 'The Spurs'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'السبيرز'؟",
+      "options_en": [
+        "Tottenham",
+        "USA",
+        "Sports team",
+        "5 substitutions"
+      ],
+      "options_ar": [
+        "توتنهام",
+        "الولايات المتحدة الأمريكية",
+        "فريق رياضي",
+        "5 تبديلات"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 180,
+      "questionText_en": "Who is the winner of the last 'The Best' award?",
+      "questionText_ar": "من هو اللاعب الفائز بجائزة 'ذا بيست' (The Best) الأخيرة؟",
+      "options_en": [
+        "Greece",
+        "Lionel Messi",
+        "Hakan Şükür",
+        "Player's technical ability"
+      ],
+      "options_ar": [
+        "اليونان",
+        "ليونيل ميسي",
+        "هاكان شوكور",
+        "قدرة اللاعب الفنية"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 181,
+      "questionText_en": "How many players are on the substitute bench in a team list?",
+      "questionText_ar": "كم لاعب يتواجد في مقاعد البدلاء في قائمة الفريق؟",
+      "options_en": [
+        "Varies by tournament",
+        "Atlético Madrid",
+        "Improving team skills",
+        "Substitution board"
+      ],
+      "options_ar": [
+        "يختلف حسب البطولة",
+        "أتلتيكو مدريد",
+        "تحسين مهارات الفريق",
+        "لوحة التبديل"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 182,
+      "questionText_en": "Which country won the 1998 World Cup?",
+      "questionText_ar": "ما هي الدولة التي فازت بكأس العالم 1998؟",
+      "options_en": [
+        "Yes, it's fun",
+        "Sadio Mané",
+        "Camp Nou",
+        "France"
+      ],
+      "options_ar": [
+        "نعم، إنها ممتعة",
+        "ساديو ماني",
+        "كامب نو",
+        "فرنسا"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    },
+    {
+      "id": 183,
+      "questionText_en": "What is the name of Real Madrid's stadium?",
+      "questionText_ar": "ما اسم ملعب نادي ريال مدريد؟",
+      "options_en": [
+        "Chelsea",
+        "Santiago Bernabéu",
+        "Game plan",
+        "Viewers"
+      ],
+      "options_ar": [
+        "تشيلسي",
+        "سانتياغو برنابيو",
+        "خطة اللعب",
+        "مشاهدون"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 184,
+      "questionText_en": "What is the player who intercepts balls in the midfield called?",
+      "questionText_ar": "ماذا يسمى اللاعب الذي يقطع الكرات في الوسط؟",
+      "options_en": [
+        "Italian First Division",
+        "Defensive midfielder",
+        "Roma",
+        "No, except the goalkeeper"
+      ],
+      "options_ar": [
+        "الدوري الإيطالي الدرجة الأولى",
+        "لاعب ارتكاز",
+        "روما",
+        "لا، إلا حارس المرمى"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 185,
+      "questionText_en": "Which team has won the most Premier League titles?",
+      "questionText_ar": "ما هو الفريق الأكثر فوزاً بالدوري الإنجليزي؟",
+      "options_en": [
+        "Variable (usually 3-5 years)",
+        "Manchester United",
+        "Michael Owen",
+        "Allianz Arena"
+      ],
+      "options_ar": [
+        "متغير (عادة 3-5 سنوات)",
+        "مانشستر يونايتد",
+        "مايكل أوين",
+        "أليانز أرينا"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 186,
+      "questionText_en": "How many goals did Maradona score in his international career?",
+      "questionText_ar": "كم هدفاً سجل مارادونا في مسيرته الدولية؟",
+      "options_en": [
+        "Kylian Mbappé",
+        "34 goals",
+        "FIFA",
+        "Referee's whistle to end the match"
+      ],
+      "options_ar": [
+        "كيليان مبابي",
+        "34 هدفاً",
+        "الفيفا",
+        "صافرة الحكم لإنهاء المباراة"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 187,
+      "questionText_en": "Which national team is nicknamed 'Die Mannschaft'?",
+      "questionText_ar": "ما هو المنتخب الملقب بـ 'المانشافت'؟",
+      "options_en": [
+        "Sports team",
+        "José Mourinho",
+        "Germany",
+        "Raúl González"
+      ],
+      "options_ar": [
+        "فريق رياضي",
+        "جوزيه مورينيو",
+        "ألمانيا",
+        "راؤول غونزاليس"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 188,
+      "questionText_en": "Who is the player nicknamed 'Zizou'?",
+      "questionText_ar": "من هو اللاعب الملقب بـ 'زوزو' أو 'زيزو'؟",
+      "options_en": [
+        "Spain",
+        "Zinedine Zidane",
+        "Inside the 6-yard box",
+        "Estádio da Luz"
+      ],
+      "options_ar": [
+        "إسبانيا",
+        "زين الدين زيدان",
+        "داخل منطقة الـ 6 ياردة",
+        "استاد دا لوز"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 189,
+      "questionText_en": "What is the tournament the Europa League participates in?",
+      "questionText_ar": "ما هي البطولة التي يشارك فيها الدوري الأوروبي؟",
+      "options_en": [
+        "European club competitions",
+        "1904",
+        "Yes, in some matches",
+        "San Siro"
+      ],
+      "options_ar": [
+        "بطولات الأندية الأوروبية",
+        "1904",
+        "نعم في بعض المباريات",
+        "سان سيرو"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 190,
+      "questionText_en": "How many teams in the Champions League (old group stage)?",
+      "questionText_ar": "كم عدد الفرق في دوري أبطال أوروبا (نظام المجموعات القديم)؟",
+      "options_en": [
+        "32 teams",
+        "Torino",
+        "Manchester",
+        "Break/Halftime"
+      ],
+      "options_ar": [
+        "32 فريقاً",
+        "تورينو",
+        "مانشستر",
+        "استراحة"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 191,
+      "questionText_en": "What is the name of the ball used in the Premier League?",
+      "questionText_ar": "ما اسم الكرة المستخدمة في الدوري الإنجليزي؟",
+      "options_en": [
+        "Nike (brand)",
+        "Red card (sent off)",
+        "Yellow",
+        "Advanced playmaker"
+      ],
+      "options_ar": [
+        "نايكي (شركة)",
+        "بطاقة حمراء (طرد)",
+        "الأصفر",
+        "صانع ألعاب متقدم"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 192,
+      "questionText_en": "Which Italian club is called 'The Old Lady'?",
+      "questionText_ar": "من هو النادي الإيطالي الذي يطلق عليه 'السيدة العجوز'؟",
+      "options_en": [
+        "Sadio Mané",
+        "Same number of goals for both teams",
+        "Juventus",
+        "Manchester City"
+      ],
+      "options_ar": [
+        "ساديو ماني",
+        "نفس عدد الأهداف للفريقين",
+        "يوفنتوس",
+        "مانشستر سيتي"
+      ],
+      "correct": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 193,
+      "questionText_en": "What is the name of the player nicknamed 'The Legend' Pelé?",
+      "questionText_ar": "ما اسم اللاعب الذي لقب بـ 'الأسطورة' بيليه؟",
+      "options_en": [
+        "Edson Arantes do Nascimento",
+        "Leading the team",
+        "Liverpool",
+        "Zero"
+      ],
+      "options_ar": [
+        "إدسون أرانتس دو ناسيمنتو",
+        "قيادة الفريق",
+        "ليفربول",
+        "صفر"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 194,
+      "questionText_en": "Which team won the first edition of the Champions League?",
+      "questionText_ar": "ما هو الفريق الذي فاز بأول نسخة من دوري أبطال أوروبا؟",
+      "options_en": [
+        "Real Madrid",
+        "Game plan",
+        "San Siro",
+        "Etihad Stadium"
+      ],
+      "options_ar": [
+        "ريال مدريد",
+        "خطة اللعب",
+        "سان سيرو",
+        "الاتحاد"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 195,
+      "questionText_en": "What does the word 'derby' mean?",
+      "questionText_ar": "ماذا تعني كلمة 'ديربي'؟",
+      "options_en": [
+        "Match between local rivals",
+        "45 minutes",
+        "20 teams",
+        "Reaching the next stage"
+      ],
+      "options_ar": [
+        "مباراة بين غريمين محليين",
+        "45 دقيقة",
+        "20 فريقاً",
+        "الوصول للمرحلة التالية"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 196,
+      "questionText_en": "How many times has Spain won the World Cup?",
+      "questionText_ar": "كم مرة فازت إسبانيا بكأس العالم؟",
+      "options_en": [
+        "1 time",
+        "Heavy defense",
+        "Just Fontaine (13 goals)",
+        "22 players"
+      ],
+      "options_ar": [
+        "مرة واحدة",
+        "دفاع مكثف",
+        "جاست فونتين (13 هدفاً)",
+        "22 لاعباً"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 197,
+      "questionText_en": "Which player is nicknamed 'The Painter'?",
+      "questionText_ar": "من هو اللاعب الملقب بـ 'الرسام'؟",
+      "options_en": [
+        "20 minutes",
+        "Andrés Iniesta",
+        "Ronaldinho Gaúcho",
+        "Reaching the next stage"
+      ],
+      "options_ar": [
+        "20 دقيقة",
+        "أندريس إنييستا",
+        "رونالدينيو غاوتشو",
+        "الوصول للمرحلة التالية"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 198,
+      "questionText_en": "Which country hosted the 1994 World Cup?",
+      "questionText_ar": "ما هي الدولة التي استضافت كأس العالم 1994؟",
+      "options_en": [
+        "Francisco Gento",
+        "USA",
+        "Kick-off",
+        "Emirates Stadium"
+      ],
+      "options_ar": [
+        "فرانسيسكو خينتو",
+        "الولايات المتحدة الأمريكية",
+        "بركلة البداية (السنتر)",
+        "استاد الإمارات"
+      ],
+      "correct": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 199,
+      "questionText_en": "Who is the manager who won the 2022 World Cup with Argentina?",
+      "questionText_ar": "ما اسم المدرب الذي فاز بكأس العالم 2022 مع الأرجنتين؟",
+      "options_en": [
+        "Lionel Scaloni",
+        "Standing in the right place",
+        "Own goal",
+        "15 times"
+      ],
+      "options_ar": [
+        "ليونيل سكالوني",
+        "وقوف اللاعب في المكان الصحيح",
+        "هدف عكسي",
+        "15 مرة"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": 200,
+      "questionText_en": "Is football an enjoyable sport?",
+      "questionText_ar": "هل كرة القدم رياضة ممتعة؟",
+      "options_en": [
+        "Viewers",
+        "Match between teams from the same city",
+        "Europe",
+        "Definitely yes"
+      ],
+      "options_ar": [
+        "مشاهدون",
+        "مباراة بين فريقين من نفس المدينة",
+        "أوروبا",
+        "بالتأكيد نعم"
+      ],
+      "correct": 3,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": 201,
+      "questionText_en": "Which is the only team to have won the European Cup in its first 5 consecutive editions?",
+      "questionText_ar": "ما هو الفريق الوحيد الذي فاز بدوري أبطال أوروبا في أول 5 نسخ متتالية؟",
+      "options_en": [
+        "Real Madrid",
+        "Goalkeeper",
+        "Main referee and two assistants",
+        "Didier Deschamps"
+      ],
+      "options_ar": [
+        "ريال مدريد",
+        "حارس المرمى",
+        "حكم ساحة ومساعدان",
+        "ديدييه ديشامب"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 202,
+      "questionText_en": "Who holds the record for the most goals in a single World Cup tournament?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من الأهداف في نسخة واحدة من كأس العالم؟",
+      "options_en": [
+        "Just Fontaine (13 goals)",
+        "Clarence Seedorf",
+        "Japan",
+        "Football"
+      ],
+      "options_ar": [
+        "جاست فونتين (13 هدفاً)",
+        "كلارنس سيدورف",
+        "اليابان",
+        "كرة القدم"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 203,
+      "questionText_en": "Which national team has lost the World Cup final 3 times without winning the title?",
+      "questionText_ar": "ما هو المنتخب الذي خسر نهائي كأس العالم 3 مرات دون أن يفوز باللقب؟",
+      "options_en": [
+        "Liverpool",
+        "James Rodríguez",
+        "Netherlands",
+        "5 players"
+      ],
+      "options_ar": [
+        "ليفربول",
+        "خاميس رودريغيز",
+        "هولندا",
+        "5 لاعبين"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 204,
+      "questionText_en": "Which player has scored in 4 different World Cup tournaments?",
+      "questionText_ar": "من هو اللاعب الذي سجل في 4 نسخ مختلفة من كأس العالم؟",
+      "options_en": [
+        "Sadio Mané",
+        "1904",
+        "Cristiano Ronaldo",
+        "Clarence Seedorf"
+      ],
+      "options_ar": [
+        "ساديو ماني",
+        "1904",
+        "كريستيانو رونالدو",
+        "كلارنس سيدورف"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 205,
+      "questionText_en": "Which club won the 'Sextuple' in one year under Hansi Flick?",
+      "questionText_ar": "ما هو النادي الذي فاز بـ 'الخماسية' في عام واحد تحت قيادة هانزي فليك؟",
+      "options_en": [
+        "3 times",
+        "Style of quick short passes",
+        "Bayern Munich",
+        "A talented and famous player"
+      ],
+      "options_ar": [
+        "3 مرات",
+        "أسلوب تمريرات قصيرة سريع",
+        "بايرن ميونخ",
+        "لاعب موهوب ومشهور"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 206,
+      "questionText_en": "Who was the last player to win the Ballon d'Or playing in the Premier League before 2008?",
+      "questionText_ar": "من هو اللاعب الذي فاز بـ 'الكرة الذهبية' كلاعب في الدوري الإنجليزي آخر مرة قبل 2008؟",
+      "options_en": [
+        "Michael Owen",
+        "Neymar",
+        "Andreas Brehme",
+        "Miroslav Klose"
+      ],
+      "options_ar": [
+        "مايكل أوين",
+        "نيمار",
+        "أندرياس بريمه",
+        "ميروسلاف كلوزه"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 207,
+      "questionText_en": "Which national team won the UEFA Euro 2004?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بلقب يورو 2004؟",
+      "options_en": [
+        "Coordination between defense and attack",
+        "AC Milan",
+        "Kick taken from the goal area",
+        "Greece"
+      ],
+      "options_ar": [
+        "التنسيق بين الدفاع والهجوم",
+        "ميلان",
+        "ركلة تُنفذ من منطقة المرمى",
+        "اليونان"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 208,
+      "questionText_en": "Which manager led Italy to win the 2006 World Cup?",
+      "questionText_ar": "من هو المدرب الذي قاد منتخب إيطاليا للفوز بكأس العالم 2006؟",
+      "options_en": [
+        "Euro 2016",
+        "Serge Die (2 seconds)",
+        "Marcello Lippi",
+        "Yes, it's fun"
+      ],
+      "options_ar": [
+        "يورو 2016",
+        "سيرج هيرفي (2 ثانية)",
+        "مارتشيلو ليبي",
+        "نعم، إنها ممتعة"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 209,
+      "questionText_en": "Which club is nicknamed 'Los Rojiblancos'?",
+      "questionText_ar": "ما هو النادي الذي يطلق عليه لقب 'الروخي بلانكوس'؟",
+      "options_en": [
+        "Raúl González",
+        "20 minutes",
+        "Atlético Madrid",
+        "1992"
+      ],
+      "options_ar": [
+        "راؤول غونزاليس",
+        "20 دقيقة",
+        "أتلتيكو مدريد",
+        "1992"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 210,
+      "questionText_en": "Who is the all-time top scorer of the UEFA European Championship?",
+      "questionText_ar": "من هو الهداف التاريخي لبطولة كأس أمم أوروبا؟",
+      "options_en": [
+        "Ball entering the goal",
+        "Cristiano Ronaldo",
+        "Sampdoria",
+        "Same number of goals for both teams"
+      ],
+      "options_ar": [
+        "دخول الكرة المرمى",
+        "كريستيانو رونالدو",
+        "سامبدوريا",
+        "نفس عدد الأهداف للفريقين"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 211,
+      "questionText_en": "Which national team won the first Women's World Cup in 1991?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بأول بطولة كأس عالم للسيدات عام 1991؟",
+      "options_en": [
+        "Prevents the ball from entering the goal",
+        "15 times",
+        "Main referee and two assistants",
+        "USA"
+      ],
+      "options_ar": [
+        "يمنع الكرة من دخول المرمى",
+        "15 مرة",
+        "حكم ساحة ومساعدان",
+        "الولايات المتحدة"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 212,
+      "questionText_en": "How many times did Pelé win the World Cup?",
+      "questionText_ar": "كم عدد المرات التي فاز فيها بيليه بكأس العالم؟",
+      "options_en": [
+        "Kick-off",
+        "Lionel Messi",
+        "Etihad Stadium",
+        "3 times"
+      ],
+      "options_ar": [
+        "بركلة البداية (السنتر)",
+        "ليونيل ميسي",
+        "الاتحاد",
+        "3 مرات"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 213,
+      "questionText_en": "Which player played for Barcelona, Real Madrid, and Inter Milan?",
+      "questionText_ar": "من هو اللاعب الذي لعب لأندية برشلونة وريال مدريد وإنتر ميلان؟",
+      "options_en": [
+        "Prevents the ball from entering the goal",
+        "Ronaldo Nazario",
+        "Al Rihla",
+        "3 times"
+      ],
+      "options_ar": [
+        "يمنع الكرة من دخول المرمى",
+        "رونالدو نازاريو",
+        "الرحلة",
+        "3 مرات"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 214,
+      "questionText_en": "What is the name of the stadium that hosted the 1950 World Cup final (Maracanã)?",
+      "questionText_ar": "ما اسم الملعب الذي استضاف نهائي كأس العالم 1950 (ماراكانا)؟",
+      "options_en": [
+        "Advanced playmaker",
+        "Maracanã",
+        "Referee's whistle to end the match",
+        "Violation of the rules"
+      ],
+      "options_ar": [
+        "صانع ألعاب متقدم",
+        "ماراكانا",
+        "صافرة الحكم لإنهاء المباراة",
+        "مخالفة لقوانين اللعبة"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 215,
+      "questionText_en": "Which Italian club has never been relegated to Serie B?",
+      "questionText_ar": "من هو النادي الإيطالي الذي لم يهبط أبداً إلى الدرجة الثانية؟",
+      "options_en": [
+        "Camp Nou",
+        "Pep Guardiola",
+        "Inter Milan",
+        "Lev Yashin"
+      ],
+      "options_ar": [
+        "كامب نو",
+        "بيب غوارديولا",
+        "إنتر ميلان",
+        "ليف ياشين"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 216,
+      "questionText_en": "Which player won 3 Champions League titles with 3 different clubs?",
+      "questionText_ar": "ما هو اللاعب الذي فاز بـ 3 دوري أبطال أوروبا مع 3 أندية مختلفة؟",
+      "options_en": [
+        "Hossam Hassan",
+        "Keeping a clean sheet (no goals conceded)",
+        "Egypt",
+        "Clarence Seedorf"
+      ],
+      "options_ar": [
+        "حسام حسن",
+        "عدم تلقي أهداف",
+        "مصر",
+        "كلارنس سيدورف"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 217,
+      "questionText_en": "Which team is nicknamed 'Giallorossi' in Italy?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'الذئاب' (Giallorossi) في إيطاليا؟",
+      "options_en": [
+        "Kylian Mbappé",
+        "3 times",
+        "Roma",
+        "Newcastle United"
+      ],
+      "options_ar": [
+        "كيليان مبابي",
+        "3 مرات",
+        "روما",
+        "نيوكاسل يونايتد"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 218,
+      "questionText_en": "Who scored the winning goal in the 1990 World Cup final?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدف الفوز في نهائي كأس العالم 1990؟",
+      "options_en": [
+        "Yes, it's fun",
+        "UEFA Champions League",
+        "Kick taken from the goal area",
+        "Andreas Brehme"
+      ],
+      "options_ar": [
+        "نعم، إنها ممتعة",
+        "دوري أبطال أوروبا",
+        "ركلة تُنفذ من منطقة المرمى",
+        "أندرياس بريمه"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 219,
+      "questionText_en": "What is the record for the most goals in a single La Liga season?",
+      "questionText_ar": "ما هو الرقم القياسي لعدد الأهداف في موسم واحد في الدوري الإسباني؟",
+      "options_en": [
+        "50 goals (Lionel Messi)",
+        "Coordination between defense and attack",
+        "Trophy/Medal",
+        "Argentina"
+      ],
+      "options_ar": [
+        "50 هدفاً (ليونيل ميسي)",
+        "التنسيق بين الدفاع والهجوم",
+        "كأس/ميدالية",
+        "الأرجنتين"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 220,
+      "questionText_en": "Which goalkeeper kept a clean sheet for the longest time in the Premier League?",
+      "questionText_ar": "من هو الحارس الذي حافظ على نظافة شباكه لأطول فترة في الدوري الإنجليزي؟",
+      "options_en": [
+        "Barcelona vs Real Madrid match",
+        "Edwin van der Sar",
+        "Hossam Hassan",
+        "Liverpool"
+      ],
+      "options_ar": [
+        "مباراة برشلونة وريال مدريد",
+        "إدوين فان دير سار",
+        "حسام حسن",
+        "ليفربول"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 221,
+      "questionText_en": "What is the first Asian national team to reach the World Cup semi-finals?",
+      "questionText_ar": "ما هو أول منتخب آسيوي يصل إلى نصف نهائي كأس العالم؟",
+      "options_en": [
+        "Premier League",
+        "South Korea",
+        "Maradona",
+        "Parma"
+      ],
+      "options_ar": [
+        "الدوري الإنجليزي الممتاز",
+        "كوريا الجنوبية",
+        "مارادونا",
+        "بارما"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 222,
+      "questionText_en": "Which player has won the most titles in history?",
+      "questionText_ar": "من هو اللاعب الذي فاز بأكبر عدد من الألقاب في التاريخ؟",
+      "options_en": [
+        "The most popular",
+        "Lionel Messi",
+        "20 teams",
+        "Scoring 3 goals in one match"
+      ],
+      "options_ar": [
+        "الأكثر شعبية",
+        "ليونيل ميسي",
+        "20 فريقاً",
+        "تسجيل 3 أهداف في مباراة واحدة"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 223,
+      "questionText_en": "Which team lost the 2005 Champions League final after leading 3-0?",
+      "questionText_ar": "ما هو الفريق الذي خسر نهائي دوري أبطال أوروبا 2005 بعد التقدم 3-0؟",
+      "options_en": [
+        "Egypt",
+        "AC Milan",
+        "Camp Nou",
+        "The top league in England"
+      ],
+      "options_ar": [
+        "مصر",
+        "ميلان",
+        "كامب نو",
+        "أقوى دوري في إنجلترا"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 224,
+      "questionText_en": "Which manager won the Premier League title with Leicester City?",
+      "questionText_ar": "من هو المدرب الذي حقق لقب الدوري الإنجليزي مع ليستر سيتي؟",
+      "options_en": [
+        "José Mourinho",
+        "Claudio Ranieri",
+        "Zinedine Zidane",
+        "Standing in the right place"
+      ],
+      "options_ar": [
+        "جوزيه مورينيو",
+        "كلاوديو رانييري",
+        "زين الدين زيدان",
+        "وقوف اللاعب في المكان الصحيح"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 225,
+      "questionText_en": "Which nationality has the most Ballon d'Or winners?",
+      "questionText_ar": "ما هي الجنسية التي تمتلك أكبر عدد من الفائزين بالكرة الذهبية؟",
+      "options_en": [
+        "Argentina (Messi)",
+        "Liverpool",
+        "Answers vary (e.g., Mbappé)",
+        "5 players"
+      ],
+      "options_ar": [
+        "الأرجنتين (ميسي)",
+        "ليفربول",
+        "تتغير الإجابة (مبابي مثلاً)",
+        "5 لاعبين"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 226,
+      "questionText_en": "Who is the all-time top scorer of the Champions League excluding qualifying?",
+      "questionText_ar": "من هو الهداف التاريخي لدوري أبطال أوروبا دون احتساب التصفيات؟",
+      "options_en": [
+        "Juventus",
+        "A player being behind the last defender",
+        "Player is behind the last defender when the ball is played",
+        "Cristiano Ronaldo"
+      ],
+      "options_ar": [
+        "يوفنتوس",
+        "وجود لاعب خلف آخر مدافع",
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة",
+        "كريستيانو رونالدو"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 227,
+      "questionText_en": "How many times has Bayern Munich won the Champions League?",
+      "questionText_ar": "كم مرة فاز فريق بايرن ميونخ بدوري أبطال أوروبا؟",
+      "options_en": [
+        "6 times",
+        "Maradona",
+        "Argentina",
+        "Zinedine Zidane"
+      ],
+      "options_ar": [
+        "6 مرات",
+        "مارادونا",
+        "الأرجنتين",
+        "زين الدين زيدان"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 228,
+      "questionText_en": "Which player won the Ballon d'Or in 1999?",
+      "questionText_ar": "ما هو اللاعب الذي فاز بالكرة الذهبية عام 1999؟",
+      "options_en": [
+        "Rivaldo",
+        "Community Shield",
+        "Didier Deschamps",
+        "Allianz Arena"
+      ],
+      "options_ar": [
+        "ريفالدو",
+        "درع المجتمع",
+        "ديدييه ديشامب",
+        "أليانز أرينا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 229,
+      "questionText_en": "Which player scored two goals in the 2002 World Cup final?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدفين في نهائي كأس العالم 2002؟",
+      "options_en": [
+        "Manchester",
+        "Ronaldo Nazario",
+        "Two teams",
+        "Nike (brand)"
+      ],
+      "options_ar": [
+        "مانشستر",
+        "رونالدو نازاريو",
+        "فريقان",
+        "نايكي (شركة)"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 230,
+      "questionText_en": "What is the name of Benfica's stadium?",
+      "questionText_ar": "ما اسم ملعب نادي بنفيكا البرتغالي؟",
+      "options_en": [
+        "Parma",
+        "World Cup",
+        "Estádio da Luz",
+        "France"
+      ],
+      "options_ar": [
+        "بارما",
+        "كأس العالم",
+        "استاد دا لوز",
+        "فرنسا"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 231,
+      "questionText_en": "Which national team won the 1954 World Cup?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بكأس العالم 1954؟",
+      "options_en": [
+        "Inside the 6-yard box",
+        "West Germany",
+        "Defender/Midfielder",
+        "Ajax"
+      ],
+      "options_ar": [
+        "داخل منطقة الـ 6 ياردة",
+        "ألمانيا الغربية",
+        "مدافع/محور",
+        "أياكس"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 232,
+      "questionText_en": "Who holds the record for the fastest hat-trick in Premier League history?",
+      "questionText_ar": "من هو صاحب أسرع هاتريك في تاريخ الدوري الإنجليزي؟",
+      "options_en": [
+        "Sadio Mané",
+        "Rungrado 1st of May Stadium",
+        "No, except the goalkeeper",
+        "45 minutes"
+      ],
+      "options_ar": [
+        "ساديو ماني",
+        "ملعب رونغرادو ماي دي",
+        "لا، إلا حارس المرمى",
+        "45 دقيقة"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 233,
+      "questionText_en": "What does the term 'Trequartista' mean?",
+      "questionText_ar": "ماذا يعني مصطلح 'تريكو' (Trequartista)؟",
+      "options_en": [
+        "Seleção",
+        "Lev Yashin",
+        "Emirates Stadium",
+        "Advanced playmaker"
+      ],
+      "options_ar": [
+        "السيليساو",
+        "ليف ياشين",
+        "استاد الإمارات",
+        "صانع ألعاب متقدم"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 234,
+      "questionText_en": "Which club has won the most FA Cups?",
+      "questionText_ar": "من هو النادي الأكثر فوزاً بكأس الاتحاد الإنجليزي (FA Cup)؟",
+      "options_en": [
+        "France",
+        "3 times",
+        "Arsenal",
+        "Fabio Cannavaro"
+      ],
+      "options_ar": [
+        "فرنسا",
+        "3 مرات",
+        "أرسنال",
+        "فابيو كانافارو"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 235,
+      "questionText_en": "Which national team lost the 1974 World Cup final?",
+      "questionText_ar": "ما هو المنتخب الذي خسر نهائي كأس العالم 1974؟",
+      "options_en": [
+        "Cristiano Ronaldo",
+        "Netherlands",
+        "Defender/Midfielder",
+        "3 times"
+      ],
+      "options_ar": [
+        "كريستيانو رونالدو",
+        "هولندا",
+        "مدافع/محور",
+        "3 مرات"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 236,
+      "questionText_en": "Which player scored in a Champions League final with two different clubs?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدفا في نهائي دوري أبطال أوروبا مع ناديين مختلفين؟",
+      "options_en": [
+        "Yes, it's fun",
+        "Yes, to resolve a draw",
+        "Cristiano Ronaldo",
+        "Football"
+      ],
+      "options_ar": [
+        "نعم، إنها ممتعة",
+        "نعم لحسم التعادل",
+        "كريستيانو رونالدو",
+        "كرة القدم"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 237,
+      "questionText_en": "What tournament did Portugal win in 2016?",
+      "questionText_ar": "ما هي البطولة التي فاز بها منتخب البرتغال عام 2016؟",
+      "options_en": [
+        "Euro 2016",
+        "Edson Arantes do Nascimento",
+        "20 teams",
+        "Sadio Mané"
+      ],
+      "options_ar": [
+        "يورو 2016",
+        "إدسون أرانتس دو ناسيمنتو",
+        "20 فريقاً",
+        "ساديو ماني"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 238,
+      "questionText_en": "Who won the Best Player award in the 1998 World Cup?",
+      "questionText_ar": "من هو اللاعب الذي فاز بجائزة أفضل لاعب في كأس العالم 1998؟",
+      "options_en": [
+        "1904",
+        "Goalkeeper",
+        "Referee's whistle to end the match",
+        "Ronaldo Nazario"
+      ],
+      "options_ar": [
+        "1904",
+        "حارس المرمى",
+        "صافرة الحكم لإنهاء المباراة",
+        "رونالدو نازاريو"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 239,
+      "questionText_en": "Which club is nicknamed 'Nerazzurri'?",
+      "questionText_ar": "ما هو النادي الذي يلقب بـ 'نيرازوري'؟",
+      "options_en": [
+        "Inter Milan",
+        "5 substitutions",
+        "Qatar",
+        "Control of the ball"
+      ],
+      "options_ar": [
+        "إنتر ميلان",
+        "5 تبديلات",
+        "قطر",
+        "السيطرة على الكرة"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 240,
+      "questionText_en": "How many Copa América titles has Uruguay won?",
+      "questionText_ar": "كم عدد بطولات كوبا أمريكا التي فازت بها الأوروغواي؟",
+      "options_en": [
+        "15 times",
+        "James Rodríguez",
+        "Style of quick short passes",
+        "Galatasaray"
+      ],
+      "options_ar": [
+        "15 مرة",
+        "خاميس رودريغيز",
+        "أسلوب تمريرات قصيرة سريع",
+        "غلطة سراي"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 241,
+      "questionText_en": "Who holds the record for most appearances for Real Madrid?",
+      "questionText_ar": "من هو اللاعب صاحب الرقم القياسي في عدد المشاركات مع ريال مدريد؟",
+      "options_en": [
+        "Raúl González",
+        "FIFA World Cup Trophy",
+        "Football boots",
+        "Maracanã"
+      ],
+      "options_ar": [
+        "راؤول غونزاليس",
+        "كأس الفيفا للعالم",
+        "حذاء كرة قدم",
+        "ماراكانا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 242,
+      "questionText_en": "Which national team won the 1986 World Cup?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بكأس العالم 1986؟",
+      "options_en": [
+        "Kick-off",
+        "AC Milan",
+        "Added time at the end of a half",
+        "Argentina"
+      ],
+      "options_ar": [
+        "بركلة البداية (السنتر)",
+        "ميلان",
+        "وقت إضافي لنهاية الشوط",
+        "الأرجنتين"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 243,
+      "questionText_en": "Which manager led Greece to win Euro 2004?",
+      "questionText_ar": "من هو المدرب الذي قاد اليونان للفوز بيورو 2004؟",
+      "options_en": [
+        "José Mourinho",
+        "1904",
+        "France",
+        "Otto Rehhagel"
+      ],
+      "options_ar": [
+        "جوزيه مورينيو",
+        "1904",
+        "فرنسا",
+        "أوتو ريهاجل"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 244,
+      "questionText_en": "What is the name of the stadium shared by Milan and Inter?",
+      "questionText_ar": "ما اسم ملعب نادي ميلان وإنتر؟",
+      "options_en": [
+        "San Siro",
+        "Inside the 6-yard box",
+        "USA",
+        "Zero"
+      ],
+      "options_ar": [
+        "سان سيرو",
+        "داخل منطقة الـ 6 ياردة",
+        "الولايات المتحدة الأمريكية",
+        "صفر"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 245,
+      "questionText_en": "Which country hosted the 1974 World Cup?",
+      "questionText_ar": "ما هي الدولة التي استضافت كأس العالم 1974؟",
+      "options_en": [
+        "West Germany",
+        "Tottenham",
+        "Maracanã",
+        "Standing in the right place"
+      ],
+      "options_ar": [
+        "ألمانيا الغربية",
+        "توتنهام",
+        "ماراكانا",
+        "وقوف اللاعب في المكان الصحيح"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 246,
+      "questionText_en": "Which player scored a free-kick goal in the 1970 World Cup final?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدفاً من ركلة حرة في نهائي كأس العالم 1970؟",
+      "options_en": [
+        "Pelé",
+        "Two",
+        "Arsenal",
+        "Camp Nou"
+      ],
+      "options_ar": [
+        "بيليه",
+        "اثنان",
+        "أرسنال",
+        "كامب نو"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 247,
+      "questionText_en": "Which team won 3 consecutive Champions League titles (2016-2018)?",
+      "questionText_ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (2016-2018)؟",
+      "options_en": [
+        "Viewers",
+        "Real Madrid",
+        "Inter Milan",
+        "Emirates Stadium"
+      ],
+      "options_ar": [
+        "مشاهدون",
+        "ريال مدريد",
+        "إنتر ميلان",
+        "استاد الإمارات"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 248,
+      "questionText_en": "Who has the most assists in Champions League history?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من 'الأسيست' (تمريرات حاسمة) في تاريخ دوري أبطال أوروبا؟",
+      "options_en": [
+        "Definitely yes",
+        "Hakan Şükür",
+        "Cristiano Ronaldo",
+        "Bayern Munich"
+      ],
+      "options_ar": [
+        "بالتأكيد نعم",
+        "هاكان شوكور",
+        "كريستيانو رونالدو",
+        "بايرن ميونخ"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 249,
+      "questionText_en": "What does the word 'El Clásico' mean?",
+      "questionText_ar": "ماذا تعني كلمة 'كلايسيكو' (El Clásico)؟",
+      "options_en": [
+        "Barcelona vs Real Madrid match",
+        "Style of quick short passes",
+        "Manchester United",
+        "Netherlands"
+      ],
+      "options_ar": [
+        "مباراة برشلونة وريال مدريد",
+        "أسلوب تمريرات قصيرة سريع",
+        "مانشستر يونايتد",
+        "هولندا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 250,
+      "questionText_en": "Who won the Ballon d'Or in 2007?",
+      "questionText_ar": "من هو اللاعب الفائز بجائزة الكرة الذهبية عام 2007؟",
+      "options_en": [
+        "Throw-in",
+        "Kaká",
+        "The top league in England",
+        "Andrés Iniesta"
+      ],
+      "options_ar": [
+        "رمية تماس",
+        "كاكا",
+        "أقوى دوري في إنجلترا",
+        "أندريس إنييستا"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 251,
+      "questionText_en": "Which club was named 'Club of the Century'?",
+      "questionText_ar": "ما هو النادي الذي لقب بـ 'فريق القرن'؟",
+      "options_en": [
+        "Real Madrid",
+        "Brazil",
+        "Newcastle United",
+        "Italy"
+      ],
+      "options_ar": [
+        "ريال مدريد",
+        "البرازيل",
+        "نيوكاسل يونايتد",
+        "إيطاليا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 252,
+      "questionText_en": "Which player scored in the 1994 World Cup final?",
+      "questionText_ar": "من هو اللاعب الذي سجل في نهائي كأس العالم 1994؟",
+      "options_en": [
+        "Style of quick short passes",
+        "Hossam Hassan",
+        "None (ended in a penalty shootout)",
+        "Red card (sent off)"
+      ],
+      "options_ar": [
+        "أسلوب تمريرات قصيرة سريع",
+        "حسام حسن",
+        "لا أحد (انتهت بركلات الترجيح)",
+        "بطاقة حمراء (طرد)"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 253,
+      "questionText_en": "Which national team won the 1966 World Cup?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بكأس العالم 1966؟",
+      "options_en": [
+        "Just Fontaine (13 goals)",
+        "England",
+        "Rabah Madjer",
+        "Santiago Bernabéu"
+      ],
+      "options_ar": [
+        "جاست فونتين (13 هدفاً)",
+        "إنجلترا",
+        "رابح ماجر",
+        "سانتياغو برنابيو"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 254,
+      "questionText_en": "Who holds the record for the most goals in Premier League history?",
+      "questionText_ar": "من هو صاحب الرقم القياسي لأكبر عدد من الأهداف في الدوري الإنجليزي؟",
+      "options_en": [
+        "The top league in England",
+        "Alan Shearer",
+        "Sports team",
+        "Santiago Bernabéu"
+      ],
+      "options_ar": [
+        "أقوى دوري في إنجلترا",
+        "آلان شيرر",
+        "فريق رياضي",
+        "سانتياغو برنابيو"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 255,
+      "questionText_en": "What is the duration of one half in Futsal?",
+      "questionText_ar": "ما هي المدة الزمنية للشوط الواحد في مباراة كرة قدم الصالات؟",
+      "options_en": [
+        "20 minutes",
+        "USA",
+        "Fans/Supporters",
+        "Manchester City"
+      ],
+      "options_ar": [
+        "20 دقيقة",
+        "الولايات المتحدة الأمريكية",
+        "جمهور/مشجعون",
+        "مانشستر سيتي"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 256,
+      "questionText_en": "Which player won the World Cup as a player and as a manager?",
+      "questionText_ar": "من هو اللاعب الذي فاز بكأس العالم كلاعب ومدرب؟",
+      "options_en": [
+        "Brazil",
+        "Qatar",
+        "Didier Deschamps",
+        "Ronaldo Nazario"
+      ],
+      "options_ar": [
+        "البرازيل",
+        "قطر",
+        "ديدييه ديشامب",
+        "رونالدو نازاريو"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 257,
+      "questionText_en": "Which club playing in Ligue 1 has 10 league titles?",
+      "questionText_ar": "ما هو النادي الذي يلعب في الدوري الفرنسي بـ 10 ألقاب؟",
+      "options_en": [
+        "No, except the goalkeeper",
+        "Rungrado 1st of May Stadium",
+        "Greece",
+        "Paris Saint-Germain"
+      ],
+      "options_ar": [
+        "لا، إلا حارس المرمى",
+        "ملعب رونغرادو ماي دي",
+        "اليونان",
+        "باريس سان جيرمان"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 258,
+      "questionText_en": "Which player is nicknamed 'Der Kaiser'?",
+      "questionText_ar": "من هو اللاعب الذي لقب بـ 'القيصر'؟",
+      "options_en": [
+        "Jude Bellingham",
+        "Franz Beckenbauer",
+        "Fourth official",
+        "90 minutes"
+      ],
+      "options_ar": [
+        "جود بيلينجهام",
+        "فرانتس بيكنباور",
+        "الحكم الرابع",
+        "90 دقيقة"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 259,
+      "questionText_en": "What is the name of Manchester City's stadium?",
+      "questionText_ar": "ما اسم ملعب نادي مانشستر سيتي؟",
+      "options_en": [
+        "Etihad Stadium",
+        "Seleção",
+        "Added time at the end of a half",
+        "Andreas Brehme"
+      ],
+      "options_ar": [
+        "الاتحاد",
+        "السيليساو",
+        "وقت إضافي لنهاية الشوط",
+        "أندرياس بريمه"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 260,
+      "questionText_en": "Which player scored 5 goals in one Champions League match?",
+      "questionText_ar": "من هو اللاعب الذي سجل 5 أهداف في مباراة واحدة في دوري الأبطال؟",
+      "options_en": [
+        "Luka Modrić",
+        "The person managing the team",
+        "15 minutes",
+        "Lionel Messi"
+      ],
+      "options_ar": [
+        "لوكا مودريتش",
+        "الشخص الذي يدير الفريق",
+        "15 دقيقة",
+        "ليونيل ميسي"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 261,
+      "questionText_en": "Which national team won the first AFC Asian Cup?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بأول كأس أمم آسيا؟",
+      "options_en": [
+        "90 minutes",
+        "Defensive midfielder",
+        "South Korea",
+        "Match between local rivals"
+      ],
+      "options_ar": [
+        "90 دقيقة",
+        "لاعب ارتكاز",
+        "كوريا الجنوبية",
+        "مباراة بين غريمين محليين"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 262,
+      "questionText_en": "Who won the Ballon d'Or in 2018?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2018؟",
+      "options_en": [
+        "Argentina",
+        "Diego Maradona",
+        "Luka Modrić",
+        "Playing as a job"
+      ],
+      "options_ar": [
+        "الأرجنتين",
+        "دييغو مارادونا",
+        "لوكا مودريتش",
+        "اللعب كمهنة"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 263,
+      "questionText_en": "Which club is nicknamed 'La Viola'?",
+      "questionText_ar": "ما هو النادي الذي يلقب بـ 'فيولا'؟",
+      "options_en": [
+        "Yellow",
+        "Zinedine Zidane",
+        "AC Milan",
+        "Fiorentina"
+      ],
+      "options_ar": [
+        "الأصفر",
+        "زين الدين زيدان",
+        "ميلان",
+        "فيورنتينا"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 264,
+      "questionText_en": "Who has the most international goals in history?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من الأهداف الدولية في التاريخ؟",
+      "options_en": [
+        "Cristiano Ronaldo",
+        "Matthias Sammer",
+        "USA",
+        "Coordination between defense and attack"
+      ],
+      "options_ar": [
+        "كريستيانو رونالدو",
+        "ماتياس زامر",
+        "الولايات المتحدة الأمريكية",
+        "التنسيق بين الدفاع والهجوم"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 265,
+      "questionText_en": "Which countries hosted the 2002 World Cup?",
+      "questionText_ar": "ما هي الدولة التي استضافت كأس العالم 2002؟",
+      "options_en": [
+        "South Korea and Japan",
+        "Throw-in",
+        "Extra time then penalty shootouts",
+        "Coordination between defense and attack"
+      ],
+      "options_ar": [
+        "كوريا الجنوبية واليابان",
+        "رمية تماس",
+        "وقت إضافي ثم ركلات ترجيح",
+        "التنسيق بين الدفاع والهجوم"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 266,
+      "questionText_en": "Who won the Golden Boot in the 2014 World Cup?",
+      "questionText_ar": "من هو اللاعب الفائز بجائزة 'الحذاء الذهبي' في كأس العالم 2014؟",
+      "options_en": [
+        "None (ended in a penalty shootout)",
+        "Fiorentina",
+        "James Rodríguez",
+        "Yes, to resolve a draw"
+      ],
+      "options_ar": [
+        "لا أحد (انتهت بركلات الترجيح)",
+        "فيورنتينا",
+        "خاميس رودريغيز",
+        "نعم لحسم التعادل"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 267,
+      "questionText_en": "What is the tournament that features the league winners in England?",
+      "questionText_ar": "ما اسم البطولة التي تضم أبطال الدوري في إنجلترا؟",
+      "options_en": [
+        "Changing clubs",
+        "Luka Modrić",
+        "Premier League",
+        "Inter Milan"
+      ],
+      "options_ar": [
+        "تغيير النادي",
+        "لوكا مودريتش",
+        "الدوري الإنجليزي الممتاز",
+        "إنتر ميلان"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 268,
+      "questionText_en": "Which goalkeeper was nicknamed 'The Black Spider'?",
+      "questionText_ar": "من هو الحارس الذي لقب بـ 'العنكبوت الأسود'؟",
+      "options_en": [
+        "Ronaldo Nazario",
+        "Ronaldinho Gaúcho",
+        "Lev Yashin",
+        "Emirates Stadium"
+      ],
+      "options_ar": [
+        "رونالدو نازاريو",
+        "رونالدينيو غاوتشو",
+        "ليف ياشين",
+        "استاد الإمارات"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 269,
+      "questionText_en": "Which club is nicknamed 'Los Rojiblancos'?",
+      "questionText_ar": "ما هو النادي الذي يلقب بـ 'الروخي بلانكوس'؟",
+      "options_en": [
+        "Portuguese football player",
+        "Extra time then penalty shootouts",
+        "Red",
+        "Atlético Madrid"
+      ],
+      "options_ar": [
+        "لاعب كرة قدم برتغالي",
+        "وقت إضافي ثم ركلات ترجيح",
+        "الأحمر",
+        "أتلتيكو مدريد"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 270,
+      "questionText_en": "Who won the Euro 2016 with Portugal?",
+      "questionText_ar": "من هو اللاعب الفائز ببطولة أوروبا 2016 مع البرتغال؟",
+      "options_en": [
+        "Maradona",
+        "Cristiano Ronaldo",
+        "Ball entering the goal",
+        "Manchester City"
+      ],
+      "options_ar": [
+        "مارادونا",
+        "كريستيانو رونالدو",
+        "دخول الكرة المرمى",
+        "مانشستر سيتي"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 271,
+      "questionText_en": "Which team won the 1934 World Cup?",
+      "questionText_ar": "ما هو الفريق الذي فاز بكأس العالم 1934؟",
+      "options_en": [
+        "Yes, to resolve a draw",
+        "1904",
+        "Gareth Barry",
+        "Italy"
+      ],
+      "options_ar": [
+        "نعم لحسم التعادل",
+        "1904",
+        "غاريث باري",
+        "إيطاليا"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 272,
+      "questionText_en": "Which manager achieved the historic sextuple with Barcelona?",
+      "questionText_ar": "من هو المدرب الذي حقق السداسية التاريخية مع برشلونة؟",
+      "options_en": [
+        "Argentina (Messi)",
+        "Spain",
+        "4 times",
+        "Pep Guardiola"
+      ],
+      "options_ar": [
+        "الأرجنتين (ميسي)",
+        "إسبانيا",
+        "4 مرات",
+        "بيب غوارديولا"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 273,
+      "questionText_en": "Which national team won the 1998 World Cup?",
+      "questionText_ar": "ما هو المنتخب الذي فاز بكأس العالم 1998؟",
+      "options_en": [
+        "Qatar",
+        "France",
+        "Spot of the foul",
+        "A series of matches to win a trophy"
+      ],
+      "options_ar": [
+        "قطر",
+        "فرنسا",
+        "مكان حدوث الخطأ",
+        "سلسلة مباريات للفوز بالكأس"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 274,
+      "questionText_en": "Who holds the record for most Champions League titles as a player?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من الألقاب في دوري الأبطال؟",
+      "options_en": [
+        "Break/Halftime",
+        "Rivaldo",
+        "Maracanã",
+        "Francisco Gento"
+      ],
+      "options_ar": [
+        "استراحة",
+        "ريفالدو",
+        "ماراكانا",
+        "فرانسيسكو خينتو"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 275,
+      "questionText_en": "What does 'Serie A' mean?",
+      "questionText_ar": "ماذا تعني كلمة 'سيرية أ'؟",
+      "options_en": [
+        "Manchester United",
+        "Italian First Division",
+        "Trophy/Medal",
+        "Copa América"
+      ],
+      "options_ar": [
+        "مانشستر يونايتد",
+        "الدوري الإيطالي الدرجة الأولى",
+        "كأس/ميدالية",
+        "كوبا أمريكا"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 276,
+      "questionText_en": "Who won the Ballon d'Or in 2005?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2005؟",
+      "options_en": [
+        "Same number of goals for both teams",
+        "Serge Die (2 seconds)",
+        "Ronaldinho",
+        "Two"
+      ],
+      "options_ar": [
+        "نفس عدد الأهداف للفريقين",
+        "سيرج هيرفي (2 ثانية)",
+        "رونالدينيو",
+        "اثنان"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 277,
+      "questionText_en": "Which club is nicknamed 'Sampdoria'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'السمبدو'؟",
+      "options_en": [
+        "San Siro",
+        "Sampdoria",
+        "Andrés Iniesta",
+        "Al Rihla"
+      ],
+      "options_ar": [
+        "سان سيرو",
+        "سامبدوريا",
+        "أندريس إنييستا",
+        "الرحلة"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 278,
+      "questionText_en": "Who scored in the 1958 World Cup final?",
+      "questionText_ar": "من هو اللاعب الذي سجل هدف الفوز في نهائي كأس العالم 1958؟",
+      "options_en": [
+        "Jude Bellingham",
+        "Pelé",
+        "Sports team",
+        "15 minutes"
+      ],
+      "options_ar": [
+        "جود بيلينجهام",
+        "بيليه",
+        "فريق رياضي",
+        "15 دقيقة"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 279,
+      "questionText_en": "Which team won 3 consecutive Champions League titles (1974-1976)?",
+      "questionText_ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (1974-1976)؟",
+      "options_en": [
+        "Mostly with the feet",
+        "Tottenham",
+        "Bayern Munich",
+        "Fourth official"
+      ],
+      "options_ar": [
+        "معظم الوقت بالقدم",
+        "توتنهام",
+        "بايرن ميونخ",
+        "الحكم الرابع"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 280,
+      "questionText_en": "Who holds the record for most goals in one Champions League season?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من الأهداف في موسم واحد من دوري الأبطال؟",
+      "options_en": [
+        "Confederations Cup",
+        "Cristiano Ronaldo",
+        "A series of matches to win a trophy",
+        "Advanced playmaker"
+      ],
+      "options_ar": [
+        "كأس القارات",
+        "كريستيانو رونالدو",
+        "سلسلة مباريات للفوز بالكأس",
+        "صانع ألعاب متقدم"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 281,
+      "questionText_en": "Which nationality has the most World Cup wins?",
+      "questionText_ar": "ما هي الجنسية التي فازت بأكبر عدد من كؤوس العالم؟",
+      "options_en": [
+        "Reaching the next stage",
+        "Brazil",
+        "Germany",
+        "The top league in England"
+      ],
+      "options_ar": [
+        "الوصول للمرحلة التالية",
+        "البرازيل",
+        "ألمانيا",
+        "أقوى دوري في إنجلترا"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 282,
+      "questionText_en": "Who won the Ballon d'Or in 1996?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 1996؟",
+      "options_en": [
+        "Stadium/Pitch",
+        "Matthias Sammer",
+        "Sent off the pitch",
+        "Preventing the opponent from scoring"
+      ],
+      "options_ar": [
+        "ملعب",
+        "ماتياس زامر",
+        "طرد من الملعب",
+        "منع الخصم من التسجيل"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 283,
+      "questionText_en": "Which club is nicknamed 'The Snakes'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'الأفاعي'؟",
+      "options_en": [
+        "Fabio Cannavaro",
+        "Temporary transfer to another team",
+        "6 times",
+        "Inter Milan"
+      ],
+      "options_ar": [
+        "فابيو كانافارو",
+        "انتقال مؤقت لفريق آخر",
+        "6 مرات",
+        "إنتر ميلان"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 284,
+      "questionText_en": "Which player has scored in 3 World Cup finals?",
+      "questionText_ar": "من هو اللاعب الذي سجل في 3 نهائيات كأس عالم؟",
+      "options_en": [
+        "Italian First Division",
+        "Trying to score goals",
+        "Innate ability",
+        "Pelé"
+      ],
+      "options_ar": [
+        "الدوري الإيطالي الدرجة الأولى",
+        "محاولة تسجيل أهداف",
+        "قدرة فطرية",
+        "بيليه"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 285,
+      "questionText_en": "Which team won 11 consecutive Bundesliga titles?",
+      "questionText_ar": "ما هو الفريق الذي فاز بلقب الدوري الألماني 11 مرة متتالية؟",
+      "options_en": [
+        "Arsenal",
+        "Bayern Munich",
+        "Rabah Madjer",
+        "Nike (brand)"
+      ],
+      "options_ar": [
+        "أرسنال",
+        "بايرن ميونخ",
+        "رابح ماجر",
+        "نايكي (شركة)"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 286,
+      "questionText_en": "Who won the Ballon d'Or in 2004?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2004؟",
+      "options_en": [
+        "Improving team skills",
+        "Kick taken from the goal area",
+        "Andriy Shevchenko",
+        "Player is behind the last defender when the ball is played"
+      ],
+      "options_ar": [
+        "تحسين مهارات الفريق",
+        "ركلة تُنفذ من منطقة المرمى",
+        "أندري شيفتشينكو",
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 287,
+      "questionText_en": "Which team is nicknamed 'Newcastle'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'النيوكاسل'؟",
+      "options_en": [
+        "Newcastle United",
+        "5 substitutions",
+        "Francisco Gento",
+        "Maracanã"
+      ],
+      "options_ar": [
+        "نيوكاسل يونايتد",
+        "5 تبديلات",
+        "فرانسيسكو خينتو",
+        "ماراكانا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 288,
+      "questionText_en": "Who has the most appearances in Premier League history?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من المشاركات في تاريخ الدوري الإنجليزي؟",
+      "options_en": [
+        "San Siro",
+        "Gareth Barry",
+        "Allianz Arena",
+        "Clarence Seedorf"
+      ],
+      "options_ar": [
+        "سان سيرو",
+        "غاريث باري",
+        "أليانز أرينا",
+        "كلارنس سيدورف"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 289,
+      "questionText_en": "Which team won the UEFA Cup in 2000?",
+      "questionText_ar": "ما هو الفريق الذي فاز بكأس الاتحاد الأوروبي عام 2000؟",
+      "options_en": [
+        "Galatasaray",
+        "Football boots",
+        "Player is behind the last defender when the ball is played",
+        "Changing clubs"
+      ],
+      "options_ar": [
+        "غلطة سراي",
+        "حذاء كرة قدم",
+        "وجود اللاعب قبل آخر مدافع عند تمرير الكرة",
+        "تغيير النادي"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 290,
+      "questionText_en": "Who won the Ballon d'Or in 2006?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 2006؟",
+      "options_en": [
+        "Chelsea",
+        "Fabio Cannavaro",
+        "Andrés Iniesta",
+        "Torino"
+      ],
+      "options_ar": [
+        "تشيلسي",
+        "فابيو كانافارو",
+        "أندريس إنييستا",
+        "تورينو"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 291,
+      "questionText_en": "Which team is nicknamed 'Lazio'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'اللازيو'؟",
+      "options_en": [
+        "Fans/Supporters",
+        "Clarence Seedorf",
+        "Lazio",
+        "Pep Guardiola"
+      ],
+      "options_ar": [
+        "جمهور/مشجعون",
+        "كلارنس سيدورف",
+        "لاتسيو",
+        "بيب غوارديولا"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 292,
+      "questionText_en": "Which player scored 1000 goals in his career?",
+      "questionText_ar": "من هو اللاعب الذي سجل 1000 هدف في مسيرته؟",
+      "options_en": [
+        "Torino",
+        "Pelé",
+        "Scoring more goals than the opponent",
+        "Manchester"
+      ],
+      "options_ar": [
+        "تورينو",
+        "بيليه",
+        "تسجيل أهداف أكثر من الخصم",
+        "مانشستر"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 293,
+      "questionText_en": "Which team won 3 consecutive Champions League titles (1971-1973)?",
+      "questionText_ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (1971-1973)؟",
+      "options_en": [
+        "Trophy/Medal",
+        "Ajax",
+        "Galatasaray",
+        "Ball entering the goal"
+      ],
+      "options_ar": [
+        "كأس/ميدالية",
+        "أياكس",
+        "غلطة سراي",
+        "دخول الكرة المرمى"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 294,
+      "questionText_en": "Who won the Ballon d'Or in 1997?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 1997؟",
+      "options_en": [
+        "Break/Halftime",
+        "15 minutes",
+        "Spot of the foul",
+        "Ronaldo Nazario"
+      ],
+      "options_ar": [
+        "استراحة",
+        "15 دقيقة",
+        "مكان حدوث الخطأ",
+        "رونالدو نازاريو"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 295,
+      "questionText_en": "Which team is nicknamed 'Torino'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'التورينو'؟",
+      "options_en": [
+        "Torino",
+        "Sadio Mané",
+        "A series of matches to win a trophy",
+        "Fiorentina"
+      ],
+      "options_ar": [
+        "تورينو",
+        "ساديو ماني",
+        "سلسلة مباريات للفوز بالكأس",
+        "فيورنتينا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 296,
+      "questionText_en": "Who is the all-time top scorer for FC Barcelona?",
+      "questionText_ar": "من هو اللاعب صاحب أكبر عدد من الأهداف في تاريخ نادي برشلونة؟",
+      "options_en": [
+        "Two halves",
+        "Arsenal",
+        "Lionel Messi",
+        "Clarence Seedorf"
+      ],
+      "options_ar": [
+        "شوطان",
+        "أرسنال",
+        "ليونيل ميسي",
+        "كلارنس سيدورف"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 297,
+      "questionText_en": "Which team won 5 consecutive Champions League titles (1956-1960)?",
+      "questionText_ar": "ما هو الفريق الذي فاز بـ 3 دوري أبطال أوروبا متتالية (1956-1960)؟",
+      "options_en": [
+        "Ball entering the goal",
+        "Real Madrid",
+        "Cristiano Ronaldo",
+        "Spanish League"
+      ],
+      "options_ar": [
+        "دخول الكرة المرمى",
+        "ريال مدريد",
+        "كريستيانو رونالدو",
+        "الدوري الإسباني"
+      ],
+      "correct": 1,
+      "difficulty": "hard"
+    },
+    {
+      "id": 298,
+      "questionText_en": "Who won the Ballon d'Or in 1998?",
+      "questionText_ar": "من هو اللاعب الفائز بالكرة الذهبية عام 1998؟",
+      "options_en": [
+        "Style of quick short passes",
+        "Inside the 6-yard box",
+        "Zinedine Zidane",
+        "1 time"
+      ],
+      "options_ar": [
+        "أسلوب تمريرات قصيرة سريع",
+        "داخل منطقة الـ 6 ياردة",
+        "زين الدين زيدان",
+        "مرة واحدة"
+      ],
+      "correct": 2,
+      "difficulty": "hard"
+    },
+    {
+      "id": 299,
+      "questionText_en": "Which team is nicknamed 'Parma'?",
+      "questionText_ar": "ما هو الفريق الذي يلقب بـ 'البارما'؟",
+      "options_en": [
+        "Parma",
+        "Argentina (Messi)",
+        "22 players",
+        "Netherlands"
+      ],
+      "options_ar": [
+        "بارما",
+        "الأرجنتين (ميسي)",
+        "22 لاعباً",
+        "هولندا"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": 300,
+      "questionText_en": "Who holds the record for the fastest red card in football history?",
+      "questionText_ar": "من هو اللاعب صاحب الرقم القياسي لأسرع طرد في تاريخ كرة القدم؟",
+      "options_en": [
+        "Header",
+        "45 minutes",
+        "Two",
+        "Serge Die (2 seconds)"
+      ],
+      "options_ar": [
+        "ضربة رأسية",
+        "45 دقيقة",
+        "اثنان",
+        "سيرج هيرفي (2 ثانية)"
+      ],
+      "correct": 3,
+      "difficulty": "hard"
+    }
+  ]
+}

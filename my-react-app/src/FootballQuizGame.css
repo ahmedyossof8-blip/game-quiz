@@ -1,0 +1,129 @@
+/* ================================================================
+   FootballQuizGame.css – Football/Soccer Quiz Styles
+   Green pitch + gold trophy dark theme
+================================================================ */
+.fbq-root { position: relative; z-index: 10; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+
+/* Floating icons */
+.fbq-bg-elements { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+.fbq-float-icon { position: absolute; font-size: clamp(2rem, 4vw, 4rem); opacity: 0.04; animation: fbFloat linear infinite; bottom: -10%; text-shadow: 0 0 30px rgba(0,200,83,0.4); user-select: none; }
+@keyframes fbFloat { 0% { transform: translateY(0) rotate(0deg); opacity: 0; } 5% { opacity: 0.06; } 95% { opacity: 0.04; } 100% { transform: translateY(-110vh) rotate(15deg); opacity: 0; } }
+
+/* Screen */
+.fbq-screen { position: relative; z-index: 10; width: min(780px, 95vw); max-height: 92vh; overflow-y: auto; overflow-x: hidden; display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 36px 20px; scrollbar-width: thin; scrollbar-color: rgba(0,200,83,0.3) transparent; }
+
+/* Header */
+.fbq-header { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.fbq-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 16px; background: rgba(0,200,83,0.15); border: 1px solid rgba(0,200,83,0.4); border-radius: 100px; font-family: var(--font-ui); font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #00C853; }
+.fbq-badge.pulse-badge::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #00C853; box-shadow: 0 0 8px #00C853; animation: fbPulse 1.5s ease-in-out infinite; }
+@keyframes fbPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.6); } }
+
+.fbq-title { font-family: var(--font-display); font-size: clamp(2rem, 6vw, 3.8rem); font-weight: 900; line-height: 1.05; letter-spacing: -0.02em; background: linear-gradient(135deg, #fff 0%, rgba(255,255,255,0.85) 40%, #00C853 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; text-align: center; }
+.fbq-title-accent { background: linear-gradient(135deg, #00C853 0%, #69F0AE 30%, #FFD700 70%, #FFA000 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.fbq-subtitle { font-family: var(--font-body); font-size: 1rem; color: rgba(255,255,255,0.4); letter-spacing: 0.05em; }
+
+/* Difficulty grid */
+.fbq-diff-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; width: 100%; max-width: 500px; }
+.fbq-diff-card { position: relative; cursor: pointer; border-radius: 20px; overflow: hidden; border: 1px solid var(--glass-border); background: var(--bg-card); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); box-shadow: var(--glass-shadow); padding: 28px 20px; display: flex; flex-direction: column; align-items: center; gap: 8px; transition: all 0.3s var(--ease-smooth); appearance: none; color: #fff; }
+.fbq-diff-card:hover { border-color: var(--glass-border-hover); background: var(--bg-card-hover); box-shadow: 0 0 24px var(--dg), var(--glass-shadow); transform: translateY(-3px); }
+.fbq-diff-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 0%, var(--dg, rgba(0,200,83,0.2)) 0%, transparent 60%); opacity: 0; transition: opacity 0.3s; pointer-events: none; }
+.fbq-diff-card:hover::before { opacity: 1; }
+.fbq-diff-icon { font-size: 2rem; filter: drop-shadow(0 0 8px var(--dg)); }
+.fbq-diff-label { font-family: var(--font-display); font-size: 1rem; font-weight: 800; color: var(--dc); text-transform: uppercase; letter-spacing: 0.12em; text-shadow: 0 0 12px var(--dc); }
+.fbq-diff-pts { font-family: var(--font-ui); font-size: 0.75rem; color: rgba(255,255,255,0.5); letter-spacing: 0.04em; }
+.fbq-diff-bar { position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--dc); box-shadow: 0 0 10px var(--dg); transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
+.fbq-diff-card:hover .fbq-diff-bar { transform: scaleX(1); }
+.fbq-info-text { font-family: var(--font-ui); font-size: 0.78rem; color: rgba(255,255,255,0.3); letter-spacing: 0.06em; }
+
+/* Back button */
+.fbq-back-btn { position: absolute; top: 20px; left: 20px; appearance: none; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: rgba(255,255,255,0.6); font-family: var(--font-ui); font-size: 0.8rem; padding: 7px 14px; cursor: pointer; transition: all 0.2s; z-index: 20; backdrop-filter: var(--glass-blur); }
+.fbq-back-btn:hover { background: rgba(255,255,255,0.1); color: #fff; border-color: #00C853; }
+
+/* Quiz screen */
+.fbq-quiz-screen { position: relative; z-index: 10; width: min(700px, 95vw); display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 16px; }
+.fbq-topbar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.fbq-chip { display: flex; align-items: center; gap: 6px; padding: 6px 14px; border: 1px solid #00C853; border-radius: 100px; font-family: var(--font-display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; color: #00C853; box-shadow: 0 0 12px rgba(0,200,83,0.3); text-transform: uppercase; }
+.fbq-score-badge { font-family: var(--font-display); font-size: 0.9rem; font-weight: 700; color: #fff; background: rgba(255,215,0,0.1); border: 1px solid rgba(255,215,0,0.3); border-radius: 100px; padding: 6px 16px; white-space: nowrap; }
+.fbq-lang-toggle { display: flex; border: 1px solid rgba(255,255,255,0.12); border-radius: 100px; overflow: hidden; }
+.fbq-lang-toggle button { appearance: none; background: transparent; border: none; color: rgba(255,255,255,0.4); font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; padding: 5px 12px; cursor: pointer; transition: all 0.2s; letter-spacing: 0.05em; }
+.fbq-lang-toggle button.active { background: rgba(0,200,83,0.2); color: #00C853; }
+
+/* Progress */
+.fbq-progress-track { width: 100%; height: 4px; background: rgba(255,255,255,0.06); border-radius: 2px; position: relative; overflow: visible; }
+.fbq-progress-fill { height: 100%; border-radius: 2px; background: linear-gradient(90deg, #00C853, #69F0AE); box-shadow: 0 0 8px rgba(0,200,83,0.6); }
+.fbq-q-counter { position: absolute; right: 0; top: -18px; font-family: var(--font-ui); font-size: 0.68rem; color: rgba(255,255,255,0.35); letter-spacing: 0.05em; }
+
+/* Question card */
+.fbq-q-card { width: 100%; background: var(--bg-card); border: 1px solid var(--glass-border); border-radius: 24px; backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); box-shadow: var(--glass-shadow); padding: 28px 28px 24px; display: flex; flex-direction: column; gap: 22px; position: relative; overflow: hidden; }
+.fbq-q-card::before { content: ''; position: absolute; top: -40%; left: 50%; transform: translateX(-50%); width: 60%; height: 200px; background: radial-gradient(ellipse, rgba(0,200,83,0.08) 0%, transparent 70%); pointer-events: none; }
+.fbq-q-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #00C853, #FFD700); opacity: 0.4; }
+.fbq-q-meta { display: flex; align-items: center; justify-content: space-between; }
+.fbq-diff-chip { font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; text-shadow: 0 0 10px currentColor; }
+
+/* Timer ring */
+.fbq-timer-ring { position: relative; width: 68px; height: 68px; display: flex; align-items: center; justify-content: center; }
+.fbq-timer-num { position: absolute; font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; color: #fff; transition: color 0.3s; }
+.fbq-timer-num.urgent { color: #ff3b3b; animation: fbUrgent 0.5s ease-in-out infinite; }
+@keyframes fbUrgent { 0%,100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+
+/* Question text */
+.fbq-q-text { font-family: var(--font-body); font-size: clamp(1rem, 2.5vw, 1.25rem); font-weight: 500; color: rgba(255,255,255,0.92); line-height: 1.6; text-align: center; }
+
+/* Options */
+.fbq-options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.fbq-option { appearance: none; cursor: pointer; border-radius: 14px; border: 1px solid var(--glass-border); background: rgba(255,255,255,0.03); padding: 14px 16px; display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,0.85); text-align: left; font-family: var(--font-body); font-size: 0.95rem; line-height: 1.4; transition: all 0.25s var(--ease-smooth); position: relative; overflow: hidden; backdrop-filter: blur(10px); }
+.fbq-option:hover:not(:disabled) { border-color: var(--glass-border-hover); background: rgba(0,200,83,0.06); box-shadow: 0 0 16px rgba(0,200,83,0.2), var(--glass-shadow); transform: translateX(2px); }
+.fbq-option:disabled { cursor: default; }
+.fbq-option.correct { border-color: #00ff88 !important; background: rgba(0,255,136,0.12) !important; box-shadow: 0 0 20px rgba(0,255,136,0.3) !important; color: #fff; }
+.fbq-option.wrong { border-color: #ff3b3b !important; background: rgba(255,59,59,0.10) !important; color: rgba(255,255,255,0.6); }
+.fbq-option.dim { opacity: 0.4; }
+.fbq-opt-letter { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15); font-family: var(--font-display); font-size: 0.72rem; font-weight: 700; flex-shrink: 0; color: rgba(255,255,255,0.6); transition: all 0.25s; }
+.fbq-option:hover:not(:disabled) .fbq-opt-letter { border-color: #00C853; color: #00C853; }
+.fbq-option.correct .fbq-opt-letter { border-color: #00ff88; color: #00ff88; }
+.fbq-option.wrong .fbq-opt-letter { border-color: #ff3b3b; color: #ff3b3b; }
+.fbq-opt-text { flex: 1; font-size: 0.9rem; }
+.fbq-opt-mark { font-size: 1.1rem; font-weight: 700; margin-left: auto; flex-shrink: 0; }
+.fbq-option.correct .fbq-opt-mark { color: #00ff88; }
+.fbq-option.wrong .fbq-opt-mark { color: #ff3b3b; }
+
+/* Timeout */
+.fbq-timeout-banner { text-align: center; font-family: var(--font-display); font-size: 0.8rem; font-weight: 700; color: #ff3b3b; letter-spacing: 0.1em; padding: 8px; border-radius: 8px; background: rgba(255,59,59,0.08); border: 1px solid rgba(255,59,59,0.2); }
+
+/* Dots */
+.fbq-dots { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.fbq-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.12); transition: all 0.3s; }
+.fbq-dot.done { background: #00C853; box-shadow: 0 0 6px rgba(0,200,83,0.6); }
+.fbq-dot.current { background: rgba(255,255,255,0.5); transform: scale(1.3); }
+
+/* Results */
+.fbq-results { gap: 20px; text-align: center; }
+.fbq-results-glow { position: absolute; width: 500px; height: 500px; border-radius: 50%; top: 50%; left: 50%; transform: translate(-50%, -50%); pointer-events: none; z-index: -1; opacity: 0.35; background: radial-gradient(circle, rgba(0,200,83,0.5) 0%, transparent 70%); }
+.fbq-results-icon { font-size: 5rem; filter: drop-shadow(0 0 24px rgba(0,200,83,0.6)); }
+.fbq-results-grade { font-family: var(--font-display); font-size: clamp(1.5rem, 5vw, 2.5rem); font-weight: 900; background: linear-gradient(135deg, #fff, #00C853); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.fbq-stars { display: flex; gap: 8px; justify-content: center; }
+.fbq-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; width: 100%; max-width: 460px; }
+.fbq-stat { background: var(--bg-card); border: 1px solid var(--glass-border); backdrop-filter: var(--glass-blur); border-radius: 16px; padding: 18px 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; box-shadow: var(--glass-shadow); }
+.fbq-stat-val { font-family: var(--font-display); font-size: 1.6rem; font-weight: 900; text-shadow: 0 0 12px currentColor; }
+.fbq-stat-lbl { font-family: var(--font-ui); font-size: 0.7rem; color: rgba(255,255,255,0.4); text-transform: uppercase; letter-spacing: 0.1em; }
+.fbq-review-dots { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.fbq-review-dot { width: 12px; height: 12px; border-radius: 50%; }
+.fbq-review-dot.ok { background: #00ff88; box-shadow: 0 0 6px rgba(0,255,136,0.5); }
+.fbq-review-dot.fail { background: #ff3b3b; box-shadow: 0 0 6px rgba(255,59,59,0.5); }
+.fbq-results-btns { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.fbq-btn-primary { appearance: none; cursor: pointer; padding: 14px 36px; border-radius: 100px; border: 2px solid #00C853; background: rgba(0,200,83,0.12); color: #fff; font-family: var(--font-display); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; box-shadow: 0 0 20px rgba(0,200,83,0.3); transition: all 0.2s; }
+.fbq-btn-primary:hover { background: rgba(0,200,83,0.25); box-shadow: 0 0 32px rgba(0,200,83,0.5); }
+.fbq-btn-secondary { appearance: none; cursor: pointer; padding: 14px 28px; border-radius: 100px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: rgba(255,255,255,0.6); font-family: var(--font-ui); font-size: 0.82rem; font-weight: 600; letter-spacing: 0.05em; transition: all 0.2s; }
+.fbq-btn-secondary:hover { border-color: rgba(255,255,255,0.4); color: #fff; background: rgba(255,255,255,0.06); }
+
+/* Loading */
+.fbq-loading { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; color: rgba(255,255,255,0.5); font-family: var(--font-ui); font-size: 0.9rem; }
+.fbq-spinner { width: 48px; height: 48px; border: 3px solid rgba(0,200,83,0.2); border-top-color: #00C853; border-radius: 50%; animation: fbSpin 0.8s linear infinite; box-shadow: 0 0 16px rgba(0,200,83,0.4); }
+@keyframes fbSpin { to { transform: rotate(360deg); } }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .fbq-options-grid { grid-template-columns: 1fr; }
+  .fbq-diff-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .fbq-q-card { padding: 20px 16px; }
+  .fbq-topbar { flex-wrap: wrap; justify-content: center; gap: 8px; }
+}

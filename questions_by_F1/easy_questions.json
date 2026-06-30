@@ -1,0 +1,1104 @@
+{
+    "easy_questions": [
+        {
+            "id": 1,
+            "question": {
+                "ar": "ما هو الفريق الذي يُعرف بـ 'السكوديريا'؟",
+                "en": "Which team is known as 'The Scuderia'?"
+            },
+            "options": {
+                "ar": [
+                    "مرسيدس",
+                    "ريد بول",
+                    "فيراري",
+                    "ماكلارين"
+                ],
+                "en": [
+                    "Mercedes",
+                    "Red Bull",
+                    "Ferrari",
+                    "McLaren"
+                ]
+            },
+            "answer": "Ferrari"
+        },
+        {
+            "id": 2,
+            "question": {
+                "ar": "ما هو لون العلم الذي يعني التوقف التام للسباق؟",
+                "en": "Which flag color means a complete stop of the race?"
+            },
+            "options": {
+                "ar": [
+                    "أصفر",
+                    "أحمر",
+                    "أخضر",
+                    "أسود"
+                ],
+                "en": [
+                    "Yellow",
+                    "Red",
+                    "Green",
+                    "Black"
+                ]
+            },
+            "answer": "Red"
+        },
+        {
+            "id": 3,
+            "question": {
+                "ar": "كم عدد الفرق المشاركة في موسم الفورمولا 1 القياسي؟",
+                "en": "How many teams participate in a standard F1 season?"
+            },
+            "options": {
+                "ar": [
+                    "8",
+                    "10",
+                    "12",
+                    "14"
+                ],
+                "en": [
+                    "8",
+                    "10",
+                    "12",
+                    "14"
+                ]
+            },
+            "answer": "10"
+        },
+        {
+            "id": 4,
+            "question": {
+                "ar": "أي دولة تستضيف سباق الفورمولا 1 في حلبة مونزا؟",
+                "en": "Which country hosts the F1 race at the Monza circuit?"
+            },
+            "options": {
+                "ar": [
+                    "إسبانيا",
+                    "إيطاليا",
+                    "فرنسا",
+                    "ألمانيا"
+                ],
+                "en": [
+                    "Spain",
+                    "Italy",
+                    "France",
+                    "Germany"
+                ]
+            },
+            "answer": "Italy"
+        },
+        {
+            "id": 5,
+            "question": {
+                "ar": "ما اسم بطل العالم لعام 2023؟",
+                "en": "Who is the 2023 World Champion?"
+            },
+            "options": {
+                "ar": [
+                    "لويس هاميلتون",
+                    "ماكس فيرستابن",
+                    "فرناندو ألونسو",
+                    "شارل لوكلير"
+                ],
+                "en": [
+                    "Lewis Hamilton",
+                    "Max Verstappen",
+                    "Fernando Alonso",
+                    "Charles Leclerc"
+                ]
+            },
+            "answer": "Max Verstappen"
+        },
+        {
+            "id": 6,
+            "question": {
+                "ar": "ماذا يعني العلم المربّع بالأبيض والأسود؟",
+                "en": "What does the black and white checkered flag mean?"
+            },
+            "options": {
+                "ar": [
+                    "بداية السباق",
+                    "نهاية السباق",
+                    "خطر",
+                    "طقس سيئ"
+                ],
+                "en": [
+                    "Race start",
+                    "Race finish",
+                    "Danger",
+                    "Bad weather"
+                ]
+            },
+            "answer": "Race finish"
+        },
+        {
+            "id": 7,
+            "question": {
+                "ar": "في أي قارة تقع حلبة البحرين الدولية؟",
+                "en": "In which continent is the Bahrain International Circuit located?"
+            },
+            "options": {
+                "ar": [
+                    "أوروبا",
+                    "آسيا",
+                    "أفريقيا",
+                    "أمريكا"
+                ],
+                "en": [
+                    "Europe",
+                    "Asia",
+                    "Africa",
+                    "America"
+                ]
+            },
+            "answer": "Asia"
+        },
+        {
+            "id": 8,
+            "question": {
+                "ar": "ما هو الفريق الذي يمتلك شعار الثور الأحمر؟",
+                "en": "Which team has the Red Bull logo?"
+            },
+            "options": {
+                "ar": [
+                    "ريد بول",
+                    "ألفا توري",
+                    "ويليامز",
+                    "ألبين"
+                ],
+                "en": [
+                    "Red Bull",
+                    "AlphaTauri",
+                    "Williams",
+                    "Alpine"
+                ]
+            },
+            "answer": "Red Bull"
+        },
+        {
+            "id": 9,
+            "question": {
+                "ar": "كم عدد العجلات في سيارة الفورمولا 1؟",
+                "en": "How many wheels are on an F1 car?"
+            },
+            "options": {
+                "ar": [
+                    "3",
+                    "4",
+                    "6",
+                    "8"
+                ],
+                "en": [
+                    "3",
+                    "4",
+                    "6",
+                    "8"
+                ]
+            },
+            "answer": "4"
+        },
+        {
+            "id": 10,
+            "question": {
+                "ar": "ما هو اسم الحلبة في موناكو؟",
+                "en": "What is the name of the circuit in Monaco?"
+            },
+            "options": {
+                "ar": [
+                    "حلبة الشوارع",
+                    "حلبة المطار",
+                    "حلبة الصحراء",
+                    "حلبة الجبل"
+                ],
+                "en": [
+                    "Street Circuit",
+                    "Airport Circuit",
+                    "Desert Circuit",
+                    "Mountain Circuit"
+                ]
+            },
+            "answer": "Street Circuit"
+        },
+        {
+            "id": 11,
+            "question": {
+                "ar": "أي سائق فاز بـ 7 ألقاب عالمية بجانب شوماخر؟",
+                "en": "Which driver won 7 world titles alongside Schumacher?"
+            },
+            "options": {
+                "ar": [
+                    "هاميلتون",
+                    "فيتيل",
+                    "سينا",
+                    "بروست"
+                ],
+                "en": [
+                    "Hamilton",
+                    "Vettel",
+                    "Senna",
+                    "Prost"
+                ]
+            },
+            "answer": "Hamilton"
+        },
+        {
+            "id": 12,
+            "question": {
+                "ar": "ماذا تعني كلمة 'Pole Position'؟",
+                "en": "What does 'Pole Position' mean?"
+            },
+            "options": {
+                "ar": [
+                    "المركز الأخير",
+                    "المركز الأول في الانطلاق",
+                    "أسرع توقف صيانة",
+                    "أفضل فريق"
+                ],
+                "en": [
+                    "Last place",
+                    "First starting position",
+                    "Fastest pit stop",
+                    "Best team"
+                ]
+            },
+            "answer": "First starting position"
+        },
+        {
+            "id": 13,
+            "question": {
+                "ar": "ماذا تعني الإشارة الصفراء؟",
+                "en": "What does the yellow flag mean?"
+            },
+            "options": {
+                "ar": [
+                    "خطر/تحذير",
+                    "أمان",
+                    "نهاية",
+                    "دخول الصيانة"
+                ],
+                "en": [
+                    "Danger/Warning",
+                    "Safety",
+                    "Finish",
+                    "Pit entry"
+                ]
+            },
+            "answer": "Danger/Warning"
+        },
+        {
+            "id": 14,
+            "question": {
+                "ar": "أين يقع مقر فريق مرسيدس؟",
+                "en": "Where is the Mercedes team based?"
+            },
+            "options": {
+                "ar": [
+                    "ألمانيا",
+                    "بريطانيا",
+                    "النمسا",
+                    "فرنسا"
+                ],
+                "en": [
+                    "Germany",
+                    "Britain",
+                    "Austria",
+                    "France"
+                ]
+            },
+            "answer": "Britain"
+        },
+        {
+            "id": 15,
+            "question": {
+                "ar": "ما اسم السائق الإسباني بطل عام 2005؟",
+                "en": "What is the name of the Spanish driver who won in 2005?"
+            },
+            "options": {
+                "ar": [
+                    "ساينز",
+                    "ألونسو",
+                    "بيريز",
+                    "نوريس"
+                ],
+                "en": [
+                    "Sainz",
+                    "Alonso",
+                    "Perez",
+                    "Norris"
+                ]
+            },
+            "answer": "Alonso"
+        },
+        {
+            "id": 16,
+            "question": {
+                "ar": "ما هو الوقود المستخدم في الفورمولا 1؟",
+                "en": "What fuel is used in Formula 1?"
+            },
+            "options": {
+                "ar": [
+                    "ديزل",
+                    "بنزين خاص",
+                    "كهرباء",
+                    "هيدروجين"
+                ],
+                "en": [
+                    "Diesel",
+                    "Special gasoline",
+                    "Electricity",
+                    "Hydrogen"
+                ]
+            },
+            "answer": "Special gasoline"
+        },
+        {
+            "id": 17,
+            "question": {
+                "ar": "ما اسم منطقة توقف الصيانة؟",
+                "en": "What is the name of the maintenance area?"
+            },
+            "options": {
+                "ar": [
+                    "الجراج",
+                    "نقطة التفتيش",
+                    "منطقة الصيانة",
+                    "المواقف"
+                ],
+                "en": [
+                    "Garage",
+                    "Checkpoint",
+                    "Pit Lane",
+                    "Parking"
+                ]
+            },
+            "answer": "Pit Lane"
+        },
+        {
+            "id": 18,
+            "question": {
+                "ar": "كم عدد السائقين لكل فريق في السباق؟",
+                "en": "How many drivers per team in a race?"
+            },
+            "options": {
+                "ar": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "en": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ]
+            },
+            "answer": "2"
+        },
+        {
+            "id": 19,
+            "question": {
+                "ar": "ماذا يلبس السائق لحمايته من الحريق؟",
+                "en": "What does the driver wear to protect against fire?"
+            },
+            "options": {
+                "ar": [
+                    "قطن",
+                    "قناع مقاوم للحريق",
+                    "وشاح",
+                    "نظارات"
+                ],
+                "en": [
+                    "Cotton",
+                    "Fireproof mask",
+                    "Scarf",
+                    "Glasses"
+                ]
+            },
+            "answer": "Fireproof mask"
+        },
+        {
+            "id": 20,
+            "question": {
+                "ar": "ماذا تعني DNF؟",
+                "en": "What does DNF mean?"
+            },
+            "options": {
+                "ar": [
+                    "فوز",
+                    "لم ينهِ السباق",
+                    "مركز ثانٍ",
+                    "عقوبة"
+                ],
+                "en": [
+                    "Win",
+                    "Did not finish",
+                    "Second place",
+                    "Penalty"
+                ]
+            },
+            "answer": "Did not finish"
+        },
+        {
+            "id": 21,
+            "question": {
+                "ar": "ما هي الدولة التي تستضيف جائزة بريطانيا؟",
+                "en": "Which country hosts the British Grand Prix?"
+            },
+            "options": {
+                "ar": [
+                    "إنجلترا",
+                    "اسكتلندا",
+                    "ويلز",
+                    "أيرلندا"
+                ],
+                "en": [
+                    "England",
+                    "Scotland",
+                    "Wales",
+                    "Ireland"
+                ]
+            },
+            "answer": "England"
+        },
+        {
+            "id": 22,
+            "question": {
+                "ar": "ما هو الرقم الذي اشتهر به شوماخر؟",
+                "en": "Which number was Schumacher famous for?"
+            },
+            "options": {
+                "ar": [
+                    "1",
+                    "5",
+                    "7",
+                    "3"
+                ],
+                "en": [
+                    "1",
+                    "5",
+                    "7",
+                    "3"
+                ]
+            },
+            "answer": "1"
+        },
+        {
+            "id": 23,
+            "question": {
+                "ar": "ما اسم الحلبة في أبوظبي؟",
+                "en": "What is the name of the circuit in Abu Dhabi?"
+            },
+            "options": {
+                "ar": [
+                    "حلبة دبي",
+                    "حلبة ياس مارينا",
+                    "حلبة الصحراء",
+                    "حلبة الخليج"
+                ],
+                "en": [
+                    "Dubai Circuit",
+                    "Yas Marina Circuit",
+                    "Desert Circuit",
+                    "Gulf Circuit"
+                ]
+            },
+            "answer": "Yas Marina Circuit"
+        },
+        {
+            "id": 24,
+            "question": {
+                "ar": "طول السباق تقريباً؟",
+                "en": "Approximate race distance?"
+            },
+            "options": {
+                "ar": [
+                    "100 كم",
+                    "200 كم",
+                    "305 كم",
+                    "500 كم"
+                ],
+                "en": [
+                    "100km",
+                    "200km",
+                    "305km",
+                    "500km"
+                ]
+            },
+            "answer": "305km"
+        },
+        {
+            "id": 25,
+            "question": {
+                "ar": "جهاز تقليل السحب خلف السيارة؟",
+                "en": "Device to reduce drag behind the car?"
+            },
+            "options": {
+                "ar": [
+                    "DRS",
+                    "Turbo",
+                    "Engine",
+                    "Brake"
+                ],
+                "en": [
+                    "DRS",
+                    "Turbo",
+                    "Engine",
+                    "Brake"
+                ]
+            },
+            "answer": "DRS"
+        },
+        {
+            "id": 26,
+            "question": {
+                "ar": "ما هي العلامة التجارية للإطارات؟",
+                "en": "What is the tire brand?"
+            },
+            "options": {
+                "ar": [
+                    "ميشلان",
+                    "بريدجستون",
+                    "بيريلي",
+                    "جوديير"
+                ],
+                "en": [
+                    "Michelin",
+                    "Bridgestone",
+                    "Pirelli",
+                    "Goodyear"
+                ]
+            },
+            "answer": "Pirelli"
+        },
+        {
+            "id": 27,
+            "question": {
+                "ar": "بطل العالم 2021؟",
+                "en": "2021 World Champion?"
+            },
+            "options": {
+                "ar": [
+                    "هاميلتون",
+                    "فيرستابن",
+                    "بوتاس",
+                    "نوريس"
+                ],
+                "en": [
+                    "Hamilton",
+                    "Verstappen",
+                    "Bottas",
+                    "Norris"
+                ]
+            },
+            "answer": "Verstappen"
+        },
+        {
+            "id": 28,
+            "question": {
+                "ar": "ماذا يعني العلم الأبيض؟",
+                "en": "What does the white flag mean?"
+            },
+            "options": {
+                "ar": [
+                    "سيارة إسعاف",
+                    "خطر",
+                    "نهاية",
+                    "أمان"
+                ],
+                "en": [
+                    "Ambulance",
+                    "Danger",
+                    "Finish",
+                    "Safety"
+                ]
+            },
+            "answer": "Ambulance"
+        },
+        {
+            "id": 29,
+            "question": {
+                "ar": "أين مصنع ريد بول؟",
+                "en": "Where is the Red Bull factory?"
+            },
+            "options": {
+                "ar": [
+                    "النمسا",
+                    "إنجلترا",
+                    "ألمانيا",
+                    "إيطاليا"
+                ],
+                "en": [
+                    "Austria",
+                    "England",
+                    "Germany",
+                    "Italy"
+                ]
+            },
+            "answer": "England"
+        },
+        {
+            "id": 30,
+            "question": {
+                "ar": "من صاحب الرقم 44؟",
+                "en": "Who owns number 44?"
+            },
+            "options": {
+                "ar": [
+                    "هاميلتون",
+                    "فيتيل",
+                    "ألونسو",
+                    "رايكونن"
+                ],
+                "en": [
+                    "Hamilton",
+                    "Vettel",
+                    "Alonso",
+                    "Raikkonen"
+                ]
+            },
+            "answer": "Hamilton"
+        },
+        {
+            "id": 31,
+            "question": {
+                "ar": "ما نظام حماية رأس السائق؟",
+                "en": "What is the driver head protection system?"
+            },
+            "options": {
+                "ar": [
+                    "Halo",
+                    "Helmet",
+                    "Seat",
+                    "Belt"
+                ],
+                "en": [
+                    "Halo",
+                    "Helmet",
+                    "Seat",
+                    "Belt"
+                ]
+            },
+            "answer": "Halo"
+        },
+        {
+            "id": 32,
+            "question": {
+                "ar": "أين درة التاج؟",
+                "en": "Where is the Crown Jewel race?"
+            },
+            "options": {
+                "ar": [
+                    "موناكو",
+                    "بريطانيا",
+                    "إيطاليا",
+                    "اليابان"
+                ],
+                "en": [
+                    "Monaco",
+                    "Britain",
+                    "Italy",
+                    "Japan"
+                ]
+            },
+            "answer": "Monaco"
+        },
+        {
+            "id": 33,
+            "question": {
+                "ar": "عقوبة سرعة الصيانة؟",
+                "en": "Penalty for pit speed limit?"
+            },
+            "options": {
+                "ar": [
+                    "خروج",
+                    "غرامة",
+                    "عقوبة زمنية",
+                    "لا شيء"
+                ],
+                "en": [
+                    "Exit",
+                    "Fine",
+                    "Time penalty",
+                    "None"
+                ]
+            },
+            "answer": "Time penalty"
+        },
+        {
+            "id": 34,
+            "question": {
+                "ar": "عدد دورات موناكو؟",
+                "en": "Number of Monaco laps?"
+            },
+            "options": {
+                "ar": [
+                    "40",
+                    "78",
+                    "50",
+                    "60"
+                ],
+                "en": [
+                    "40",
+                    "78",
+                    "50",
+                    "60"
+                ]
+            },
+            "answer": "78"
+        },
+        {
+            "id": 35,
+            "question": {
+                "ar": "ما اسم حلبة المجر؟",
+                "en": "Name of Hungary circuit?"
+            },
+            "options": {
+                "ar": [
+                    "هنغارورينغ",
+                    "سبا",
+                    "مونزا",
+                    "سيلفرستون"
+                ],
+                "en": [
+                    "Hungaroring",
+                    "Spa",
+                    "Monza",
+                    "Silverstone"
+                ]
+            },
+            "answer": "Hungaroring"
+        },
+        {
+            "id": 36,
+            "question": {
+                "ar": "لقب رايكونن؟",
+                "en": "Raikkonen's nickname?"
+            },
+            "options": {
+                "ar": [
+                    "فيرستابن",
+                    "رايكونن",
+                    "بوتاس",
+                    "الرجل الثلجي"
+                ],
+                "en": [
+                    "Verstappen",
+                    "Raikkonen",
+                    "Bottas",
+                    "The Iceman"
+                ]
+            },
+            "answer": "The Iceman"
+        },
+        {
+            "id": 37,
+            "question": {
+                "ar": "أي علم يعني السماح بالتجاوز؟",
+                "en": "Which flag allows overtaking?"
+            },
+            "options": {
+                "ar": [
+                    "أصفر",
+                    "أحمر",
+                    "أخضر",
+                    "أسود"
+                ],
+                "en": [
+                    "Yellow",
+                    "Red",
+                    "Green",
+                    "Black"
+                ]
+            },
+            "answer": "Green"
+        },
+        {
+            "id": 38,
+            "question": {
+                "ar": "مادة جسم السيارة؟",
+                "en": "Car body material?"
+            },
+            "options": {
+                "ar": [
+                    "حديد",
+                    "ألومنيوم",
+                    "كربون فايبر",
+                    "خشب"
+                ],
+                "en": [
+                    "Iron",
+                    "Aluminum",
+                    "Carbon fiber",
+                    "Wood"
+                ]
+            },
+            "answer": "Carbon fiber"
+        },
+        {
+            "id": 39,
+            "question": {
+                "ar": "مدة السباق القصوى؟",
+                "en": "Max race duration?"
+            },
+            "options": {
+                "ar": [
+                    "ساعتان",
+                    "ثلاث ساعات",
+                    "ساعة واحدة",
+                    "أربع ساعات"
+                ],
+                "en": [
+                    "2 hours",
+                    "3 hours",
+                    "1 hour",
+                    "4 hours"
+                ]
+            },
+            "answer": "2 hours"
+        },
+        {
+            "id": 40,
+            "question": {
+                "ar": "اسم قائد الفريق؟",
+                "en": "Team leader title?"
+            },
+            "options": {
+                "ar": [
+                    "مدير الفريق",
+                    "سائق أول",
+                    "مهندس",
+                    "رئيس"
+                ],
+                "en": [
+                    "Team Principal",
+                    "Lead driver",
+                    "Engineer",
+                    "President"
+                ]
+            },
+            "answer": "Team Principal"
+        },
+        {
+            "id": 41,
+            "question": {
+                "ar": "لون إطارات Soft؟",
+                "en": "Color of Soft tires?"
+            },
+            "options": {
+                "ar": [
+                    "أحمر",
+                    "أصفر",
+                    "أبيض",
+                    "أزرق"
+                ],
+                "en": [
+                    "Red",
+                    "Yellow",
+                    "White",
+                    "Blue"
+                ]
+            },
+            "answer": "Red"
+        },
+        {
+            "id": 42,
+            "question": {
+                "ar": "اسم حلبة بلجيكا؟",
+                "en": "Belgium circuit name?"
+            },
+            "options": {
+                "ar": [
+                    "سبا",
+                    "مونزا",
+                    "سيلفرستون",
+                    "إنترلاغوس"
+                ],
+                "en": [
+                    "Spa",
+                    "Monza",
+                    "Silverstone",
+                    "Interlagos"
+                ]
+            },
+            "answer": "Spa"
+        },
+        {
+            "id": 43,
+            "question": {
+                "ar": "أستاذ المطر؟",
+                "en": "Master of rain?"
+            },
+            "options": {
+                "ar": [
+                    "سينا",
+                    "شوماخر",
+                    "مانسيل",
+                    "بروست"
+                ],
+                "en": [
+                    "Senna",
+                    "Schumacher",
+                    "Mansell",
+                    "Prost"
+                ]
+            },
+            "answer": "Senna"
+        },
+        {
+            "id": 44,
+            "question": {
+                "ar": "مدينة سباق كندا؟",
+                "en": "Canada race city?"
+            },
+            "options": {
+                "ar": [
+                    "تورونتو",
+                    "مونتريال",
+                    "فانكوفر",
+                    "أوتاوا"
+                ],
+                "en": [
+                    "Toronto",
+                    "Montreal",
+                    "Vancouver",
+                    "Ottawa"
+                ]
+            },
+            "answer": "Montreal"
+        },
+        {
+            "id": 45,
+            "question": {
+                "ar": "الفريق الذي اشترى تورو روسو؟",
+                "en": "Team that bought Toro Rosso?"
+            },
+            "options": {
+                "ar": [
+                    "ريد بول",
+                    "ألفا توري",
+                    "أستون مارتن",
+                    "فورس إنديا"
+                ],
+                "en": [
+                    "Red Bull",
+                    "AlphaTauri",
+                    "Aston Martin",
+                    "Force India"
+                ]
+            },
+            "answer": "AlphaTauri"
+        },
+        {
+            "id": 46,
+            "question": {
+                "ar": "هل F1 عالمية؟",
+                "en": "Is F1 global?"
+            },
+            "options": {
+                "ar": [
+                    "نعم",
+                    "لا",
+                    "محلي",
+                    "أوروبا"
+                ],
+                "en": [
+                    "Yes",
+                    "No",
+                    "Local",
+                    "Europe"
+                ]
+            },
+            "answer": "Yes"
+        },
+        {
+            "id": 47,
+            "question": {
+                "ar": "ماذا تعني 'Grip'؟",
+                "en": "What does 'Grip' mean?"
+            },
+            "options": {
+                "ar": [
+                    "سرعة",
+                    "تماسك",
+                    "قوة",
+                    "وزن"
+                ],
+                "en": [
+                    "Speed",
+                    "Grip",
+                    "Power",
+                    "Weight"
+                ]
+            },
+            "answer": "Grip"
+        },
+        {
+            "id": 48,
+            "question": {
+                "ar": "أين سباق سنغافورة؟",
+                "en": "Where is the Singapore race?"
+            },
+            "options": {
+                "ar": [
+                    "ليل",
+                    "نهار",
+                    "في الماء",
+                    "في الجبل"
+                ],
+                "en": [
+                    "Night",
+                    "Day",
+                    "In water",
+                    "Mountain"
+                ]
+            },
+            "answer": "Night"
+        },
+        {
+            "id": 49,
+            "question": {
+                "ar": "من هو 'البارون الأحمر'؟",
+                "en": "Who is the 'Red Baron'?"
+            },
+            "options": {
+                "ar": [
+                    "شوماخر",
+                    "هاميلتون",
+                    "ألونسو",
+                    "فيرستابن"
+                ],
+                "en": [
+                    "Schumacher",
+                    "Hamilton",
+                    "Alonso",
+                    "Verstappen"
+                ]
+            },
+            "answer": "Schumacher"
+        },
+        {
+            "id": 50,
+            "question": {
+                "ar": "ما وظيفة الـ 'Pit Crew'؟",
+                "en": "What is the 'Pit Crew' job?"
+            },
+            "options": {
+                "ar": [
+                    "قيادة",
+                    "صيانة",
+                    "تدريب",
+                    "تحكيم"
+                ],
+                "en": [
+                    "Driving",
+                    "Maintenance",
+                    "Training",
+                    "Judging"
+                ]
+            },
+            "answer": "Maintenance"
+        }
+    ]
+}

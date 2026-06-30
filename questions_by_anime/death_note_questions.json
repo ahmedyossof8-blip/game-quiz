@@ -1,0 +1,960 @@
+{
+  "anime": "Death Note",
+  "key": "death_note",
+  "easy": [
+    {
+      "id": "q01",
+      "questionText_ar": "ما هو اسم الطالب العبقري الذي عثر على مذكرة الموت وقرر تغيير العالم؟",
+      "questionText_en": "What is the name of the genius student who finds the Death Note?",
+      "options_ar": [
+        "لايت ياغامي",
+        "إل لاوليت",
+        "تيرو ميكامي",
+        "ميلو"
+      ],
+      "options_en": [
+        "Light Yagami",
+        "L Lawliet",
+        "Teru Mikami",
+        "Mello"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q02",
+      "questionText_ar": "ما اسم الشينيغامي (إله الموت) الأصلي الذي أسقط المذكرة في عالم البشر بدافع الملل؟",
+      "questionText_en": "What is the name of the Shinigami who dropped the notebook into the human world?",
+      "options_ar": [
+        "ريوك",
+        "ريم",
+        "سيدو",
+        "جيلوس"
+      ],
+      "options_en": [
+        "Ryuk",
+        "Rem",
+        "Sidoh",
+        "Gelus"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q03",
+      "questionText_ar": "ما هو اللقب السري الذي أطلقه عامة الناس والإنترنت على القاتل المجهول (لايت)؟",
+      "questionText_en": "What is the alias given to the mysterious killer by the public?",
+      "options_ar": [
+        "كيرا (Kira)",
+        "إل (L)",
+        "إكس",
+        "شينيغامي البشر"
+      ],
+      "options_en": [
+        "Kira",
+        "L",
+        "X",
+        "Human Shinigami"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q04",
+      "questionText_ar": "ما هي الفاكهة المفضلة للشينيغامي ريوك والتي يصاب بأعراض الانسحاب إذا لم يأكلها؟",
+      "questionText_en": "What is Ryuk's favorite human food?",
+      "options_ar": [
+        "التفاح",
+        "الفراولة",
+        "الموز",
+        "البطيخ"
+      ],
+      "options_en": [
+        "Apples",
+        "Strawberries",
+        "Bananas",
+        "Watermelons"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q05",
+      "questionText_ar": "ما هما الشيئان اللذان يجب معرفتهما عن الضحية حتى تعمل مذكرة الموت عليه؟",
+      "questionText_en": "What two pieces of information are required for the Death Note to work?",
+      "options_ar": [
+        "الاسم بالكامل والوجه",
+        "تاريخ الميلاد ومكان الإقامة",
+        "بصمة اليد والاسم الأول",
+        "فصيلة الدم وصورة الشخص"
+      ],
+      "options_en": [
+        "Full name and face",
+        "Birthdate and residence",
+        "Handprint and first name",
+        "Blood type and photo"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q06",
+      "questionText_ar": "إذا لم يتم كتابة سبب الوفاة في المذكرة، فما هو السبب الافتراضي الذي تموت به الضحية؟",
+      "questionText_en": "What is the default cause of death if none is specified?",
+      "options_ar": [
+        "نوبة قلبية (Heart Attack)",
+        "حادث سيارة",
+        "سكتة دماغية",
+        "الاختناق"
+      ],
+      "options_en": [
+        "Heart Attack",
+        "Car accident",
+        "Stroke",
+        "Suffocation"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q07",
+      "questionText_ar": "كم عدد الثواني المتاحة للكاتب لتحديد سبب الوفاة بعد كتابة اسم الضحية؟",
+      "questionText_en": "How many seconds are given to write the cause of death after writing a name?",
+      "options_ar": [
+        "40 ثانية",
+        "60 ثانية",
+        "30 ثانية",
+        "12 ثانية"
+      ],
+      "options_en": [
+        "40 seconds",
+        "60 seconds",
+        "30 seconds",
+        "12 seconds"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q08",
+      "questionText_ar": "ما الذي يجب على الإنسان التضحية به للحصول على 'أعين الشينيغامي'؟",
+      "questionText_en": "What must a human sacrifice to obtain the Shinigami Eyes?",
+      "options_ar": [
+        "نصف عمره المتبقي",
+        "كل ذكرياته",
+        "قدرته على النوم",
+        "عشر سنوات من حياته"
+      ],
+      "options_en": [
+        "Half of their remaining lifespan",
+        "All of their memories",
+        "Their ability to sleep",
+        "Ten years of their life"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q09",
+      "questionText_ar": "من هي عارضة الأزياء والنجمة الشهيرة التي أصبحت 'كيرا الثاني' ووقعت في حب لايت؟",
+      "questionText_en": "Who is the famous idol who becomes the Second Kira?",
+      "options_ar": [
+        "ميسا أماني",
+        "كيومي تاكادا",
+        "ناومي ميسورا",
+        "سايو ياغامي"
+      ],
+      "options_en": [
+        "Misa Amane",
+        "Kiyomi Takada",
+        "Naomi Misora",
+        "Sayu Yagami"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q10",
+      "questionText_ar": "ما اسم الشينيغامي الأنثى التي كانت ترافق ميسا أماني وضحت بحياتها لإنقاذها؟",
+      "questionText_en": "What is the name of the female Shinigami who accompanied Misa?",
+      "options_ar": [
+        "ريم (Rem)",
+        "ريوك",
+        "ميدرا",
+        "أرونيا"
+      ],
+      "options_en": [
+        "Rem",
+        "Ryuk",
+        "Midra",
+        "Armonia"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q11",
+      "questionText_ar": "ما هو الاسم المستعار المستوحى من فنان شهير الذي استخدمه L عند تسجيله في الجامعة مع لايت؟",
+      "questionText_en": "What alias did L use when enrolling in the same university as Light?",
+      "options_ar": [
+        "هيديكي ريوجا (Hideki Ryuga)",
+        "إيتشيرو سوزوكي",
+        "تارو يامادا",
+        "شينيتشي كودو"
+      ],
+      "options_en": [
+        "Hideki Ryuga",
+        "Ichiro Suzuki",
+        "Taro Yamada",
+        "Shinichi Kudo"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q12",
+      "questionText_ar": "ما اسم الملجأ أو الميتم الإنجليزي الذي تخرج منه L وخلفاؤه (نيير وميلو)؟",
+      "questionText_en": "What is the name of the orphanage where L and his successors were raised?",
+      "options_ar": [
+        "بيت وامي (Wammy's House)",
+        "ملجأ جريس فيلد",
+        "مؤسسة الأمل",
+        "أكاديمية النخبة"
+      ],
+      "options_en": [
+        "Wammy's House",
+        "Grace Field House",
+        "Hope Institution",
+        "Elite Academy"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q13",
+      "questionText_ar": "من هو خليفة L الرسمي الذي يتميز بشعره الأبيض، وهدوئه الشديد، ولعبه الدائم بالألعاب والمجسمات؟",
+      "questionText_en": "Which successor of L has white hair and loves playing with toys?",
+      "options_ar": [
+        "نيير (Near / N)",
+        "ميلو (Mello)",
+        "مات",
+        "تيرو ميكامي"
+      ],
+      "options_en": [
+        "Near (N)",
+        "Mello",
+        "Matt",
+        "Teru Mikami"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q14",
+      "questionText_ar": "ما هي الأكلة أو المسليات التي يعشقها ميلو (Mello) ويأكلها دائمًا طوال الوقت؟",
+      "questionText_en": "What food is Mello constantly seen eating?",
+      "options_ar": [
+        "الشوكولاتة",
+        "الرقائق المقرمشة",
+        "الحلوى الهلامية",
+        "المعكرونة الفورية"
+      ],
+      "options_en": [
+        "Chocolate",
+        "Potato chips",
+        "Gummy candy",
+        "Instant ramen"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q15",
+      "questionText_ar": "من هو عميل الـ FBI الذي تتبعه لايت في الحافلة وخدعه ليكتب أسماء زملائه في المذكرة؟",
+      "questionText_en": "Which FBI agent did Light trick into writing his colleagues' names?",
+      "options_ar": [
+        "راي بنبر (Raye Penber)",
+        "ستيفان جيفاني",
+        "أنتوني ريسور",
+        "أنتوني بولد"
+      ],
+      "options_en": [
+        "Raye Penber",
+        "Stephen Gevanni",
+        "Anthony Rester",
+        "Anthony Bold"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q16",
+      "questionText_ar": "ما اسم خطيبة راي بنبر، عميلة الـ FBI السابقة التي استدرجها لايت لمعرفة اسمها الحقيقي وقتلها؟",
+      "questionText_en": "What is the name of Raye Penber's fiancée, the former FBI agent?",
+      "options_ar": [
+        "ناومي ميسورا",
+        "كيومي تاكادا",
+        "سايو ياغامي",
+        "ماتشي"
+      ],
+      "options_en": [
+        "Naomi Misora",
+        "Kiyomi Takada",
+        "Sayu Yagami",
+        "Machi"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    },
+    {
+      "id": "q17",
+      "questionText_ar": "ما هي المجموعة الاستثمارية أو الشركة التي استحوذت على المذكرة في النصف الثاني واستخدمتها لرفع أسهمها؟",
+      "questionText_en": "Which corporate group used the Death Note for financial profits?",
+      "options_ar": [
+        "مجموعة يوتسوبا (Yotsuba Group)",
+        "مؤسسة سينرا",
+        "شركات سبيدواغون",
+        "منظمة الفجر الجديد"
+      ],
+      "options_en": [
+        "Yotsuba Group",
+        "Shinra Electric",
+        "Speedwagon Foundation",
+        "New Dawn Org"
+      ],
+      "correct": 0,
+      "difficulty": "easy"
+    }
+  ],
+  "medium": [
+    {
+      "id": "q18",
+      "questionText_ar": "ما هو منصب وفورم عمل والد لايت (سويشيرو ياغامي) في الشرطة؟",
+      "questionText_en": "What is the position of Light's father, Soichiro Yagami?",
+      "options_ar": [
+        "رئيس فريق التحقيق في قضية كيرا",
+        "رئيس وزراء اليابان",
+        "مفتش إنتربول دولي",
+        "ضابط مرور بسيط"
+      ],
+      "options_en": [
+        "Chief of the Kira Investigation Task Force",
+        "Prime Minister of Japan",
+        "Interpol Inspector",
+        "Simple Traffic Officer"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q19",
+      "questionText_ar": "من هو المدعي العام المتعصب لكيرا الذي اختاره لايت ليكون المتحدث باسمه ويطلق عليه لقب 'إله'؟",
+      "questionText_en": "Who is the fanatic prosecutor Light selected to act as Kira's proxy?",
+      "options_ar": [
+        "تيرو ميكامي",
+        "توتو ماتسودا",
+        "شو ميتسوجي",
+        "كيومي تاكادا"
+      ],
+      "options_en": [
+        "Teru Mikami",
+        "Touta Matsuda",
+        "Sho Mitsugi",
+        "Kiyomi Takada"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q20",
+      "questionText_ar": "ما هي الكلمة الشهيرة التي كان يصرخ بها ميكامي تيرو ويرددها أثناء كتابة الأسماء لإبادة المجرمين؟",
+      "questionText_en": "What word does Teru Mikami repeatedly repeat while writing names?",
+      "options_ar": [
+        "حذف! (Sakujo / Delete)",
+        "الموت!",
+        "العدالة!",
+        "تطهير!"
+      ],
+      "options_en": [
+        "Delete! (Sakujo)",
+        "Death!",
+        "Justice!",
+        "Purge!"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q21",
+      "questionText_ar": "من هي المذيعة التلفزيونية وصديقة لايت السابقة في الجامعة التي أصبحت المتحدثة الرسمية لكيرا؟",
+      "questionText_en": "Who is the news anchor and Light's former college girlfriend?",
+      "options_ar": [
+        "كيومي تاكادا",
+        "ميسا أماني",
+        "يوري",
+        "سايو ياغامي"
+      ],
+      "options_en": [
+        "Kiyomi Takada",
+        "Misa Amane",
+        "Yuri",
+        "Sayu Yagami"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q22",
+      "questionText_ar": "من قام بكتابة اسم L الحقيقي في مذكرة الموت لإنهاء حياته وحماية ميسا؟",
+      "questionText_en": "Who wrote L's real name in the Death Note, causing his death?",
+      "options_ar": [
+        "الشينيغامي ريم (Rem)",
+        "لايت ياغامي",
+        "تيرو ميكامي",
+        "ريوك"
+      ],
+      "options_en": [
+        "The Shinigami Rem",
+        "Light Yagami",
+        "Teru Mikami",
+        "Ryuk"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q23",
+      "questionText_ar": "ما هو اسم L الحقيقي بالكامل والذي ظهر في الداتا بوك الرسمي؟",
+      "questionText_en": "What is L's true real name?",
+      "options_ar": [
+        "إل لاوليت (L Lawliet)",
+        "نيت ريفر",
+        "مايكل كيل",
+        "Hideki Ryuga"
+      ],
+      "options_en": [
+        "L Lawliet",
+        "Nate River",
+        "Mihael Keehl",
+        "Hideki Ryuga"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q24",
+      "questionText_ar": "من هي الشخصية التي اختطفها ميلو (Mello) لابتزاز الشرطة اليابانية وتسليم مذكرة الموت؟",
+      "questionText_en": "Whom did Mello kidnap to blackmail the Japanese Task Force?",
+      "options_ar": [
+        "سايو ياغامي (شقيقة لايت)",
+        "ميسا أماني",
+        "والدة لايت",
+        "كيومي تاكادا"
+      ],
+      "options_en": [
+        "Sayu Yagami (Light's sister)",
+        "Misa Amane",
+        "Light's mother",
+        "Kiyomi Takada"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q25",
+      "questionText_ar": "ما هو اسم نيير (Near) الحقيقي والكامل؟",
+      "questionText_en": "What is Near's real name?",
+      "options_ar": [
+        "نيت ريفر (Nate River)",
+        "إل لاوليت",
+        "مايكل كيل",
+        "كويلش وامي"
+      ],
+      "options_en": [
+        "Nate River",
+        "L Lawliet",
+        "Mihael Keehl",
+        "Quillsh Wammy"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q26",
+      "questionText_ar": "ما هو اسم ميلو (Mello) الحقيقي والكامل؟",
+      "questionText_en": "What is Mello's real name?",
+      "options_ar": [
+        "مايكل كيل (Mihael Keehl)",
+        "نيت ريفر",
+        "ستيفان جيفاني",
+        "تيرو ميكامي"
+      ],
+      "options_en": [
+        "Mihael Keehl",
+        "Nate River",
+        "Stephen Gevanni",
+        "Teru Mikami"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q27",
+      "questionText_ar": "أين دارت المواجهة والمحادثة الختامية الحاسمة بين لايت ونيير وباقي الأعضاء؟",
+      "questionText_en": "Where did the final confrontation between Light and Near take place?",
+      "options_ar": [
+        "مستودع الصندوق الأصفر (Yellow Box Warehouse)",
+        "مقر الشرطة اليابانية",
+        "برج التلفزيون",
+        "سطح فندق يوتسوبا"
+      ],
+      "options_en": [
+        "Yellow Box Warehouse",
+        "Japanese Task Force HQ",
+        "TV Station Tower",
+        "Yotsuba Hotel Roof"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q28",
+      "questionText_ar": "من هو العميل البارع من منظمة SPK الذي قام بنسخ وتزوير المذكرة بالكامل في ليلة واحدة لمطابقة خط ميكامي؟",
+      "questionText_en": "Who duplicated the entire Death Note perfectly in one night to expose Light?",
+      "options_ar": [
+        "ستيفان جيفاني (Stephen Gevanni)",
+        "أنتوني ريسور",
+        "هالك ليدنر",
+        "مات"
+      ],
+      "options_en": [
+        "Stephen Gevanni",
+        "Anthony Rester",
+        "Halle Lidner",
+        "Matt"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q29",
+      "questionText_ar": "من هو عضو التحقيق الياباني الطيب الذي أطلق النار على لايت لمنعه من الكتابة بعد انكشاف حقيقته؟",
+      "questionText_en": "Which Task Force member shot Light to stop him from writing names?",
+      "options_ar": [
+        "توتو ماتسودا (Matsuda)",
+        "شويتشي أيزاوا",
+        "كانزو موغي",
+        "سويشيرو ياغامي"
+      ],
+      "options_en": [
+        "Touta Matsuda",
+        "Shuichi Aizawa",
+        "Kanzo Mogi",
+        "Soichiro Yagami"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q30",
+      "questionText_ar": "من الذي كتب اسم لايت ياغامي في المذكرة في الأنفاس الأخيرة للأنمي مكملاً وعده الأول؟",
+      "questionText_en": "Who ultimately wrote Light Yagami's name in the Death Note at the end?",
+      "options_ar": [
+        "ريوك (Ryuk)",
+        "نيير",
+        "ماتسودا",
+        "هو قتل نفسه"
+      ],
+      "options_en": [
+        "Ryuk",
+        "Near",
+        "Matsuda",
+        "He killed himself"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q31",
+      "questionText_ar": "إذا قُطعت أو مُزقت ورقة أو جزء صغير من مذكرة الموت، هل تظل صالحة للكتابة والقتل؟",
+      "questionText_en": "Does a torn piece or page of the Death Note still function perfectly?",
+      "options_ar": [
+        "نعم، تعمل بنفس الفعالية تماماً",
+        "لا، تفقد سحرها فوراً",
+        "تعمل فقط إذا لمست المذكرة الأصلية",
+        "تعمل ضد المجرمين فقط"
+      ],
+      "options_en": [
+        "Yes, it functions perfectly",
+        "No, it loses its power",
+        "Only if it touches the original book",
+        "Only works against criminals"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q32",
+      "questionText_ar": "ما هو الحد الأقصى لعدد مذكرات الموت التي يمكن أن تتواجد في عالم البشر في نفس الوقت؟",
+      "questionText_en": "What is the maximum number of Death Notes that can exist in the human world at once?",
+      "options_ar": [
+        "6 مذكرات",
+        "3 مذكرات",
+        "9 مذكرات",
+        "مذكرتان فقط"
+      ],
+      "options_en": [
+        "6 notebooks",
+        "3 notebooks",
+        "9 notebooks",
+        "Only 2 notebooks"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q33",
+      "questionText_ar": "وفقاً لقوانين ديث نوت، أين يذهب البشر الذين استخدموا المذكرة بعد موتهم؟",
+      "questionText_en": "According to the rules, where do human Death Note users go after death?",
+      "options_ar": [
+        "إلى الـ Mu (الفراغ/ لا جنة ولا نار)",
+        "إلى الجنة مباشرة",
+        "إلى الجحيم الأبدي",
+        "يتحولون إلى شينيغامي فوراً"
+      ],
+      "options_en": [
+        "To Mu (Nothingness / Neither heaven nor hell)",
+        "Directly to Heaven",
+        "To Eternal Hell",
+        "They instantly become Shinigami"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    },
+    {
+      "id": "q34",
+      "questionText_ar": "ما هي القاعدة المزيفة التي صاغها لايت وأجبر ريوك على كتابتها لخداع الشرطة وتبرئة نفسه وميسا؟",
+      "questionText_en": "What fake rule did Light invent to clear his and Misa's names?",
+      "options_ar": [
+        "قاعدة الـ 13 يوماً (الموت إذا لم تكتب اسماً خلالها)",
+        "قاعدة منع قتل الأقارب",
+        "قاعدة مسح الذكريات التلقائي",
+        "قاعدة تدمير المذكرة بالماء"
+      ],
+      "options_en": [
+        "The 13-day rule",
+        "The relative-killing ban rule",
+        "The auto-erase memories rule",
+        "The water-destruction rule"
+      ],
+      "correct": 0,
+      "difficulty": "medium"
+    }
+  ],
+  "hard": [
+    {
+      "id": "q35",
+      "questionText_ar": "أين خبأ لايت مذكرة الموت في غرفته لضمان حرقها ذاتياً إذا فتشها أحد غريب؟",
+      "questionText_en": "Where did Light hide his Death Note to trigger a self-destruct mechanism?",
+      "options_ar": [
+        "في درج مكتب ذو قاع مزدوج ونظام كهربائي",
+        "داخل جهاز التلفاز",
+        "تحت السرير في فجوة سرية",
+        "داخل غلاف كتاب دراسي مفرغ"
+      ],
+      "options_en": [
+        "In a desk drawer with a false bottom and electrical wire",
+        "Inside his television set",
+        "Under his bed in a secret slot",
+        "Inside a hollowed-out school textbook"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q36",
+      "questionText_ar": "ما هي الرياضة التي تنافس فيها لايت وإل في مباراة حماسية بالجامعة تعكس صراع العقول بينهما؟",
+      "questionText_en": "What sport did Light and L play against each other at university?",
+      "options_ar": [
+        "التنس",
+        "الشطرنج",
+        "كرة السلة",
+        "المبارزة بالسيف"
+      ],
+      "options_en": [
+        "Tennis",
+        "Chess",
+        "Basketball",
+        "Fencing"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q37",
+      "questionText_ar": "ما هي النتيجة التي حققها لايت ياغامي في اختبارات القبول الوطنية للجامعة؟",
+      "questionText_en": "What score did Light achieve on his college entrance exams?",
+      "options_ar": [
+        "درجة كاملة والمركز الأول مكرر",
+        "95% والمركز العاشر",
+        "درجة كاملة لكنه رسب في المقابلة",
+        "المركز الثاني بعد إل"
+      ],
+      "options_en": [
+        "Perfect score and ranked 1st overall",
+        "95% and ranked 10th",
+        "Perfect score but failed interview",
+        "2nd place behind L"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q38",
+      "questionText_ar": "ما هو الاسم المستعار والمستندات الحقيقية لمساعد L العجوز والمسؤول عن تمويله وإدارة أعماله؟",
+      "questionText_en": "What is the name of L's elderly assistant and handler?",
+      "options_ar": [
+        "واتاري (Watari)",
+        "مات",
+        "ريسور",
+        "أيزاوا"
+      ],
+      "options_en": [
+        "Watari",
+        "Matt",
+        "Rester",
+        "Aizawa"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q39",
+      "questionText_ar": "ما هو الاسم الحقيقي والكامل لـ واتاري (Watari)؟",
+      "questionText_en": "What is Watari's real name?",
+      "options_ar": [
+        "كويلش وامي (Quillsh Wammy)",
+        "مايكل كيل",
+        "تارو ياغامي",
+        "ستيفان وامي"
+      ],
+      "options_en": [
+        "Quillsh Wammy",
+        "Mihael Keehl",
+        "Taro Yagami",
+        "Stephen Wammy"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q40",
+      "questionText_ar": "ما هي الطريقة الفكاهية والشهيرة التي استغلها لايت لكتابة الأسماء داخل كيس الرقائق المقرمشة دون مراقبة الكاميرات؟",
+      "questionText_en": "How did Light look at criminals' names inside a potato chip bag?",
+      "options_ar": [
+        "وضع شاشة تلفزيون صغيرة محمولة داخل الكيس",
+        "استخدم أعين الشينيغامي",
+        "كتب الأسماء بالمسامير",
+        "استخدم مرآة عاكسة خفية"
+      ],
+      "options_en": [
+        "Hidden mini LCD TV inside the bag",
+        "Used Shinigami eyes",
+        "Wrote names with nails",
+        "Used a hidden reflective mirror"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q41",
+      "questionText_ar": "من كان أول شخص جرب عليه لايت مذكرة الموت في الشارع للتأكد من صحتها (مات بحادث شاحنة)؟",
+      "questionText_en": "Who was the criminal Light tested the note on via a truck accident?",
+      "options_ar": [
+        "تاكوو شيبويمارو",
+        "كورو اوتوهارادا",
+        "ليند إل تايلور",
+        "راي بنبر"
+      ],
+      "options_en": [
+        "Takuo Shibuimaru",
+        "Kurou Otoharada",
+        "Lind L. Tailor",
+        "Raye Penber"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q42",
+      "questionText_ar": "ما اسم السجين المحكوم عليه بالإعدام الذي استخدمه L كطُعم في البث التلفزيوني المباشر واستفز لايت لقتله؟",
+      "questionText_en": "What is the name of the death row inmate L used as a decoy for Kira?",
+      "options_ar": [
+        "ليند إل تايلور (Lind L. Tailor)",
+        "راي بنبر",
+        "كيرا المزيف",
+        "تاكوو شيبويمارو"
+      ],
+      "options_en": [
+        "Lind L. Tailor",
+        "Raye Penber",
+        "Fake Kira",
+        "Takuo Shibuimaru"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q43",
+      "questionText_ar": "ما هي العادة الغريبة التي يفعلها إل (L) دائمًا أثناء الجلوس والتفكير، ويقول إنها تحافظ على مهاراته الذهنية بنسبة 40%؟",
+      "questionText_en": "What is L's iconic sitting posture style?",
+      "options_ar": [
+        "القرفصاء مع ثني الركبتين نحو الصدر",
+        "الاستلقاء الكامل على الظهر",
+        "الوقوف على رجل واحدة",
+        "مربع الساقين التقليدي"
+      ],
+      "options_en": [
+        "Crouching/Squatting with knees to chest",
+        "Lying flat on his back",
+        "Standing on one leg",
+        "Traditional cross-legged"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q44",
+      "questionText_ar": "ما نوع الأطعمة التي يتناولها L بشراهة طوال الأنمي دون أن يزداد وزنه؟",
+      "questionText_en": "What kind of food does L exclusively consume during work?",
+      "options_ar": [
+        "السكريات والحلويات (كعك، جيلي، مكعبات سكر)",
+        "اللحوم المشوية",
+        "الخضروات الورقية",
+        "الأسماك النيئة"
+      ],
+      "options_en": [
+        "Sweets and confectionery (cakes, sugar cubes)",
+        "Grilled meats",
+        "Leafy vegetables",
+        "Raw fish"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q45",
+      "questionText_ar": "ما هي المنظمة الخاصة التي أسسها نيير (Near) بدعم من الولايات المتحدة للقبض على كيرا؟",
+      "questionText_en": "What is the name of the organization Near heads to capture Kira?",
+      "options_ar": [
+        "منظمة SPK (Special Provision for Kira)",
+        "الـ FBI الفيدرالي",
+        "الإنتربول الخاص",
+        "مجموعة وامي التكتيكية"
+      ],
+      "options_en": [
+        "SPK (Special Provision for Kira)",
+        "Federal FBI",
+        "Special Interpol",
+        "Wammy Tactical Group"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q46",
+      "questionText_ar": "ماذا يحدث للشخص إذا لمس ورقة من مذكرة الموت الخاصة بشخص آخر؟",
+      "questionText_en": "What happens to a person who touches a piece of someone else's Death Note?",
+      "options_ar": [
+        "يصبح قادرًا على رؤية وسماع الشينيغامي الخاص بها",
+        "يموت فوراً بنوبة قلبية",
+        "تمتزج روحه بروح الكاتب",
+        "يفقد كل ذكرياته السابقة"
+      ],
+      "options_en": [
+        "Becomes able to see and hear its Shinigami",
+        "Dies instantly of a heart attack",
+        "Their soul merges with the writer",
+        "Loses all previous memories"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q47",
+      "questionText_ar": "من هو الصديق المقرب لميلو (Mello) من ملجأ وامي، والذي يرتدي نظارات واقية وقُتل على يد حراس تكادا؟",
+      "questionText_en": "Who is Mello's close friend from Wammy's House who wears goggles?",
+      "options_ar": [
+        "مات (Matt)",
+        "جيفاني",
+        "ريسير",
+        "ميكامي"
+      ],
+      "options_en": [
+        "Matt",
+        "Gevanni",
+        "Rester",
+        "Mikami"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q48",
+      "questionText_ar": "ماذا يحدث لو كُتب اسم الضحية نفسه في مذكرتين مختلفتين في غضون فجوة أقل من 0.06 ثانية؟",
+      "questionText_en": "What happens if a name is written in two separate notes within 0.06 seconds?",
+      "options_ar": [
+        "تعتبر الكتابة لاغية ولا يموت الشخص",
+        "يموت بأقوى سبب كتب فيهما",
+        "يموت الشينيغامي المالك فوراً",
+        "ينفجر المستند تلقائياً"
+      ],
+      "options_en": [
+        "The entry is nullified and the person survives",
+        "Dies by the stronger cause specified",
+        "The owning Shinigami dies instantly",
+        "The document explodes automatically"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q49",
+      "questionText_ar": "كيف تخلص لايت من كيومي تاكادا بعد أن اختطفها ميلو وأصبحت عبئاً وخاف من فضحه؟",
+      "questionText_en": "How did Light eliminate Kiyomi Takada after she was kidnapped by Mello?",
+      "options_ar": [
+        "كتب اسمها على قطعة المذكرة المخفية لتنتحر بحرق المكان",
+        "أطلق عليها النار بنفسه",
+        "طلب من ميكامي تسميمها",
+        "جعل ريوك يأكل روحها"
+      ],
+      "options_en": [
+        "Wrote her name on a hidden piece to commit suicide by fire",
+        "Shot her himself",
+        "Asked Mikami to poison her",
+        "Had Ryuk consume her soul"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    },
+    {
+      "id": "q50",
+      "questionText_ar": "كم عدد القوانين الأساسية التي كتبها ريوك في غلاف المذكرة باللغة الإنجليزية لمجرد التسلية؟",
+      "questionText_en": "How many basic rules did Ryuk write in the Death Note for fun?",
+      "options_ar": [
+        "5 قوانين",
+        "10 قوانين",
+        "3 قوانين",
+        "7 قوانين"
+      ],
+      "options_en": [
+        "5 rules",
+        "10 rules",
+        "3 rules",
+        "7 rules"
+      ],
+      "correct": 0,
+      "difficulty": "hard"
+    }
+  ]
+}
