@@ -188,6 +188,7 @@ export default function App() {
     else if (id === 'leaderboard') setPage('leaderboard');
     else if (id === 'settings') setPage('settings');
     else if (id === 'feedback') setPage('feedback');
+    else if (id === 'auth') setPage('auth');
     else setPage('other');
   }
 
