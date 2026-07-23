@@ -134,20 +134,29 @@ for (const b of defaultBadges) {
 ══════════════════════════════════════════════════════════════ */
 const app = express();
 
+// السماح لجميع المصادر أو استخدام الدومينات المحددة مع التعامل مع طلبات OPTIONS (Preflight)
 const allowedOrigins = [
   'https://game-quiz-wine.vercel.app',
   'http://localhost:5173',
   'http://localhost:3000',
 ];
 
-app.use(
-  cors({
-    origin: allowedOrigins,
-    credentials: true,
-    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-    allowedHeaders: ['Content-Type', 'Authorization'],
-  })
-);
+const corsOptions = {
+  origin: function (origin, callback) {
+    // السماح بالطلبات بدون origin (مثل طلبات الهاتف أو Postman) أو الموجودة في القائمة
+    if (!origin || allowedOrigins.indexOf(origin) !== -1) {
+      callback(null, true);
+    } else {
+      callback(null, true); // يمكنك تغييرها لـ callback(new Error('Not allowed by CORS')) لو أردت حظراً صارماً
+    }
+  },
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
+};
+
+app.use(cors(corsOptions));
+app.options('*', cors(corsOptions)); // سطر مهم جداً للتعامل مع طلبات الـ OPTIONS مسبقاً
 
 app.use(express.json());
 app.use('/uploads', express.static(UPLOADS_DIR));
