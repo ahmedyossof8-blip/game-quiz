@@ -3,9 +3,9 @@
    Handles all communication with the Express backend
 ══════════════════════════════════════════════════════════════ */
 
-export const API_HOST = import.meta.env.VITE_API_URL
-  ? import.meta.env.VITE_API_URL.replace(/\/api$/, '')
-  : (window.location.port === '5173' ? 'http://localhost:5000' : window.location.origin);
+const FALLBACK_API = 'https://andy-uses-loading-frontpage.trycloudflare.com';
+
+export const API_HOST = (import.meta.env.VITE_API_BASE_URL || FALLBACK_API).replace(/\/+$/, '');
 
 export const API_BASE = `${API_HOST}/api`;
 
@@ -52,30 +52,55 @@ async function apiFetch(endpoint, options = {}) {
     headers['Authorization'] = `Bearer ${token}`;
   }
 
-  const res = await fetch(`${API_BASE}${endpoint}`, {
+  const url = endpoint.startsWith('http') ? endpoint : `${API_BASE}${endpoint}`;
+
+  const res = await fetch(url, {
     ...options,
     headers,
   });
 
-  const data = await res.json();
+  // Try parsing response
+  let data;
+  const contentType = res.headers.get('content-type');
+  const isJson = contentType && contentType.includes('application/json');
 
-  if (!res.ok) {
-    throw new Error(data.error || 'Request failed');
+  if (isJson) {
+    try {
+      data = await res.json();
+    } catch (e) {
+      // JSON parse failed
+    }
   }
 
-  return data;
+  if (!res.ok) {
+    let errorMsg = 'Request failed';
+    if (data && (data.error || data.message)) {
+      errorMsg = data.error || data.message;
+    } else {
+      try {
+        const text = await res.text();
+        errorMsg = text || `Request failed with status ${res.status}`;
+      } catch (e) {
+        errorMsg = `Request failed with status ${res.status}`;
+      }
+    }
+    throw new Error(errorMsg);
+  }
+
+  if (isJson) {
+    return data;
+  } else {
+    return await res.text();
+  }
 }
 
-/* ══════════════════════════════════════════════════════════════
-   AUTH API
-══════════════════════════════════════════════════════════════ */
 export async function signup(username, email, password) {
   const data = await apiFetch('/auth/signup', {
     method: 'POST',
     body: JSON.stringify({ username, email, password }),
   });
-  setToken(data.token);
-  setStoredUser(data.user);
+  if (data.token) setToken(data.token);
+  if (data.user) setStoredUser(data.user);
   return data;
 }
 
@@ -84,8 +109,8 @@ export async function login(email, password) {
     method: 'POST',
     body: JSON.stringify({ email, password }),
   });
-  setToken(data.token);
-  setStoredUser(data.user);
+  if (data.token) setToken(data.token);
+  if (data.user) setStoredUser(data.user);
   return data;
 }
 
@@ -194,7 +219,7 @@ export async function fetchStats() {
     try {
       const raw = localStorage.getItem('quiz_guest_games');
       const games = raw ? JSON.parse(raw) : [];
-      
+
       const totalGames = games.length;
       const totalScore = games.reduce((sum, g) => sum + g.score, 0);
       const totalCorrect = games.reduce((sum, g) => sum + g.correct, 0);

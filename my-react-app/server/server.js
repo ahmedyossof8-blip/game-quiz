@@ -11,19 +11,19 @@ import { v4 as uuidv4 } from 'uuid';
 
 /* ── Paths ──────────────────────────────────────────────────── */
 const __filename = fileURLToPath(import.meta.url);
-const __dirname  = path.dirname(__filename);
-const UPLOADS_DIR = path.join(__dirname, 'uploads');
+const __dirname = path.dirname(__filename);
+const UPLOADS_DIR = process.env.VERCEL ? '/tmp/uploads' : path.join(__dirname, 'uploads');
 if (!fs.existsSync(UPLOADS_DIR)) fs.mkdirSync(UPLOADS_DIR, { recursive: true });
 
 /* ── Config ─────────────────────────────────────────────────── */
-const JWT_SECRET  = process.env.JWT_SECRET || 'quiz_game_super_secret_key_2026';
+const JWT_SECRET = process.env.JWT_SECRET || 'quiz_game_super_secret_key_2026';
 const TOKEN_EXPIRY = '7d';
 const PORT = process.env.PORT || 5000;
 
 /* ══════════════════════════════════════════════════════════════
    DATABASE SETUP
-══════════════════════════════════════════════════════════════ */
-const dbPath = process.env.DATABASE_PATH || path.join(__dirname, 'quiz_game.db');
+   ══════════════════════════════════════════════════════════════ */
+const dbPath = process.env.DATABASE_PATH || (process.env.VERCEL ? '/tmp/quiz_game.db' : path.join(__dirname, 'quiz_game.db'));
 const db = new Database(dbPath);
 db.pragma('journal_mode = WAL');
 db.pragma('foreign_keys = ON');
@@ -112,16 +112,16 @@ db.exec(`
 
 /* ── Seed default badges ──────────────────────────────────── */
 const defaultBadges = [
-  { id: 'first_game',    title: 'First Steps',     icon: '🎮', description: 'Complete your first quiz',             condition_type: 'total_games',     condition_value: 1 },
-  { id: 'speed_demon',   title: 'Speed Demon',     icon: '🏁', description: 'Play 5 F1 quizzes',                   condition_type: 'category_games',  condition_value: 5 },
-  { id: 'gearhead',      title: 'Gearhead',        icon: '⚙️', description: 'Play 5 Cars quizzes',                  condition_type: 'category_games',  condition_value: 5 },
-  { id: 'anime_master',  title: 'Anime Master',    icon: '⚡', description: 'Play 5 Anime quizzes',                condition_type: 'category_games',  condition_value: 5 },
-  { id: 'ballon_dor',    title: "Ballon d'Or",     icon: '🏆', description: 'Play 5 Football quizzes',              condition_type: 'category_games',  condition_value: 5 },
-  { id: 'grandmaster',   title: 'Grandmaster',     icon: '🧠', description: 'Score 100% accuracy in any quiz',      condition_type: 'perfect_score',   condition_value: 1 },
-  { id: 'veteran',       title: 'Veteran',         icon: '🎖️', description: 'Complete 25 quizzes total',            condition_type: 'total_games',     condition_value: 25 },
-  { id: 'high_roller',   title: 'High Roller',     icon: '💎', description: 'Accumulate 5000 total points',         condition_type: 'total_score',     condition_value: 5000 },
-  { id: 'perfectionist', title: 'Perfectionist',   icon: '✨', description: 'Get 5 perfect scores',                condition_type: 'perfect_count',   condition_value: 5 },
-  { id: 'legend',        title: 'Legend',           icon: '🔥', description: 'Accumulate 10000 total points',        condition_type: 'total_score',     condition_value: 10000 },
+  { id: 'first_game', title: 'First Steps', icon: '🎮', description: 'Complete your first quiz', condition_type: 'total_games', condition_value: 1 },
+  { id: 'speed_demon', title: 'Speed Demon', icon: '🏁', description: 'Play 5 F1 quizzes', condition_type: 'category_games', condition_value: 5 },
+  { id: 'gearhead', title: 'Gearhead', icon: '⚙️', description: 'Play 5 Cars quizzes', condition_type: 'category_games', condition_value: 5 },
+  { id: 'anime_master', title: 'Anime Master', icon: '⚡', description: 'Play 5 Anime quizzes', condition_type: 'category_games', condition_value: 5 },
+  { id: 'ballon_dor', title: "Ballon d'Or", icon: '🏆', description: 'Play 5 Football quizzes', condition_type: 'category_games', condition_value: 5 },
+  { id: 'grandmaster', title: 'Grandmaster', icon: '🧠', description: 'Score 100% accuracy in any quiz', condition_type: 'perfect_score', condition_value: 1 },
+  { id: 'veteran', title: 'Veteran', icon: '🎖️', description: 'Complete 25 quizzes total', condition_type: 'total_games', condition_value: 25 },
+  { id: 'high_roller', title: 'High Roller', icon: '💎', description: 'Accumulate 5000 total points', condition_type: 'total_score', condition_value: 5000 },
+  { id: 'perfectionist', title: 'Perfectionist', icon: '✨', description: 'Get 5 perfect scores', condition_type: 'perfect_count', condition_value: 5 },
+  { id: 'legend', title: 'Legend', icon: '🔥', description: 'Accumulate 10000 total points', condition_type: 'total_score', condition_value: 10000 },
 ];
 
 const insertBadge = db.prepare(`INSERT OR IGNORE INTO badges (id, title, icon, description, condition_type, condition_value) VALUES (?, ?, ?, ?, ?, ?)`);
@@ -288,7 +288,7 @@ app.put('/api/profile', authMiddleware, (req, res) => {
   const updates = [];
   const values = [];
   if (username) { updates.push('username = ?'); values.push(username); }
-  if (avatar)   { updates.push('avatar = ?');   values.push(avatar); }
+  if (avatar) { updates.push('avatar = ?'); values.push(avatar); }
   if (bio !== undefined) { updates.push('bio = ?'); values.push(bio); }
   updates.push("updated_at = datetime('now')");
   values.push(req.userId);
@@ -314,7 +314,7 @@ app.post('/api/profile/photo', authMiddleware, (req, res, next) => {
     if (oldUser && oldUser.photo_url) {
       const oldPath = path.join(__dirname, oldUser.photo_url.replace(/^\//, ''));
       if (fs.existsSync(oldPath)) {
-        try { fs.unlinkSync(oldPath); } catch {}
+        try { fs.unlinkSync(oldPath); } catch { }
       }
     }
 
@@ -580,10 +580,10 @@ app.put('/api/settings', authMiddleware, (req, res) => {
 
   const updates = [];
   const values = [];
-  if (sfx !== undefined)    { updates.push('sfx = ?');      values.push(sfx ? 1 : 0); }
-  if (bgm !== undefined)    { updates.push('bgm = ?');      values.push(bgm ? 1 : 0); }
-  if (language !== undefined){ updates.push('language = ?'); values.push(language); }
-  if (theme !== undefined)  { updates.push('theme = ?');     values.push(theme); }
+  if (sfx !== undefined) { updates.push('sfx = ?'); values.push(sfx ? 1 : 0); }
+  if (bgm !== undefined) { updates.push('bgm = ?'); values.push(bgm ? 1 : 0); }
+  if (language !== undefined) { updates.push('language = ?'); values.push(language); }
+  if (theme !== undefined) { updates.push('theme = ?'); values.push(theme); }
 
   if (updates.length > 0) {
     values.push(req.userId);
@@ -659,7 +659,7 @@ const frontendBuildPath = path.join(__dirname, '../dist');
 if (fs.existsSync(frontendBuildPath)) {
   console.log(`Serving static frontend build from ${frontendBuildPath}`);
   app.use(express.static(frontendBuildPath));
-  app.get('*', (req, res) => {
+  app.get(/.*/, (req, res) => {
     if (req.path.startsWith('/api')) {
       return res.status(404).json({ error: 'API route not found' });
     }
