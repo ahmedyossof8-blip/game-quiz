@@ -133,7 +133,22 @@ for (const b of defaultBadges) {
    EXPRESS APP
 ══════════════════════════════════════════════════════════════ */
 const app = express();
-app.use(cors());
+
+const allowedOrigins = [
+  'https://game-quiz-wine.vercel.app',
+  'http://localhost:5173',
+  'http://localhost:3000',
+];
+
+app.use(
+  cors({
+    origin: allowedOrigins,
+    credentials: true,
+    methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+  })
+);
+
 app.use(express.json());
 app.use('/uploads', express.static(UPLOADS_DIR));
 
