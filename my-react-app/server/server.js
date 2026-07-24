@@ -143,17 +143,19 @@ const allowedOrigins = [
 
 const corsOptions = {
   origin: function (origin, callback) {
-    // السماح بالطلبات بدون origin (مثل طلبات الهاتف أو Postman) أو الموجودة في القائمة
     if (!origin || allowedOrigins.indexOf(origin) !== -1) {
       callback(null, true);
     } else {
-      callback(null, true); // يمكنك تغييرها لـ callback(new Error('Not allowed by CORS')) لو أردت حظراً صارماً
+      callback(null, true);
     }
   },
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
 };
+
+app.use(cors(corsOptions));
+// امسح سطر app.options(...) تماماً من هنا
 
 app.use(cors(corsOptions));
 app.options('(.*)', cors(corsOptions));
