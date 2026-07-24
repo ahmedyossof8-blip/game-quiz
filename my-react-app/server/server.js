@@ -154,7 +154,11 @@ const corsOptions = {
   allowedHeaders: ['Content-Type', 'Authorization', 'X-Requested-With'],
 };
 
+// 1. استخدام كود CORS middleware الأساسي
 app.use(cors(corsOptions));
+
+// 2. احذف/أزل هذا السطر بالكامل:
+// app.options('*', cors(corsOptions));  <-- قم بإلغائه أو مسحه
 // امسح سطر app.options(...) تماماً من هنا
 app.use(express.json());
 app.use('/uploads', express.static(UPLOADS_DIR));
