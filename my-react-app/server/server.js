@@ -156,9 +156,6 @@ const corsOptions = {
 
 app.use(cors(corsOptions));
 // امسح سطر app.options(...) تماماً من هنا
-
-app.use(cors(corsOptions));
-app.options('(.*)', cors(corsOptions));
 app.use(express.json());
 app.use('/uploads', express.static(UPLOADS_DIR));
 
