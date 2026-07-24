@@ -156,8 +156,7 @@ const corsOptions = {
 };
 
 app.use(cors(corsOptions));
-app.options('*', cors(corsOptions)); // سطر مهم جداً للتعامل مع طلبات الـ OPTIONS مسبقاً
-
+app.options('(.*)', cors(corsOptions));
 app.use(express.json());
 app.use('/uploads', express.static(UPLOADS_DIR));
 
